@@ -1,1 +1,371 @@
-aW1wb3J0IFJlYWN0LCB7IHVzZUVmZmVjdCwgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IExpbmsgfSBmcm9tICdyZWFjdC1yb3V0ZXItZG9tJzsKaW1wb3J0IHsgCiAgU2hpZWxkLCAKICBQaG9uZSwgCiAgTWVzc2FnZUNpcmNsZSwgCiAgQ2hldnJvbkRvd24sIAogIE1hcFBpbiwgCiAgQXdhcmQsIAogIFphcCwgCiAgQnVpbGRpbmcyLCAKICBUcnVjaywKICBDaGVja0NpcmNsZTIsCiAgRmlsZUNoZWNrCn0gZnJvbSAnbHVjaWRlLXJlYWN0JzsKaW1wb3J0IHsgCiAgUEhPTkVfRElTUExBWSwgCiAgUEhPTkVfTElOSywgCiAgV0hBVFNBUFBfTElOSywgCiAgQ09NUEFOWV9BRERSRVNTLCAKICBDT01QQU5ZX05FSUdIQk9SSE9PRCwgCiAgQ09NUEFOWV9DSVRZLAogIFNFUlZJQ0VTIAp9IGZyb20gJy4uL2NvbnN0YW50cyc7CmltcG9ydCBFbmhhbmNlZFNFTyBmcm9tICcuLi9jb21wb25lbnRzL0VuaGFuY2VkU0VPJzsKaW1wb3J0IExlYWRGb3JtIGZyb20gJy4uL2NvbXBvbmVudHMvTGVhZEZvcm0nOwppbXBvcnQgVmlkZW9DVEEgZnJvbSAnLi4vY29tcG9uZW50cy9WaWRlb0NUQSc7CmltcG9ydCB7IEJsb2dDb3ZlciwgQkxPR19JTUFHRVMgfSBmcm9tICcuLi9jb21wb25lbnRzL0Jsb2dDb3Zlcic7Cgpjb25zdCBDdXJpdGliYVNFT1BhZ2UgPSAoKSA9PiB7CiAgY29uc3QgW29wZW5GYXEsIHNldE9wZW5GYXFdID0gdXNlU3RhdGU8bnVtYmVyIHwgbnVsbD4oMCk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICB3aW5kb3cuc2Nyb2xsVG8oMCwgMCk7CiAgfSwgW10pOwoKICBjb25zdCBjdXJpdGliYUZhcXMgPSBbCiAgICB7CiAgICAgIHE6ICJDb21vIHNvbGljaXRhciB1bSBvcsOnYW1lbnRvIGRlIGRlc2VudHVwaW1lbnRvIGVtIEN1cml0aWJhPyIsCiAgICAgIGE6ICJGYWxlIGNvbSBhIEFEUCBwb3IgdGVsZWZvbmUgb3UgV2hhdHNBcHAgZSBkaWdhIHNlIG8gcG9udG8gYWZldGFkbyBmaWNhIGVtIGNhc2EsIG5vIGNvbcOpcmNpbyBvdSBlbSB1bWEgw6FyZWEgY29tdW0gZG8gY29uZG9tw61uaW8uIE8gb3LDp2FtZW50byBkZXBlbmRlIGRvIGFjZXNzbyDDoCB0dWJ1bGHDp8OjbywgZG8gdHJlY2hvIGFmZXRhZG8gZSBkbyBtw6l0b2RvIG5lY2Vzc8OhcmlvLiBBbnRlcyBkZSBhZ2VuZGFyLCBwZXJndW50ZSBzZSBhIGF2YWxpYcOnw6NvIHRlbSBjdXN0bzsgYW50ZXMgZGUgYXV0b3JpemFyIG8gc2VydmnDp28sIGNvbmZpcm1lIG8gcXVlIGVzdMOhIGluY2x1w61kbyBubyB2YWxvciBhcHJlc2VudGFkby4iCiAgICB9LAogICAgewogICAgICBxOiAiUXVhaXMgdGlwb3MgZGUgZGVzZW50dXBpbWVudG8gc8OjbyByZWFsaXphZG9zIGVtIEN1cml0aWJhPyIsCiAgICAgIGE6ICJSZWFsaXphbW9zIGRlc29ic3RydcOnw6NvIGRlIHJhbWFpcyBkZSBwaWFzLCByYWxvcywgdmFzb3Mgc2FuaXTDoXJpb3MsIGNhaXhhcyBkZSBnb3JkdXJhLCBjb2x1bmFzIHByZWRpYWlzIGRlIGVzZ290byBlIHJlZGVzIHBsdXZpYWlzIGVtIHRvZGEgYSBjYXBpdGFsIHBhcmFuYWVuc2UuIgogICAgfSwKICAgIHsKICAgICAgcTogIk9uZGUgZmljYSBhIGJhc2UgZGEgQURQIGVtIEN1cml0aWJhPyIsCiAgICAgIGE6IGBOb3NzYSBzZWRlIGUgYmFzZSBvcGVyYWNpb25hbCBlc3TDo28gbG9jYWxpemFkYXMgbmEgJHtDT01QQU5ZX0FERFJFU1N9LCBubyBiYWlycm8gJHtDT01QQU5ZX05FSUdIQk9SSE9PRH0sIGVtICR7Q09NUEFOWV9DSVRZfSAtIFBSLiBBIHBhcnRpciBkZXNzYSBsb2NhbGl6YcOnw6NvIGVzdHJhdMOpZ2ljYSwgbm9zc2FzIGVxdWlwZXMgdm9sYW50ZXMgYXRlbmRlbSByYXBpZGFtZW50ZSBvcyBkaXZlcnNvcyBiYWlycm9zIGRhIGNpZGFkZS5gCiAgICB9LAogICAgewogICAgICBxOiAiQ29tbyDDqSBjb25maXJtYWRhIGEgY29uY2x1c8OjbyBkbyBzZXJ2acOnbz8iLAogICAgICBhOiAiQW8gdMOpcm1pbm8gZG8gcHJvY2VkaW1lbnRvLCBvIGZsdXhvIGRhIHR1YnVsYcOnw6NvIMOpIHRlc3RhZG8gbmEgcHJlc2Vuw6dhIGRvIGNsaWVudGUgcGFyYSBjb21wcm92YcOnw6NvIGRhIGRlc29ic3RydcOnw6NvLCBjb20gb3JpZW50YcOnw7VlcyB0w6ljbmljYXMgZSByZWdpc3RybyBkbyBzZXJ2acOnbyBleGVjdXRhZG8uIgogICAgfSwKICAgIHsKICAgICAgcTogIkNvbW8gw6kgcHJlc2VydmFkYSBhIGVzdHJ1dHVyYSBkZSBwaXNvcyBlIHBhcmVkZXMgZHVyYW50ZSBvIHNlcnZpw6dvPyIsCiAgICAgIGE6ICJBIGVxdWlwZSB2ZXJpZmljYSBzZSDDqSBwb3Nzw612ZWwgdHJhYmFsaGFyIHBlbG8gcmFsbyBvdSBwZWxhIGNhaXhhIGRlIGluc3Blw6fDo28uIE8gbcOpdG9kbyBkZXBlbmRlIGRhcyBjb25kacOnw7VlcyBkYSB0dWJ1bGHDp8OjbyBlLCBzZSBmb3IgbmVjZXNzw6FyaW8gYWJyaXIgdW0gdHJlY2hvLCBpc3NvIGRldmUgc2VyIGluZm9ybWFkbyBhbnRlcyBkbyBzZXJ2acOnby4iCiAgICB9CiAgXTsKCiAgY29uc3QgY3VyaXRpYmFTY2hlbWEgPSB7CiAgICAiQGNvbnRleHQiOiAiaHR0cHM6Ly9zY2hlbWEub3JnIiwKICAgICJAdHlwZSI6ICJGQVFQYWdlIiwKICAgICJtYWluRW50aXR5IjogY3VyaXRpYmFGYXFzLm1hcChmYXEgPT4gKHsKICAgICAgIkB0eXBlIjogIlF1ZXN0aW9uIiwKICAgICAgIm5hbWUiOiBmYXEucSwKICAgICAgImFjY2VwdGVkQW5zd2VyIjogewogICAgICAgICJAdHlwZSI6ICJBbnN3ZXIiLAogICAgICAgICJ0ZXh0IjogZmFxLmEKICAgICAgfQogICAgfSkpCiAgfTsKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJiZy13aGl0ZSI+CiAgICAgIDxFbmhhbmNlZFNFTyAKICAgICAgICB0aXRsZT0iRGVzZW50dXBpZG9yYSBlbSBDdXJpdGliYSB8IEF0ZW5kaW1lbnRvIFTDqWNuaWNvIEFEUCIKICAgICAgICBkZXNjcmlwdGlvbj0iU2VydmnDp29zIGVzcGVjaWFsaXphZG9zIGRlIGRlc2VudHVwaW1lbnRvIGVtIEN1cml0aWJhLiBEZXNvYnN0cnXDp8OjbyBkZSBlc2dvdG8sIHBpYXMsIHJhbG9zLCB2YXNvcyBzYW5pdMOhcmlvcyBlIGNhw6dhIHZhemFtZW50b3MgY29tIGJhc2Ugbm8gQ0lDLiIKICAgICAgICBrZXl3b3Jkcz0iZGVzZW50dXBpZG9yYSBlbSBjdXJpdGliYSwgZGVzZW50dXBpbWVudG8gZW0gY3VyaXRpYmEsIGRlc2VudHVwaWRvcmEgZGUgZXNnb3RvIGN1cml0aWJhLCBkZXNlbnR1cGlkb3JhIGNpYywgZGVzZW50dXBpZG9yYSBiYXRlbCwgZGVzZW50dXBpZG9yYSBhZ3VhIHZlcmRlIgogICAgICAgIGNhbm9uaWNhbFBhdGg9Ii9kZXNlbnR1cGlkb3JhLWN1cml0aWJhIgogICAgICAgIHNjaGVtYURhdGE9e2N1cml0aWJhU2NoZW1hfQogICAgICAvPgoKICAgICAgey8qIEhlcm8gTWFzdGVyIFNFTyAtIERlc2lnbiBSZWZpbmFkbyBlIEF1dMOqbnRpY28gKi99CiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0iYmctc2xhdGUtOTAwIHRleHQtd2hpdGUgcHQtMTQgcGItMjAgYm9yZGVyLWIgYm9yZGVyLXNsYXRlLTgwMCI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im1heC13LTd4bCBteC1hdXRvIHB4LTQgc206cHgtNiBsZzpweC04Ij4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGxnOmdyaWQtY29scy0xMiBnYXAtMTAgaXRlbXMtY2VudGVyIj4KICAgICAgICAgICAgCiAgICAgICAgICAgIHsvKiBUZXh0byBlIEHDp8O1ZXMgKi99CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJsZzpjb2wtc3Bhbi03IHNwYWNlLXktNSI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIGZvbnQtc2VtaWJvbGQgdGV4dC1ibHVlLTMwMCBraWNrZXIgZm9udC1zZW1pYm9sZCI+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InctMiBoLTIgcm91bmRlZC1mdWxsIGJnLWVtZXJhbGQtNDAwIGlubGluZS1ibG9jayI+PC9zcGFuPgogICAgICAgICAgICAgICAgPHNwYW4+QmFzZSBGw61zaWNhIG5vIENJQyDCtyBDb2JlcnR1cmEgZW0gVG9kb3Mgb3MgQmFpcnJvcyBkZSBDdXJpdGliYTwvc3Bhbj4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAKICAgICAgICAgICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LXdoaXRlIGZvbnQtZGlzcGxheSBmb250LWV4dHJhYm9sZCB1cHBlcmNhc2UgdGV4dC00eGwgc206dGV4dC01eGwgbGc6dGV4dC02eGwgbGVhZGluZy1bMC45NV0iPgogICAgICAgICAgICAgICAgRGVzZW50dXBpZG9yYSBlbSBDdXJpdGliYSBjb20gQXRlbmRpbWVudG8gVMOpY25pY28gRXNwZWNpYWxpemFkbwogICAgICAgICAgICAgIDwvaDE+CiAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LWJhc2Ugc206dGV4dC1sZyB0ZXh0LXNsYXRlLTMwMCBmb250LWxpZ2h0IGxlYWRpbmctcmVsYXhlZCBtYXgtdy0yeGwiPgogICAgICAgICAgICAgICAgU29sdcOnw7VlcyBwcm9maXNzaW9uYWlzIHBhcmEgZGVzb2JzdHJ1w6fDo28gZGUgZXNnb3RvcywgcmVkZXMgcGx1dmlhaXMsIHJhbWFpcyBkZSBwaWFzIGUgcmFsb3MgZW0gcmVzaWTDqm5jaWFzLCBjb25kb23DrW5pb3MgZSBlc3RhYmVsZWNpbWVudG9zIGNvbWVyY2lhaXMgZGUgQ3VyaXRpYmEgY29tIGF2YWxpYcOnw6NvIG5vIGxvY2FsLgogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAKICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LWNvbCBzbTpmbGV4LXJvdyBnYXAtMyBwdC0yIj4KICAgICAgICAgICAgICAgIDxhIAogICAgICAgICAgICAgICAgICBocmVmPXtQSE9ORV9MSU5LfSAKICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJiZy1ibHVlLTYwMCBob3ZlcjpiZy1ibHVlLTUwMCB0ZXh0LXdoaXRlIHB4LTcgcHktNCByb3VuZGVkLXhsIGZvbnQtYm9sZCB0ZXh0LWJhc2Ugc206dGV4dC1sZyBzaGFkb3ctbWQgdHJhbnNpdGlvbiBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtMyB0ZXh0LWNlbnRlciIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPFBob25lIHNpemU9ezIwfSBmaWxsPSJjdXJyZW50Q29sb3IiIC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuPkxpZ2FyOiB7UEhPTkVfRElTUExBWX08L3NwYW4+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICAgICA8YSAKICAgICAgICAgICAgICAgICAgaHJlZj17V0hBVFNBUFBfTElOS30gCiAgICAgICAgICAgICAgICAgIHRhcmdldD0iX2JsYW5rIiAKICAgICAgICAgICAgICAgICAgcmVsPSJub29wZW5lciBub3JlZmVycmVyIiAKICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJiZy1lbWVyYWxkLTYwMCBob3ZlcjpiZy1lbWVyYWxkLTUwMCB0ZXh0LXdoaXRlIHB4LTcgcHktNCByb3VuZGVkLXhsIGZvbnQtYm9sZCB0ZXh0LWJhc2Ugc206dGV4dC1sZyBzaGFkb3ctbWQgdHJhbnNpdGlvbiBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtMyB0ZXh0LWNlbnRlciIKICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgPE1lc3NhZ2VDaXJjbGUgc2l6ZT17MjB9IC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuPk9yw6dhbWVudG8gbm8gV2hhdHNBcHA8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwdC00IGJvcmRlci10IGJvcmRlci1zbGF0ZS04MDAgZ3JpZCBncmlkLWNvbHMtMyBnYXAtMiB0ZXh0LXhzIHNtOnRleHQtc20gdGV4dC1zbGF0ZS0zMDAiPgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0xLjUiPgogICAgICAgICAgICAgICAgICA8U2hpZWxkIHNpemU9ezE2fSBjbGFzc05hbWU9InRleHQtYmx1ZS00MDAgZmxleC1zaHJpbmstMCIgLz4KICAgICAgICAgICAgICAgICAgPHNwYW4+QXZhbGlhw6fDo28gbm8gTG9jYWw8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMS41Ij4KICAgICAgICAgICAgICAgICAgPEZpbGVDaGVjayBzaXplPXsxNn0gY2xhc3NOYW1lPSJ0ZXh0LWJsdWUtNDAwIGZsZXgtc2hyaW5rLTAiIC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuPk9yw6dhbWVudG8gQ2xhcm88L3NwYW4+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMS41Ij4KICAgICAgICAgICAgICAgICAgPE1hcFBpbiBzaXplPXsxNn0gY2xhc3NOYW1lPSJ0ZXh0LWJsdWUtNDAwIGZsZXgtc2hyaW5rLTAiIC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuPlNlZGUgbm8gQ0lDPC9zcGFuPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgey8qIEltYWdlbSBkZSBDYXBhIDE2OjkgTG9nw61zdGljYSBubyBDSUMgY29tIExvZ28gU29icmVwb3N0YSAqL30KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImxnOmNvbC1zcGFuLTUiPgogICAgICAgICAgICAgIDxCbG9nQ292ZXIgCiAgICAgICAgICAgICAgICBpbWFnZT17QkxPR19JTUFHRVMuQ0hFR0FEQV80ME1JTi5pbWFnZX0KICAgICAgICAgICAgICAgIGFsdD17QkxPR19JTUFHRVMuQ0hFR0FEQV80ME1JTi5hbHR9CiAgICAgICAgICAgICAgICB0aXRsZUF0dHI9e0JMT0dfSU1BR0VTLkNIRUdBREFfNDBNSU4udGl0bGVBdHRyfQogICAgICAgICAgICAgICAgcHJpb3JpdHk9e3RydWV9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InNoYWRvdy14bCBib3JkZXIgYm9yZGVyLXNsYXRlLTcwMC84MCIKICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0yIHRleHQtcmlnaHQiPgogICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtc2xhdGUtNDAwIj4KICAgICAgICAgICAgICAgICAge0JMT0dfSU1BR0VTLkNIRUdBREFfNDBNSU4udGFnfSDCtyBDdXJpdGliYSBDSUMKICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZhaXhhLW9icmEgaC0zIiBhcmlhLWhpZGRlbj0idHJ1ZSIgLz4KCiAgICAgIHsvKiBEZXN0YXF1ZXMgVMOpY25pY29zIGUgRXN0cnV0dXJhICovfQogICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctc2xhdGUtNTAgcHktOCBib3JkZXItYiBib3JkZXItc2xhdGUtMjAwIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXctN3hsIG14LWF1dG8gcHgtNCBzbTpweC02IGxnOnB4LTggZ3JpZCBncmlkLWNvbHMtMiBtZDpncmlkLWNvbHMtNCBnYXAtNCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctd2hpdGUgcC00IHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAvODAgdGV4dC1jZW50ZXIiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAgbWItMC41Ij5TZWRlIG5vIENJQzwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC1zbGF0ZS01MDAgdGV4dC14cyBmb250LW1lZGl1bSI+QmFzZSBQcsOzcHJpYSBlbSBDdXJpdGliYTwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctd2hpdGUgcC00IHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAvODAgdGV4dC1jZW50ZXIiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAgbWItMC41Ij5EaWFnbsOzc3RpY288L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtc2xhdGUtNTAwIHRleHQteHMgZm9udC1tZWRpdW0iPkF2YWxpYcOnw6NvIG5vIExvY2FsPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJiZy13aGl0ZSBwLTQgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMC84MCB0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LWxnIGZvbnQtYm9sZCB0ZXh0LXNsYXRlLTkwMCBtYi0wLjUiPkFjZXNzb3MgZXhpc3RlbnRlczwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC1zbGF0ZS01MDAgdGV4dC14cyBmb250LW1lZGl1bSI+VXNvIGNvbmZvcm1lIGF2YWxpYcOnw6NvPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJiZy13aGl0ZSBwLTQgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMC84MCB0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LWxnIGZvbnQtYm9sZCB0ZXh0LXNsYXRlLTkwMCBtYi0wLjUiPk9yw6dhbWVudG8gcHLDqXZpbzwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC1zbGF0ZS01MDAgdGV4dC14cyBmb250LW1lZGl1bSI+QXByb3Zhw6fDo28gYW50ZXMgZGUgZXhlY3V0YXI8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIDxtYWluIGNsYXNzTmFtZT0ibWF4LXctN3hsIG14LWF1dG8gcHgtNCBzbTpweC02IGxnOnB4LTggcHktMTYiPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGxnOmdyaWQtY29scy0zIGdhcC0xMiI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibGc6Y29sLXNwYW4tMiBzcGFjZS15LTE0Ij4KICAgICAgICAgICAgCiAgICAgICAgICAgIHsvKiBBcnRpZ28gUHJpbmNpcGFsICovfQogICAgICAgICAgICA8YXJ0aWNsZSBjbGFzc05hbWU9InByb3NlIHByb3NlLXNsYXRlIG1heC13LW5vbmUgdGV4dC1zbGF0ZS03MDAiPgogICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9InRleHQtMnhsIHNtOnRleHQtM3hsIGZvbnQtYm9sZCB0ZXh0LXNsYXRlLTkwMCBtYi02Ij4KICAgICAgICAgICAgICAgIENvbW8gQXR1YSBhIEFEUCBEZXNlbnR1cGlkb3JhIGVtIEN1cml0aWJhCiAgICAgICAgICAgICAgPC9oMj4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9ImxlYWRpbmctcmVsYXhlZCBtYi00IHRleHQtYmFzZSBzbTp0ZXh0LWxnIj4KICAgICAgICAgICAgICAgIENvbSBiYXNlIGVzdGFiZWxlY2lkYSBubyBiYWlycm8gQ2lkYWRlIEluZHVzdHJpYWwgZGUgQ3VyaXRpYmEgKENJQyksIG5hIFJ1YSBMdWl6IE1hbHRhY2EsIGEgPHN0cm9uZz5BRFAgRGVzZW50dXBpZG9yYTwvc3Ryb25nPiBwcmVzdGEgc2VydmnDp29zIGVzcGVjaWFsaXphZG9zIGRlIG1hbnV0ZW7Dp8OjbyBlIGRlc29ic3RydcOnw6NvIGhpZHLDoXVsaWNhIHBhcmEgY2xpZW50ZXMgcmVzaWRlbmNpYWlzLCBzw61uZGljb3MgcHJlZGlhaXMgZSBlc3RhYmVsZWNpbWVudG9zIGNvbWVyY2lhaXMuCiAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibGVhZGluZy1yZWxheGVkIG1iLTYgdGV4dC1iYXNlIj4KICAgICAgICAgICAgICAgIMOBZ3VhIHZvbHRhbmRvIHBlbG8gcmFsbywgZXNjb2FtZW50byBsZW50byBlIG1hdSBjaGVpcm8gYWp1ZGFtIGEgaW5kaWNhciBwb3Igb25kZSBjb21lw6dhciBhIGF2YWxpYcOnw6NvLCBtYXMgbsOjbyBpZGVudGlmaWNhbSBzb3ppbmhvcyBvIHBvbnRvIGRvIGVudHVwaW1lbnRvLiBFbSBjYXNhLCBpbmZvcm1lIHNlIG8gcHJvYmxlbWEgYWZldGEgc8OzIHVtYSBwaWEgb3UgdsOhcmlvcyBwb250b3MuIEVtIGNvbmRvbcOtbmlvLCBkaWdhIHNlIHRhbWLDqW0gb2NvcnJlIGVtIG91dHJhcyB1bmlkYWRlcyBlIGF2aXNlIG8gc8OtbmRpY287IGVtIGNvbcOpcmNpbywgaW5mb3JtZSBzZSBvIHJldG9ybm8gaW50ZXJyb21wZSBvIHVzbyBkZSBiYW5oZWlyb3Mgb3UgZGEgY296aW5oYS4gQSBlcXVpcGUgYXZhbGlhIG8gYWNlc3NvIGUgbyBlc3RhZG8gZGEgdHVidWxhw6fDo28gYW50ZXMgZGUgaW5kaWNhciBvIG3DqXRvZG8gZGUgZGVzb2JzdHJ1w6fDo28uCiAgICAgICAgICAgICAgPC9wPgoKICAgICAgICAgICAgICB7LyogQ2FwYSAxNjo5IElsdXN0cmFuZG8gRGlmZXJlbmNpYWlzIGRhIEVtcHJlc2EgKi99CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im15LTggbm90LXByb3NlIj4KICAgICAgICAgICAgICAgIDxCbG9nQ292ZXIgCiAgICAgICAgICAgICAgICAgIGltYWdlPXtCTE9HX0lNQUdFUy5ESUZFUkVOQ0lBSVNfQURQLmltYWdlfQogICAgICAgICAgICAgICAgICBhbHQ9e0JMT0dfSU1BR0VTLkRJRkVSRU5DSUFJU19BRFAuYWx0fQogICAgICAgICAgICAgICAgICB0aXRsZUF0dHI9e0JMT0dfSU1BR0VTLkRJRkVSRU5DSUFJU19BRFAudGl0bGVBdHRyfQogICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InNoYWRvdy1zbSBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCIKICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC1zbGF0ZS01MDAgbXQtMiB0ZXh0LWNlbnRlciBpdGFsaWMiPgogICAgICAgICAgICAgICAgICB7QkxPR19JTUFHRVMuRElGRVJFTkNJQUlTX0FEUC5zdW1tYXJ5fQogICAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBtZDpncmlkLWNvbHMtMiBnYXAtNiBteS04IG5vdC1wcm9zZSI+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctc2xhdGUtNTAgcC02IHJvdW5kZWQtMnhsIGJvcmRlciBib3JkZXItc2xhdGUtMjAwIj4KICAgICAgICAgICAgICAgICAgPEF3YXJkIGNsYXNzTmFtZT0idGV4dC1ibHVlLTcwMCBtYi0zIiBzaXplPXszMH0gLz4KICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAgbWItMiI+RXF1aXBhbWVudG9zIFByb2Zpc3Npb25haXM8L2gzPgogICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1zbGF0ZS02MDAgbGVhZGluZy1yZWxheGVkIj4KICAgICAgICAgICAgICAgICAgICBTb25kYXMgcm90YXRpdmFzIGRlc2luY3J1c3RhZG9yYXMgcGFyYSByYW1haXMgaW50ZXJub3MgZSBoaWRyb2phdGVhbWVudG8gZGUgYWx0YSBwcmVzc8OjbyBwYXJhIHR1YnVsYcOnw7VlcyBkZSBncmFuZGUgZGnDom1ldHJvIGUgY2FpeGFzIGRlIGdvcmR1cmEuCiAgICAgICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImJnLXNsYXRlLTUwIHAtNiByb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCI+CiAgICAgICAgICAgICAgICAgIDxaYXAgY2xhc3NOYW1lPSJ0ZXh0LWJsdWUtNzAwIG1iLTMiIHNpemU9ezMwfSAvPgogICAgICAgICAgICAgICAgICA8aDMgY2xhc3NOYW1lPSJ0ZXh0LWxnIGZvbnQtYm9sZCB0ZXh0LXNsYXRlLTkwMCBtYi0yIj5BdGVuZGltZW50byBEaXJldG88L2gzPgogICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1zbGF0ZS02MDAgbGVhZGluZy1yZWxheGVkIj4KICAgICAgICAgICAgICAgICAgICBBIGVxdWlwZSBkYSBBRFAgcmVjZWJlIG8gY2hhbWFkbyBkaXJldGFtZW50ZS4gSW5mb3JtZSBvIGJhaXJybywgb3MgcG9udG9zIGFmZXRhZG9zIGUgcXVhbmRvIG8gcHJvYmxlbWEgY29tZcOnb3U7IGFudGVzIGRlIGF1dG9yaXphciwgY29uZmlybWUgbm8gb3LDp2FtZW50byBxdWFsIHRyZWNobyBzZXLDoSBhdGVuZGlkbyBlIG8gcXVlIGVzdMOhIGluY2x1w61kby4KICAgICAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgIHsvKiBCbG9jbyBkZSBDb25kb23DrW5pb3MgY29tIEltYWdlbSAxNjo5ICovfQogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJteS04IG5vdC1wcm9zZSBiZy1zbGF0ZS01MCBwLTYgc206cC04IHJvdW5kZWQtMnhsIGJvcmRlciBib3JkZXItc2xhdGUtMjAwIj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIG1kOmdyaWQtY29scy0xMiBnYXAtNiBpdGVtcy1jZW50ZXIiPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWQ6Y29sLXNwYW4tNiI+CiAgICAgICAgICAgICAgICAgICAgPEJsb2dDb3ZlciAKICAgICAgICAgICAgICAgICAgICAgIGltYWdlPXtCTE9HX0lNQUdFUy5NQU5VVEVOQ0FPX1BSRVZFTlRJVkEuaW1hZ2V9CiAgICAgICAgICAgICAgICAgICAgICBhbHQ9e0JMT0dfSU1BR0VTLk1BTlVURU5DQU9fUFJFVkVOVElWQS5hbHR9CiAgICAgICAgICAgICAgICAgICAgICB0aXRsZUF0dHI9e0JMT0dfSU1BR0VTLk1BTlVURU5DQU9fUFJFVkVOVElWQS50aXRsZUF0dHJ9CiAgICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtZDpjb2wtc3Bhbi02IHNwYWNlLXktMiI+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtYm9sZCB1cHBlcmNhc2UgdGV4dC1ibHVlLTcwMCI+UHLDqWRpb3MgZSBDb25kb23DrW5pb3M8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC1sZyBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAiPk1hbnV0ZW7Dp8OjbyBQcmV2ZW50aXZhIGRlIENvbHVuYXMgZSBQcnVtYWRhczwvaDM+CiAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHNtOnRleHQtc20gdGV4dC1zbGF0ZS02MDAgbGVhZGluZy1yZWxheGVkIj4KICAgICAgICAgICAgICAgICAgICAgIEF0ZW5kaW1lbnRvIGVzcGVjaWFsaXphZG8gcGFyYSBzw61uZGljb3MgZSBhZG1pbmlzdHJhZG9yYXMgZW0gQ3VyaXRpYmEuIExpbXBlemEgcHJldmVudGl2YSBwcm9ncmFtYWRhIHBhcmEgZXZpdGFyIHJlZmx1eG8gZW0gYXBhcnRhbWVudG9zIHTDqXJyZW9zLgogICAgICAgICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC0yeGwgZm9udC1ib2xkIHRleHQtc2xhdGUtOTAwIG1iLTQgbm90LXByb3NlIj4KICAgICAgICAgICAgICAgIFNlcnZpw6dvcyBQcmVzdGFkb3MgZW0gQ3VyaXRpYmEKICAgICAgICAgICAgICA8L2gyPgogICAgICAgICAgICAgIDx1bCBjbGFzc05hbWU9InNwYWNlLXktMiBtYi02IG5vdC1wcm9zZSI+CiAgICAgICAgICAgICAgICB7U0VSVklDRVMubWFwKChzKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxsaSBrZXk9e3Muc2x1Z30gY2xhc3NOYW1lPSJ0ZXh0LXNtIj4KICAgICAgICAgICAgICAgICAgICA8TGluayB0bz17YC9zZXJ2aWNvcy8ke3Muc2x1Z31gfSBjbGFzc05hbWU9InRleHQtYmx1ZS03MDAgZm9udC1zZW1pYm9sZCBob3Zlcjp1bmRlcmxpbmUiPgogICAgICAgICAgICAgICAgICAgICAge3MudGl0bGV9CiAgICAgICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1zbGF0ZS02MDAiPjoge3Muc2x1ZyA9PT0gImRlc2VudHVwaW1lbnRvLWRlLWVzZ290byIgPyAiRGVzb2JzdHJ1w6fDo28gZGUgcmFtYWlzIGUgdHVidWxhw6fDtWVzIGRlIGVzZ290byBlbSByZXNpZMOqbmNpYXMsIGNvbmRvbcOtbmlvcyBlIGNvbcOpcmNpb3MuIiA6IHMuc2hvcnREZXNjfTwvc3Bhbj4KICAgICAgICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvdWw+CiAgICAgICAgICAgIDwvYXJ0aWNsZT4KCiAgICAgICAgICAgIDxzZWN0aW9uIGFyaWEtbGFiZWxsZWRieT0idHJpYWdlbS1lc2dvdG8tY3VyaXRpYmEiIGNsYXNzTmFtZT0icm91bmRlZC0yeGwgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAgYmctc2xhdGUtNTAgcC02IHNtOnAtOCI+CiAgICAgICAgICAgICAgPGgyIGlkPSJ0cmlhZ2VtLWVzZ290by1jdXJpdGliYSIgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LWJvbGQgdGV4dC1zbGF0ZS05MDAgbWItNCI+RW50dXBpbWVudG8gbm8gaW3Ds3ZlbCBvdSBwcm9ibGVtYSBuYSBydWE/PC9oMj4KICAgICAgICAgICAgICA8dWwgY2xhc3NOYW1lPSJsaXN0LWRpc2MgcGwtNSBzcGFjZS15LTMgdGV4dC1zbGF0ZS03MDAgbGVhZGluZy1yZWxheGVkIj4KICAgICAgICAgICAgICAgIDxsaT48c3Ryb25nPlBpYSwgcmFsbyBvdSB2YXNvIHNlbSBlc2NvYXI6PC9zdHJvbmc+IGFvIHBlZGlyIHVtYSBhdmFsaWHDp8OjbywgaW5mb3JtZSBxdWFpcyBwb250b3MgZm9yYW0gYWZldGFkb3MsIHF1YW5kbyBjb21lw6dvdSBlIGVtIHF1YWwgYmFpcnJvIGZpY2EgbyBpbcOzdmVsLjwvbGk+CiAgICAgICAgICAgICAgICA8bGk+PHN0cm9uZz5Fc2dvdG8gdmF6YW5kbyBuYSBydWEgb3UgbmEgY2Fsw6dhZGE6PC9zdHJvbmc+IGNvbXVuaXF1ZSBhIDxhIGhyZWY9Imh0dHBzOi8vd3d3LnNhbmVwYXIuY29tLmJyL2luZm9ybWUtdW0tcHJvYmxlbWEiIGNsYXNzTmFtZT0iZm9udC1zZW1pYm9sZCB0ZXh0LWJsdWUtNzAwIHVuZGVybGluZSB1bmRlcmxpbmUtb2Zmc2V0LTIiPlNhbmVwYXIgcGVsbyBjYW5hbCBvZmljaWFsPC9hPi48L2xpPgogICAgICAgICAgICAgICAgPGxpPjxzdHJvbmc+RXNnb3RvIHZvbHRhbmRvIHBhcmEgZGVudHJvIGRvIGltw7N2ZWw6PC9zdHJvbmc+IGEgU2FuZXBhciBvcmllbnRhIHNvbGljaXRhciB2aXN0b3JpYSBwZWxvIDxhIGhyZWY9InRlbDowODAwMjAwMDExNSIgY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIHRleHQtYmx1ZS03MDAgdW5kZXJsaW5lIHVuZGVybGluZS1vZmZzZXQtMiI+MDgwMCAyMDAgMDExNTwvYT4uIE8gcmVmbHV4bywgc296aW5obywgbsOjbyBpbmRpY2Egb25kZSBlc3TDoSBhIG9ic3RydcOnw6NvLjwvbGk+CiAgICAgICAgICAgICAgPC91bD4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTQgdGV4dC1zbGF0ZS03MDAiPlBhcmEgdHVidWxhw6fDtWVzIGRvIGltw7N2ZWwsIHZlamEgY29tbyBmdW5jaW9uYSBvIDxMaW5rIHRvPSIvc2Vydmljb3MvZGVzZW50dXBpbWVudG8tZGUtZXNnb3RvIiBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQgdGV4dC1ibHVlLTcwMCB1bmRlcmxpbmUgdW5kZXJsaW5lLW9mZnNldC0yIj5kZXNlbnR1cGltZW50byBkZSBlc2dvdG8gZGEgQURQPC9MaW5rPi48L3A+CiAgICAgICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgICAgIHsvKiBDb21wcmVoZW5zaXZlIEZBUSBTZWN0aW9uICovfQogICAgICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9ImJnLXNsYXRlLTUwIHAtOCByb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCI+CiAgICAgICAgICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC0yeGwgZm9udC1ib2xkIHRleHQtc2xhdGUtOTAwIG1iLTYgdGV4dC1jZW50ZXIiPgogICAgICAgICAgICAgICAgUGVyZ3VudGFzIEZyZXF1ZW50ZXMgc29icmUgRGVzZW50dXBpbWVudG8gZW0gQ3VyaXRpYmEKICAgICAgICAgICAgICA8L2gyPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTMiPgogICAgICAgICAgICAgICAge2N1cml0aWJhRmFxcy5tYXAoKGZhcSwgaW5kZXgpID0+ICgKICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e2luZGV4fSBjbGFzc05hbWU9ImJnLXdoaXRlIHJvdW5kZWQteGwgc2hhZG93LXNtIGJvcmRlciBib3JkZXItc2xhdGUtMjAwLzgwIG92ZXJmbG93LWhpZGRlbiI+CiAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiAKICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldE9wZW5GYXEob3BlbkZhcSA9PT0gaW5kZXggPyBudWxsIDogaW5kZXgpfQogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgdGV4dC1sZWZ0IHB4LTUgcHktNCBmb250LWJvbGQgdGV4dC1zbGF0ZS04MDAgZmxleCBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyIGhvdmVyOmJnLXNsYXRlLTUwIHRyYW5zaXRpb24iCiAgICAgICAgICAgICAgICAgICAgICBhcmlhLWV4cGFuZGVkPXtvcGVuRmFxID09PSBpbmRleH0KICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InByLTQgdGV4dC1iYXNlIj57ZmFxLnF9PC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgPENoZXZyb25Eb3duIGNsYXNzTmFtZT17YHRyYW5zaXRpb24tdHJhbnNmb3JtIGR1cmF0aW9uLTIwMCB0ZXh0LWJsdWUtNzAwIGZsZXgtc2hyaW5rLTAgJHtvcGVuRmFxID09PSBpbmRleCA/ICdyb3RhdGUtMTgwJyA6ICcnfWB9IC8+CiAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICAgICAge29wZW5GYXEgPT09IGluZGV4ICYmICgKICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJweC01IHBiLTUgdGV4dC1zbGF0ZS02MDAgdGV4dC1zbSBsZWFkaW5nLXJlbGF4ZWQgYm9yZGVyLXQgYm9yZGVyLXNsYXRlLTEwMCBwdC0zIj4KICAgICAgICAgICAgICAgICAgICAgICAge2ZhcS5hfQogICAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9zZWN0aW9uPgoKICAgICAgICAgICAgPFZpZGVvQ1RBIGxvY2F0aW9uPSJDdXJpdGliYSIgLz4KCiAgICAgICAgICAgIHsvKiBCYWlycm9zIFNlY3Rpb24gKi99CiAgICAgICAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0icHQtOCBib3JkZXItdC0yIGJvcmRlci1zbGF0ZS05MDAiPgogICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9InRleHQtMnhsIGZvbnQtYm9sZCB0ZXh0LXNsYXRlLTkwMCBtYi0zIj4KICAgICAgICAgICAgICAgIEJhaXJyb3MgQXRlbmRpZG9zIGVtIEN1cml0aWJhCiAgICAgICAgICAgICAgPC9oMj4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc2xhdGUtNjAwIG1iLTYgdGV4dC1zbSI+CiAgICAgICAgICAgICAgICBOb3NzYSBiYXNlIHZvbGFudGUgcGVyY29ycmUgdG9kYXMgYXMgcmVnacO1ZXMgZGEgY2FwaXRhbCBwYXJhbmFlbnNlLiBDb25maXJhIG9zIHByaW5jaXBhaXMgYmFpcnJvcyBhdGVuZGlkb3M6CiAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdyaWQtY29scy0yIHNtOmdyaWQtY29scy0zIG1kOmdyaWQtY29scy00IGdhcC0zIj4KICAgICAgICAgICAgICAgIHtbJ0NJQycsICdCYXRlbCcsICfDgWd1YSBWZXJkZScsICdDZW50cm8nLCAnUG9ydMOjbycsICdTYW50YSBGZWxpY2lkYWRlJywgJ0JvcXVlaXLDo28nLCAnU8OtdGlvIENlcmNhZG8nLCAnVWJlcmFiYScsICdCYWNhY2hlcmknLCAnUGluaGVpcmluaG8nLCAnTm92byBNdW5kbyddLm1hcChiID0+ICgKICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e2J9IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTIgYmctc2xhdGUtNTAgcC0zIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAvODAgZm9udC1tZWRpdW0gdGV4dC14cyB0ZXh0LXNsYXRlLTgwMCI+CiAgICAgICAgICAgICAgICAgICAgPE1hcFBpbiBzaXplPXsxNH0gY2xhc3NOYW1lPSJ0ZXh0LWJsdWUtNzAwIGZsZXgtc2hyaW5rLTAiIC8+IHtifQogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC02Ij4KICAgICAgICAgICAgICAgIDxMaW5rIHRvPSIvY29iZXJ0dXJhIiBjbGFzc05hbWU9InRleHQtYmx1ZS03MDAgZm9udC1ib2xkIHRleHQtc20gaG92ZXI6dW5kZXJsaW5lIGlubGluZS1mbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSI+CiAgICAgICAgICAgICAgICAgIDxzcGFuPlZlciBsaXN0YSBjb21wbGV0YSBkZSA3NCBiYWlycm9zIGRlIEN1cml0aWJhIGUgbXVuaWPDrXBpb3MgZGEgUk1DPC9zcGFuPgogICAgICAgICAgICAgICAgICA8c3Bhbj4mcmFycjs8L3NwYW4+CiAgICAgICAgICAgICAgICA8L0xpbms+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgIDxhc2lkZSBjbGFzc05hbWU9ImxnOmNvbC1zcGFuLTEiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3RpY2t5IHRvcC0yNCBzcGFjZS15LTYiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJiZy1zbGF0ZS05MDAgdGV4dC13aGl0ZSBwLTcgcm91bmRlZC0yeGwgc2hhZG93LW1kIGJvcmRlciBib3JkZXItc2xhdGUtODAwIHNwYWNlLXktNCI+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQtYmx1ZS00MDAgYmxvY2sga2lja2VyIGZvbnQtc2VtaWJvbGQiPgogICAgICAgICAgICAgICAgICBDZW50cmFsIEN1cml0aWJhCiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgICA8aDMgY2xhc3NOYW1lPSJ0ZXh0LXhsIGZvbnQtYm9sZCBsZWFkaW5nLXRpZ2h0Ij4KICAgICAgICAgICAgICAgICAgQXRlbmRpbWVudG8gVMOpY25pY28gbm8gTG9jYWwKICAgICAgICAgICAgICAgIDwvaDM+CiAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgc206dGV4dC1zbSB0ZXh0LXNsYXRlLTMwMCBsZWFkaW5nLXJlbGF4ZWQgZm9udC1saWdodCI+CiAgICAgICAgICAgICAgICAgIEF2YWxpYcOnw6NvIHByZXNlbmNpYWwgcGFyYSBkZXNlbnR1cGltZW50byBkZSBlc2dvdG9zLCBwaWFzLCByYWxvcyBlIGNhw6dhIHZhemFtZW50b3MgZW0gQ3VyaXRpYmEuCiAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIuNSBwdC0yIj4KICAgICAgICAgICAgICAgICAgPGEgCiAgICAgICAgICAgICAgICAgICAgaHJlZj17UEhPTkVfTElOS30gCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtMiBiZy1ibHVlLTYwMCBob3ZlcjpiZy1ibHVlLTUwMCB0ZXh0LXdoaXRlIHB5LTMuNSBweC00IHJvdW5kZWQteGwgZm9udC1ib2xkIHRleHQtYmFzZSBzaGFkb3cgdHJhbnNpdGlvbiIKICAgICAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgICAgIDxQaG9uZSBzaXplPXsxOH0gZmlsbD0iY3VycmVudENvbG9yIiAvPgogICAgICAgICAgICAgICAgICAgIDxzcGFuPntQSE9ORV9ESVNQTEFZfTwvc3Bhbj4KICAgICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgPGEgCiAgICAgICAgICAgICAgICAgICAgaHJlZj17V0hBVFNBUFBfTElOS30gCiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0PSJfYmxhbmsiIAogICAgICAgICAgICAgICAgICAgIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIgCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBnYXAtMiBiZy1lbWVyYWxkLTYwMCBob3ZlcjpiZy1lbWVyYWxkLTUwMCB0ZXh0LXdoaXRlIHB5LTMuNSBweC00IHJvdW5kZWQteGwgZm9udC1ib2xkIHRleHQtc20gc2hhZG93IHRyYW5zaXRpb24iCiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICA8TWVzc2FnZUNpcmNsZSBzaXplPXsxOH0gLz4KICAgICAgICAgICAgICAgICAgICA8c3Bhbj5XaGF0c0FwcCBkZSBQbGFudMOjbzwvc3Bhbj4KICAgICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InB0LTMgYm9yZGVyLXQgYm9yZGVyLXNsYXRlLTgwMCB0ZXh0LXhzIHRleHQtc2xhdGUtNDAwIj4KICAgICAgICAgICAgICAgICAgQmFzZTogUnVhIEx1aXogTWFsdGFjYSwgMzYsIENJQywgQ3VyaXRpYmEgLSBQUi4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICA8TGVhZEZvcm0gLz4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2FzaWRlPgogICAgICAgIDwvZGl2PgogICAgICA8L21haW4+CiAgICA8L2Rpdj4KICApOwp9OwoKZXhwb3J0IGRlZmF1bHQgQ3VyaXRpYmFTRU9QYWdlOwo=
+import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { 
+  Shield, 
+  Phone, 
+  MessageCircle, 
+  ChevronDown, 
+  MapPin, 
+  Award, 
+  Zap, 
+  Building2, 
+  Truck,
+  CheckCircle2,
+  FileCheck
+} from 'lucide-react';
+import { 
+  PHONE_DISPLAY, 
+  PHONE_LINK, 
+  WHATSAPP_LINK, 
+  COMPANY_ADDRESS, 
+  COMPANY_NEIGHBORHOOD, 
+  COMPANY_CITY,
+  SERVICES 
+} from '../constants';
+import EnhancedSEO from '../components/EnhancedSEO';
+import LeadForm from '../components/LeadForm';
+import VideoCTA from '../components/VideoCTA';
+import { BlogCover, BLOG_IMAGES } from '../components/BlogCover';
+
+const CuritibaSEOPage = () => {
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  const curitibaFaqs = [
+    {
+      q: "Como solicitar um orçamento de desentupimento em Curitiba?",
+      a: "Fale com a ADP por telefone ou WhatsApp e diga se o ponto afetado fica em casa, no comércio ou em uma área comum do condomínio. O orçamento depende do acesso à tubulação, do trecho afetado e do método necessário. Antes de agendar, pergunte se a avaliação tem custo; antes de autorizar o serviço, confirme o que está incluído no valor apresentado."
+    },
+    {
+      q: "Quais tipos de desentupimento são realizados em Curitiba?",
+      a: "Realizamos desobstrução de ramais de pias, ralos, vasos sanitários, caixas de gordura, colunas prediais de esgoto e redes pluviais em toda a capital paranaense."
+    },
+    {
+      q: "Onde fica a base da ADP em Curitiba?",
+      a: `Nossa sede e base operacional estão localizadas na ${COMPANY_ADDRESS}, no bairro ${COMPANY_NEIGHBORHOOD}, em ${COMPANY_CITY} - PR. A partir dessa localização estratégica, nossas equipes volantes atendem rapidamente os diversos bairros da cidade.`
+    },
+    {
+      q: "Como é confirmada a conclusão do serviço?",
+      a: "Ao término do procedimento, o fluxo da tubulação é testado na presença do cliente para comprovação da desobstrução, com orientações técnicas e registro do serviço executado."
+    },
+    {
+      q: "Como é preservada a estrutura de pisos e paredes durante o serviço?",
+      a: "A equipe verifica se é possível trabalhar pelo ralo ou pela caixa de inspeção. O método depende das condições da tubulação e, se for necessário abrir um trecho, isso deve ser informado antes do serviço."
+    }
+  ];
+
+  const curitibaSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": curitibaFaqs.map(faq => ({
+      "@type": "Question",
+      "name": faq.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": faq.a
+      }
+    }))
+  };
+
+  return (
+    <div className="bg-white">
+      <EnhancedSEO 
+        title="Desentupidora em Curitiba | Atendimento Técnico ADP"
+        description="Serviços especializados de desentupimento em Curitiba. Desobstrução de esgoto, pias, ralos, vasos sanitários e caça vazamentos com base no CIC."
+        keywords="desentupidora em curitiba, desentupimento em curitiba, desentupidora de esgoto curitiba, desentupidora cic, desentupidora batel, desentupidora agua verde"
+        canonicalPath="/desentupidora-curitiba"
+        schemaData={curitibaSchema}
+      />
+
+      {/* Hero Master SEO - Design Refinado e Autêntico */}
+      <section className="bg-slate-900 text-white pt-14 pb-20 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-12 gap-10 items-center">
+            
+            {/* Texto e Ações */}
+            <div className="lg:col-span-7 space-y-5">
+              <div className="flex items-center gap-2 font-semibold text-blue-300 kicker font-semibold">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+                <span>Base Física no CIC · Cobertura em Todos os Bairros de Curitiba</span>
+              </div>
+              
+              <h1 className="text-white font-display font-extrabold uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">
+                Desentupidora em Curitiba com Atendimento Técnico Especializado
+              </h1>
+              
+              <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
+                Soluções profissionais para desobstrução de esgotos, redes pluviais, ramais de pias e ralos em residências, condomínios e estabelecimentos comerciais de Curitiba com avaliação no local.
+              </p>
+              
+              <div className="flex flex-col sm:flex-row gap-3 pt-2">
+                <a 
+                  href={PHONE_LINK} 
+                  className="bg-blue-600 hover:bg-blue-500 text-white px-7 py-4 rounded-xl font-bold text-base sm:text-lg shadow-md transition flex items-center justify-center gap-3 text-center"
+                >
+                  <Phone size={20} fill="currentColor" />
+                  <span>Ligar: {PHONE_DISPLAY}</span>
+                </a>
+                <a 
+                  href={WHATSAPP_LINK} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="bg-emerald-600 hover:bg-emerald-500 text-white px-7 py-4 rounded-xl font-bold text-base sm:text-lg shadow-md transition flex items-center justify-center gap-3 text-center"
+                >
+                  <MessageCircle size={20} />
+                  <span>Orçamento no WhatsApp</span>
+                </a>
+              </div>
+
+              <div className="pt-4 border-t border-slate-800 grid grid-cols-3 gap-2 text-xs sm:text-sm text-slate-300">
+                <div className="flex items-center gap-1.5">
+                  <Shield size={16} className="text-blue-400 flex-shrink-0" />
+                  <span>Avaliação no Local</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <FileCheck size={16} className="text-blue-400 flex-shrink-0" />
+                  <span>Orçamento Claro</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <MapPin size={16} className="text-blue-400 flex-shrink-0" />
+                  <span>Sede no CIC</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Imagem de Capa 16:9 Logística no CIC com Logo Sobreposta */}
+            <div className="lg:col-span-5">
+              <BlogCover 
+                image={BLOG_IMAGES.CHEGADA_40MIN.image}
+                alt={BLOG_IMAGES.CHEGADA_40MIN.alt}
+                titleAttr={BLOG_IMAGES.CHEGADA_40MIN.titleAttr}
+                priority={true}
+                className="shadow-xl border border-slate-700/80"
+              />
+              <div className="mt-2 text-right">
+                <span className="text-xs text-slate-400">
+                  {BLOG_IMAGES.CHEGADA_40MIN.tag} · Curitiba CIC
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <div className="faixa-obra h-3" aria-hidden="true" />
+
+      {/* Destaques Técnicos e Estrutura */}
+      <div className="bg-slate-50 py-8 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="bg-white p-4 rounded-xl border border-slate-200/80 text-center">
+            <div className="text-lg font-bold text-slate-900 mb-0.5">Sede no CIC</div>
+            <div className="text-slate-500 text-xs font-medium">Base Própria em Curitiba</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl border border-slate-200/80 text-center">
+            <div className="text-lg font-bold text-slate-900 mb-0.5">Diagnóstico</div>
+            <div className="text-slate-500 text-xs font-medium">Avaliação no Local</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl border border-slate-200/80 text-center">
+            <div className="text-lg font-bold text-slate-900 mb-0.5">Acessos existentes</div>
+            <div className="text-slate-500 text-xs font-medium">Uso conforme avaliação</div>
+          </div>
+          <div className="bg-white p-4 rounded-xl border border-slate-200/80 text-center">
+            <div className="text-lg font-bold text-slate-900 mb-0.5">Orçamento prévio</div>
+            <div className="text-slate-500 text-xs font-medium">Aprovação antes de executar</div>
+          </div>
+        </div>
+      </div>
+
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="grid lg:grid-cols-3 gap-12">
+          <div className="lg:col-span-2 space-y-14">
+            
+            {/* Artigo Principal */}
+            <article className="prose prose-slate max-w-none text-slate-700">
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">
+                Como Atua a ADP Desentupidora em Curitiba
+              </h2>
+              <p className="leading-relaxed mb-4 text-base sm:text-lg">
+                Com base estabelecida no bairro Cidade Industrial de Curitiba (CIC), na Rua Luiz Maltaca, a <strong>ADP Desentupidora</strong> presta serviços especializados de manutenção e desobstrução hidráulica para clientes residenciais, síndicos prediais e estabelecimentos comerciais.
+              </p>
+              <p className="leading-relaxed mb-6 text-base">
+                Água voltando pelo ralo, escoamento lento e mau cheiro ajudam a indicar por onde começar a avaliação, mas não identificam sozinhos o ponto do entupimento. Em casa, informe se o problema afeta só uma pia ou vários pontos. Em condomínio, diga se também ocorre em outras unidades e avise o síndico; em comércio, informe se o retorno interrompe o uso de banheiros ou da cozinha. A equipe avalia o acesso e o estado da tubulação antes de indicar o método de desobstrução.
+              </p>
+
+              {/* Capa 16:9 Ilustrando Diferenciais da Empresa */}
+              <div className="my-8 not-prose">
+                <BlogCover 
+                  image={BLOG_IMAGES.DIFERENCIAIS_ADP.image}
+                  alt={BLOG_IMAGES.DIFERENCIAIS_ADP.alt}
+                  titleAttr={BLOG_IMAGES.DIFERENCIAIS_ADP.titleAttr}
+                  className="shadow-sm border border-slate-200"
+                />
+                <p className="text-xs text-slate-500 mt-2 text-center italic">
+                  {BLOG_IMAGES.DIFERENCIAIS_ADP.summary}
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-6 my-8 not-prose">
+                <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                  <Award className="text-blue-700 mb-3" size={30} />
+                  <h3 className="text-lg font-bold text-slate-900 mb-2">Equipamentos Profissionais</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Sondas rotativas desincrustadoras para ramais internos e hidrojateamento de alta pressão para tubulações de grande diâmetro e caixas de gordura.
+                  </p>
+                </div>
+                <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                  <Zap className="text-blue-700 mb-3" size={30} />
+                  <h3 className="text-lg font-bold text-slate-900 mb-2">Atendimento Direto</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    A equipe da ADP recebe o chamado diretamente. Informe o bairro, os pontos afetados e quando o problema começou; antes de autorizar, confirme no orçamento qual trecho será atendido e o que está incluído.
+                  </p>
+                </div>
+              </div>
+
+              {/* Bloco de Condomínios com Imagem 16:9 */}
+              <div className="my-8 not-prose bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+                <div className="grid md:grid-cols-12 gap-6 items-center">
+                  <div className="md:col-span-6">
+                    <BlogCover 
+                      image={BLOG_IMAGES.MANUTENCAO_PREVENTIVA.image}
+                      alt={BLOG_IMAGES.MANUTENCAO_PREVENTIVA.alt}
+                      titleAttr={BLOG_IMAGES.MANUTENCAO_PREVENTIVA.titleAttr}
+                    />
+                  </div>
+                  <div className="md:col-span-6 space-y-2">
+                    <span className="text-xs font-bold uppercase text-blue-700">Prédios e Condomínios</span>
+                    <h3 className="text-lg font-bold text-slate-900">Manutenção Preventiva de Colunas e Prumadas</h3>
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                      Atendimento especializado para síndicos e administradoras em Curitiba. Limpeza preventiva programada para evitar refluxo em apartamentos térreos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <h2 className="text-2xl font-bold text-slate-900 mb-4 not-prose">
+                Serviços Prestados em Curitiba
+              </h2>
+              <ul className="space-y-2 mb-6 not-prose">
+                {SERVICES.map((s) => (
+                  <li key={s.slug} className="text-sm">
+                    <Link to={`/servicos/${s.slug}`} className="text-blue-700 font-semibold hover:underline">
+                      {s.title}
+                    </Link>
+                    <span className="text-slate-600">: {s.slug === "desentupimento-de-esgoto" ? "Desobstrução de ramais e tubulações de esgoto em residências, condomínios e comércios." : s.shortDesc}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+
+            <section aria-labelledby="triagem-esgoto-curitiba" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+              <h2 id="triagem-esgoto-curitiba" className="text-2xl font-bold text-slate-900 mb-4">Entupimento no imóvel ou problema na rua?</h2>
+              <ul className="list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
+                <li><strong>Pia, ralo ou vaso sem escoar:</strong> ao pedir uma avaliação, informe quais pontos foram afetados, quando começou e em qual bairro fica o imóvel.</li>
+                <li><strong>Esgoto vazando na rua ou na calçada:</strong> comunique a <a href="https://www.sanepar.com.br/informe-um-problema" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar pelo canal oficial</a>.</li>
+                <li><strong>Esgoto voltando para dentro do imóvel:</strong> a Sanepar orienta solicitar vistoria pelo <a href="tel:08002000115" className="font-semibold text-blue-700 underline underline-offset-2">0800 200 0115</a>. O refluxo, sozinho, não indica onde está a obstrução.</li>
+              </ul>
+              <p className="mt-4 text-slate-700">Para tubulações do imóvel, veja como funciona o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">desentupimento de esgoto da ADP</Link>.</p>
+            </section>
+
+            {/* Comprehensive FAQ Section */}
+            <section className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
+              <h2 className="text-2xl font-bold text-slate-900 mb-6 text-center">
+                Perguntas Frequentes sobre Desentupimento em Curitiba
+              </h2>
+              <div className="space-y-3">
+                {curitibaFaqs.map((faq, index) => (
+                  <div key={index} className="bg-white rounded-xl shadow-sm border border-slate-200/80 overflow-hidden">
+                    <button 
+                      onClick={() => setOpenFaq(openFaq === index ? null : index)}
+                      className="w-full text-left px-5 py-4 font-bold text-slate-800 flex justify-between items-center hover:bg-slate-50 transition"
+                      aria-expanded={openFaq === index}
+                    >
+                      <span className="pr-4 text-base">{faq.q}</span>
+                      <ChevronDown className={`transition-transform duration-200 text-blue-700 flex-shrink-0 ${openFaq === index ? 'rotate-180' : ''}`} />
+                    </button>
+                    {openFaq === index && (
+                      <div className="px-5 pb-5 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-3">
+                        {faq.a}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <VideoCTA location="Curitiba" />
+
+            {/* Bairros Section */}
+            <section className="pt-8 border-t-2 border-slate-900">
+              <h2 className="text-2xl font-bold text-slate-900 mb-3">
+                Bairros Atendidos em Curitiba
+              </h2>
+              <p className="text-slate-600 mb-6 text-sm">
+                Nossa base volante percorre todas as regiões da capital paranaense. Confira os principais bairros atendidos:
+              </p>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+                {['CIC', 'Batel', 'Água Verde', 'Centro', 'Portão', 'Santa Felicidade', 'Boqueirão', 'Sítio Cercado', 'Uberaba', 'Bacacheri', 'Pinheirinho', 'Novo Mundo'].map(b => (
+                  <div key={b} className="flex items-center gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200/80 font-medium text-xs text-slate-800">
+                    <MapPin size={14} className="text-blue-700 flex-shrink-0" /> {b}
+                  </div>
+                ))}
+              </div>
+              <div className="mt-6">
+                <Link to="/cobertura" className="text-blue-700 font-bold text-sm hover:underline inline-flex items-center gap-1">
+                  <span>Ver lista completa de 74 bairros de Curitiba e municípios da RMC</span>
+                  <span>&rarr;</span>
+                </Link>
+              </div>
+            </section>
+          </div>
+
+          <aside className="lg:col-span-1">
+            <div className="sticky top-24 space-y-6">
+              <div className="bg-slate-900 text-white p-7 rounded-2xl shadow-md border border-slate-800 space-y-4">
+                <span className="text-blue-400 block kicker font-semibold">
+                  Central Curitiba
+                </span>
+                <h3 className="text-xl font-bold leading-tight">
+                  Atendimento Técnico no Local
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                  Avaliação presencial para desentupimento de esgotos, pias, ralos e caça vazamentos em Curitiba.
+                </p>
+                
+                <div className="space-y-2.5 pt-2">
+                  <a 
+                    href={PHONE_LINK} 
+                    className="flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white py-3.5 px-4 rounded-xl font-bold text-base shadow transition"
+                  >
+                    <Phone size={18} fill="currentColor" />
+                    <span>{PHONE_DISPLAY}</span>
+                  </a>
+                  
+                  <a 
+                    href={WHATSAPP_LINK} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white py-3.5 px-4 rounded-xl font-bold text-sm shadow transition"
+                  >
+                    <MessageCircle size={18} />
+                    <span>WhatsApp de Plantão</span>
+                  </a>
+                </div>
+
+                <div className="pt-3 border-t border-slate-800 text-xs text-slate-400">
+                  Base: Rua Luiz Maltaca, 36, CIC, Curitiba - PR.
+                </div>
+              </div>
+
+              <LeadForm />
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  );
+};
+
+export default CuritibaSEOPage;
