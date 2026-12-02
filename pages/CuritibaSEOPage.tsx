@@ -172,8 +172,8 @@ const CuritibaSEOPage = () => {
             <div className="text-slate-500 text-xs font-medium">Uso conforme avaliação</div>
           </div>
           <div className="bg-white p-4 rounded-xl border border-slate-200/80 text-center">
-            <div className="text-lg font-bold text-slate-900 mb-0.5">Garantia</div>
-            <div className="text-slate-500 text-xs font-medium">Comprovante Técnico</div>
+            <div className="text-lg font-bold text-slate-900 mb-0.5">Orçamento prévio</div>
+            <div className="text-slate-500 text-xs font-medium">Aprovação antes de executar</div>
           </div>
         </div>
       </div>
@@ -191,7 +191,7 @@ const CuritibaSEOPage = () => {
                 Com base estabelecida no bairro Cidade Industrial de Curitiba (CIC), na Rua Luiz Maltaca, a <strong>ADP Desentupidora</strong> presta serviços especializados de manutenção e desobstrução hidráulica para clientes residenciais, síndicos prediais e estabelecimentos comerciais.
               </p>
               <p className="leading-relaxed mb-6 text-base">
-                Entupimentos na rede de esgoto provocam refluxo de detritos, proliferação de odores desagradáveis e risco iminente de contaminação. Para solucionar essas emergências, utilizamos equipamentos mecânicos rotativos com cabos de aço espirais flexíveis e hidrojateamento de alta pressão, que realizam a raspagem interna das canalizações sem comprometer a estrutura das tubulações.
+                Água voltando pelo ralo, escoamento lento e mau cheiro ajudam a indicar por onde começar a avaliação, mas não identificam sozinhos o ponto do entupimento. Em casa, informe se o problema afeta só uma pia ou vários pontos. Em condomínio, diga se também ocorre em outras unidades e avise o síndico; em comércio, informe se o retorno interrompe o uso de banheiros ou da cozinha. A equipe avalia o acesso e o estado da tubulação antes de indicar o método de desobstrução.
               </p>
 
               {/* Capa 16:9 Ilustrando Diferenciais da Empresa */}
@@ -219,7 +219,7 @@ const CuritibaSEOPage = () => {
                   <Zap className="text-blue-700 mb-3" size={30} />
                   <h3 className="text-lg font-bold text-slate-900 mb-2">Atendimento Direto</h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Operação própria, sem intermediários, garantindo responsabilidade técnica e preço justo avaliado presencialmente no local.
+                    A equipe da ADP recebe o chamado diretamente. Informe o bairro, os pontos afetados e quando o problema começou; antes de autorizar, confirme no orçamento qual trecho será atendido e o que está incluído.
                   </p>
                 </div>
               </div>
