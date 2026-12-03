@@ -298,23 +298,23 @@ const CuritibaSEOPage = () => {
             <VideoCTA location="Curitiba" />
 
             {/* Bairros Section */}
-            <section className="pt-8 border-t-2 border-slate-900">
-              <h2 className="text-2xl font-bold text-slate-900 mb-3">
+            <section id="bairros-curitiba" className="pt-8 border-t-2 border-slate-900 scroll-mt-28" aria-labelledby="bairros-curitiba-titulo">
+              <h2 id="bairros-curitiba-titulo" className="text-2xl font-bold text-slate-900 mb-3">
                 Bairros Atendidos em Curitiba
               </h2>
               <p className="text-slate-600 mb-6 text-sm">
-                Nossa base volante percorre todas as regiões da capital paranaense. Confira os principais bairros atendidos:
+                A equipe atende a partir da base no CIC. Escolha seu bairro abaixo para ver as orientações locais ou consulte a área de cobertura se ele não estiver nesta seleção.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-                {['CIC', 'Batel', 'Água Verde', 'Centro', 'Portão', 'Santa Felicidade', 'Boqueirão', 'Sítio Cercado', 'Uberaba', 'Bacacheri', 'Pinheirinho', 'Novo Mundo'].map(b => (
-                  <div key={b} className="flex items-center gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200/80 font-medium text-xs text-slate-800">
-                    <MapPin size={14} className="text-blue-700 flex-shrink-0" /> {b}
-                  </div>
+                {[["CIC","cic"],["Batel","batel"],["Água Verde","agua-verde"],["Centro","centro"],["Portão","portao"],["Santa Felicidade","santa-felicidade"],["Boqueirão","boqueirao"],["Sítio Cercado","sitio-cercado"],["Uberaba","uberaba"],["Bacacheri","bacacheri"],["Pinheirinho","pinheirinho"],["Novo Mundo","novo-mundo"]].map(([b, slug]) => (
+                  <Link key={slug} to={`/local/bairro/${slug}`} className="flex min-h-12 items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm font-medium text-slate-900 underline underline-offset-2 hover:border-blue-700 hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    <MapPin size={14} aria-hidden="true" className="text-blue-700 flex-shrink-0" /> {b}
+                  </Link>
                 ))}
               </div>
               <div className="mt-6">
                 <Link to="/cobertura" className="text-blue-700 font-bold text-sm hover:underline inline-flex items-center gap-1">
-                  <span>Ver lista completa de 74 bairros de Curitiba e municípios da RMC</span>
+                  <span>Ver bairros e cidades na área de cobertura</span>
                   <span>&rarr;</span>
                 </Link>
               </div>
