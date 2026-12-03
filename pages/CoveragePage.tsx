@@ -28,7 +28,7 @@ const CoveragePage: React.FC = () => {
   // 11 Cidades Metropolitanas Principais
   const confirmedCities = CONFIRMED_METROPOLITAN_CITIES;
 
-  // 74 Bairros Oficiais de Curitiba (excluindo os 71 consolidados)
+  // Guias de bairros de Curitiba disponíveis após as consolidações
   const officialBairros = NEIGHBORHOODS.filter(n => !CONSOLIDATED_BAIRROS[toSlug(n)]);
 
   const filteredCities = confirmedCities.filter(city => 
@@ -96,7 +96,7 @@ const CoveragePage: React.FC = () => {
                 </div>
                 <h2 className="text-2xl font-bold text-slate-900">Desentupidora em Curitiba</h2>
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  Consulte nossa página principal sobre a operação em Curitiba, com atendimento volante direto nos 74 bairros oficiais e avaliação presencial.
+                  Consulte o guia de Curitiba para entender como funciona a avaliação no local e o que informar ao pedir atendimento. Use a busca para encontrar um guia de bairro.
                 </p>
                 <div>
                   <Link 
@@ -173,7 +173,7 @@ const CoveragePage: React.FC = () => {
               <MapPin className="text-blue-700" size={24} />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900">Bairros Oficiais de Curitiba</h2>
-                <p className="text-xs text-slate-500">74 bairros com cobertura de equipes volantes</p>
+                <p className="text-xs text-slate-500">Guias de bairros disponíveis para consulta</p>
               </div>
             </div>
             
