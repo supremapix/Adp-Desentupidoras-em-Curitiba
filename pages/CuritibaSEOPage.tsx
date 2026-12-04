@@ -269,6 +269,15 @@ const CuritibaSEOPage = () => {
               <p className="mt-4 text-slate-700">Para tubulações do imóvel, veja como funciona o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">desentupimento de esgoto da ADP</Link>.</p>
             </section>
 
+            <section id="entupimento-recorrente" aria-labelledby="entupimento-recorrente-titulo" className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 scroll-mt-28">
+              <h2 id="entupimento-recorrente-titulo" className="text-2xl font-bold text-slate-900 mb-3">O entupimento voltou depois do serviço. O que informar?</h2>
+              <p className="text-slate-700 mb-4 leading-relaxed">Diga quanto tempo passou até o problema voltar, se o mesmo ponto foi afetado e se algum outro ralo, pia ou vaso passou a escoar mal. Se tiver o orçamento ou a ordem de serviço anterior, confira qual trecho foi atendido. Isso ajuda na nova avaliação, mas não confirma a causa do retorno.</p>
+              <ul className="list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
+                <li><strong>Travou de novo ou está transbordando?</strong> Evite usar os pontos afetados e avise se o retorno atingiu outros ambientes ou unidades. Consulte o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">atendimento de desentupimento de esgoto</Link>.</li>
+                <li><strong>O problema vai e volta no mesmo trecho?</strong> Pergunte se vale avaliar com <Link to="/servicos/video-inspecao" className="font-semibold text-blue-700 underline underline-offset-2">vídeo inspeção da tubulação</Link>. A câmera não desentope o cano; ela ajuda a observar o trecho acessível, quando as condições permitem.</li>
+              </ul>
+            </section>
+
             {/* Comprehensive FAQ Section */}
             <section className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
               <h2 className="text-2xl font-bold text-slate-900 mb-6 text-center">
