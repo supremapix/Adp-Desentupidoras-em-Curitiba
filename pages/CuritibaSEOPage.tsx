@@ -278,6 +278,16 @@ const CuritibaSEOPage = () => {
               </ul>
             </section>
 
+            <section id="ralo-volta-ao-dar-descarga" aria-labelledby="ralo-volta-descarga-titulo" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 scroll-mt-28">
+              <h2 id="ralo-volta-descarga-titulo" className="text-2xl font-bold text-slate-900 mb-3">A água sobe pelo ralo quando você dá descarga?</h2>
+              <p className="text-slate-700 leading-relaxed">Quando a descarga faz a água subir em outro ponto, como o ralo do box ou da lavanderia, informe isso primeiro ao pedir ajuda. Essa ligação entre os sintomas é mais útil do que dizer apenas que um ralo entupiu, mas não mostra por si só onde está o bloqueio.</p>
+              <ul className="list-disc pl-5 space-y-3 mt-4 text-slate-700 leading-relaxed">
+                <li><strong>Em casa:</strong> diga qual vaso foi usado, por onde a água voltou e se outros banheiros foram afetados. Não repita a descarga para testar se já houve retorno.</li>
+                <li><strong>Em prédio:</strong> avise o síndico ou a portaria e informe o andar. Se outro morador já relatou um problema, diga em qual unidade ocorreu; não é preciso pedir que façam testes.</li>
+              </ul>
+              <p className="mt-4 text-slate-700">Evite usar os pontos afetados até a avaliação. Para entender como é feita a triagem, veja o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">serviço de desentupimento de esgoto</Link>.</p>
+            </section>
+
             {/* Comprehensive FAQ Section */}
             <section className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
               <h2 className="text-2xl font-bold text-slate-900 mb-6 text-center">
