@@ -288,6 +288,16 @@ const CuritibaSEOPage = () => {
               <p className="mt-4 text-slate-700">Evite usar os pontos afetados até a avaliação. Para entender como é feita a triagem, veja o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">serviço de desentupimento de esgoto</Link>.</p>
             </section>
 
+            <section id="ralo-transborda-na-chuva" aria-labelledby="ralo-chuva-titulo" className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 scroll-mt-28">
+              <h2 id="ralo-chuva-titulo" className="text-2xl font-bold text-slate-900 mb-3">O ralo transborda só quando chove?</h2>
+              <p className="text-slate-700 leading-relaxed">Se o retorno aparece durante a chuva, observe de um local seco se a água se acumula primeiro no quintal ou se volta por um ralo interno. Informe se o problema para quando a chuva passa e se a rua também alagou. Não abra caixas nem entre em área alagada para localizar a origem.</p>
+              <ul className="list-disc pl-5 space-y-3 mt-4 text-slate-700 leading-relaxed">
+                <li><strong>Só na área externa:</strong> ao pedir a avaliação, diga onde a água empoça e qual foi o primeiro ponto a transbordar. Informe se o ponto recebe água de calhas ou do piso, caso já saiba.</li>
+                <li><strong>Também dentro do imóvel:</strong> informe quais ralos ou vasos foram afetados. Em condomínio, avise o síndico ou a portaria e diga se houve retorno em área comum ou em outras unidades.</li>
+              </ul>
+              <p className="mt-4 text-slate-700">A <a href="https://www.sanepar.com.br/sites/default/files/2025-07/guia-do-cliente-sanepar.pdf#page=24" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar orienta que a água da chuva siga por uma rede separada do esgoto</a>. A coincidência com o temporal não identifica o ponto do bloqueio. Se houver indícios de retorno de esgoto no imóvel, veja os sinais e como solicitar uma avaliação no <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">guia de desentupimento de esgoto</Link>.</p>
+            </section>
+
             {/* Comprehensive FAQ Section */}
             <section className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
               <h2 className="text-2xl font-bold text-slate-900 mb-6 text-center">
