@@ -298,6 +298,16 @@ const CuritibaSEOPage = () => {
               <p className="mt-4 text-slate-700">A <a href="https://www.sanepar.com.br/sites/default/files/2025-07/guia-do-cliente-sanepar.pdf#page=24" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar orienta que a água da chuva siga por uma rede separada do esgoto</a>. A coincidência com o temporal não identifica o ponto do bloqueio. Se houver indícios de retorno de esgoto no imóvel, veja os sinais e como solicitar uma avaliação no <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">guia de desentupimento de esgoto</Link>.</p>
             </section>
 
+
+            <section id="pia-restaurante-entupida" aria-labelledby="pia-restaurante-titulo" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 scroll-mt-28">
+              <h2 id="pia-restaurante-titulo" className="text-2xl font-bold text-slate-900 mb-3">Pia de restaurante entupida em Curitiba: o que informar?</h2>
+              <p className="text-slate-700 leading-relaxed">Ao chamar uma desentupidora, diga se a água parou em uma pia ou se outras cubas e ralos da cozinha também ficaram lentos. A caixa de gordura é um dos pontos que podem precisar de avaliação, mas o sintoma sozinho não localiza o entupimento.</p>
+              <ul className="list-disc pl-5 space-y-3 mt-4 text-slate-700 leading-relaxed">
+                <li><strong>Antes da visita:</strong> informe o bairro, o horário em que o problema começou e se a cozinha precisa parar. Se souber, diga onde fica o acesso à caixa de gordura e quando foi a última limpeza.</li>
+                <li><strong>Antes de aprovar:</strong> confirme se o orçamento cobre a desobstrução da tubulação, a limpeza da caixa ou as duas coisas. Evite usar a pia afetada se a água estiver voltando.</li>
+              </ul>
+              <p className="mt-4 text-slate-700">A <a href="https://www.curitiba.pr.gov.br/conteudo/perguntas-frequentes-sobre-esgoto/342" className="font-semibold text-blue-700 underline underline-offset-2">Prefeitura de Curitiba explica a função da caixa de gordura e a importância da limpeza periódica</a>. Para entender como a ADP avalia a rede do imóvel, consulte o <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">serviço de desentupimento de esgoto</Link>.</p>
+            </section>
             {/* Comprehensive FAQ Section */}
             <section className="bg-slate-50 p-8 rounded-2xl border border-slate-200">
               <h2 className="text-2xl font-bold text-slate-900 mb-6 text-center">
