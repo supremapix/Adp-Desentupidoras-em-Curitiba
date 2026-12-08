@@ -259,8 +259,24 @@ const CuritibaSEOPage = () => {
               </ul>
             </article>
 
+            <nav id="guia-por-sintoma" aria-labelledby="guia-por-sintoma-titulo" className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 scroll-mt-28">
+              <h2 id="guia-por-sintoma-titulo" className="text-2xl font-bold text-slate-900 mb-3">Qual problema você percebeu?</h2>
+              <p className="text-slate-700 leading-relaxed">Vá direto ao seu caso para entender o que observar, o que informar e quando avisar o condomínio ou a Sanepar.</p>
+              <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {[
+                  ["#triagem-esgoto-curitiba", "Esgoto na rua ou voltando no imóvel"],
+                  ["#entupimento-recorrente", "Entupimento que voltou após o serviço"],
+                  ["#ralo-volta-ao-dar-descarga", "Ralo sobe ao dar descarga"],
+                  ["#ralo-transborda-na-chuva", "Ralo transborda durante a chuva"],
+                  ["#pia-restaurante-entupida", "Pia da cozinha do restaurante entupida"]
+                ].map(([href, label]) => (
+                  <li key={href}><a href={href} className="flex min-h-[44px] items-center rounded-lg border border-slate-200 px-3 py-2 font-semibold text-blue-800 underline underline-offset-2 hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">{label}</a></li>
+                ))}
+              </ul>
+            </nav>
+
             <section aria-labelledby="triagem-esgoto-curitiba" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
-              <h2 id="triagem-esgoto-curitiba" className="text-2xl font-bold text-slate-900 mb-4">Entupimento no imóvel ou problema na rua?</h2>
+              <h2 id="triagem-esgoto-curitiba" className="text-2xl font-bold text-slate-900 mb-4 scroll-mt-28">Entupimento no imóvel ou problema na rua?</h2>
               <ul className="list-disc pl-5 space-y-3 text-slate-700 leading-relaxed">
                 <li><strong>Pia, ralo ou vaso sem escoar:</strong> ao pedir uma avaliação, informe quais pontos foram afetados, quando começou e em qual bairro fica o imóvel.</li>
                 <li><strong>Esgoto vazando na rua ou na calçada:</strong> comunique a <a href="https://www.sanepar.com.br/informe-um-problema" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar pelo canal oficial</a>.</li>
@@ -295,7 +311,7 @@ const CuritibaSEOPage = () => {
                 <li><strong>Só na área externa:</strong> ao pedir a avaliação, diga onde a água empoça e qual foi o primeiro ponto a transbordar. Informe se o ponto recebe água de calhas ou do piso, caso já saiba.</li>
                 <li><strong>Também dentro do imóvel:</strong> informe quais ralos ou vasos foram afetados. Em condomínio, avise o síndico ou a portaria e diga se houve retorno em área comum ou em outras unidades.</li>
               </ul>
-              <p className="mt-4 text-slate-700">A <a href="https://www.sanepar.com.br/sites/default/files/2025-07/guia-do-cliente-sanepar.pdf#page=24" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar orienta que a água da chuva siga por uma rede separada do esgoto</a>. A coincidência com o temporal não identifica o ponto do bloqueio. Se houver indícios de retorno de esgoto no imóvel, veja os sinais e como solicitar uma avaliação no <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">guia de desentupimento de esgoto</Link>.</p>
+              <p className="mt-4 text-slate-700">A <a href="https://www.sanepar.com.br/noticias/sanepar-alerta-veja-o-que-fazer-para-evitar-transtornos-em-temporais" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar orienta que a água da chuva siga por uma rede separada do esgoto</a>. A coincidência com o temporal não identifica o ponto do bloqueio. Se houver indícios de retorno de esgoto no imóvel, veja os sinais e como solicitar uma avaliação no <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">guia de desentupimento de esgoto</Link>.</p>
             </section>
 
 
