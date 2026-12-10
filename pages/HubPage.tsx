@@ -184,6 +184,109 @@ const HUBS: Record<string, HubData> = {
       { q: 'Atendem condomínios e empresas?', a: 'Sim. Atendemos residências, condomínios, restaurantes, comércios e indústrias, com ordem de serviço e nota fiscal para quem precisa comprovar o atendimento.' },
     ],
   },
+
+  valor: {
+    path: '/quanto-custa-desentupidora-curitiba',
+    title: 'Quanto custa uma desentupidora em Curitiba? | ADP Serviços',
+    description: 'Quanto custa desentupir pia, vaso, ralo ou esgoto em Curitiba? Entenda o que forma o valor, sem preço inventado: a ADP avalia no local e informa o orçamento antes de começar.',
+    kicker: 'Quanto custa · Desentupidora em Curitiba',
+    h1: 'Quanto custa uma desentupidora em Curitiba?',
+    intro: [
+      'Quem pesquisa "quanto custa uma desentupidora" quer uma resposta direta — e a resposta honesta é: depende do que a avaliação encontra. Um ralo de banheiro obstruído com cabelo e sabão não é o mesmo serviço que uma rede de esgoto tomada por raízes ou uma caixa de gordura de restaurante. Qualquer preço fechado passado por telefone, sem ninguém ver a tubulação, é chute — e chute em emergência costuma virar surpresa na hora de pagar.',
+      'Na ADP Desentupidora, com base no CIC, na Rua Luiz Maltaca, 36, o técnico avalia no local, explica o método indicado e informa o orçamento antes de qualquer procedimento começar. Você aprova, a gente executa e testa o escoamento na sua presença. Nesta página você entende o que forma o valor e como comparar orçamentos sem cair em armadilha.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-chegada-40-minutos-desentupidora-rapida-curitiba-16-91.jpg',
+    imageAlt: 'Encanador apresentando orçamento de desentupimento em Curitiba',
+    whatsappMessage: 'Olá! Quero saber quanto custa o serviço de desentupidora. Pode me passar uma avaliação?',
+    sections: [
+      {
+        heading: 'O que forma o valor do desentupimento',
+        paragraphs: [
+          'Cinco fatores pesam no orçamento: o ponto entupido (pia, vaso, ralo, caixa de gordura ou rede coletora), a extensão e o diâmetro da tubulação, o tipo de obstrução (gordura, cabelo, papel, raízes, objetos), o acesso ao local — caixa de inspeção visível facilita, tubulação enterrada sem acesso exige mais trabalho — e o equipamento necessário, da máquina rotativa ao hidrojateamento e à vídeo inspeção.',
+          'Também contam a distância até o endereço e o horário do atendimento: um chamado emergencial de madrugada mobiliza equipe fora do horário comercial. Por isso, ao chamar no WhatsApp (41) 98517-1966, descreva os sintomas, o bairro e se há retorno de esgoto: quanto mais completa a descrição, mais precisa a orientação inicial da central.',
+        ],
+      },
+      {
+        heading: 'Por que desconfiar de preço fechado por telefone',
+        paragraphs: [
+          'Empresas sérias não fecham valor sem avaliar, porque o problema real só aparece no local: às vezes o "entupimento simples" é uma caixa de gordura saturada; outras, o retorno no ralo vem de um cano deformado. Quem promete um valor fixo sem ver tende a compensar depois, cobrando adicionais que não foram combinados.',
+          'O caminho seguro é o inverso: avaliação no local, método explicado, orçamento informado antes de começar e registro em ordem de serviço. Se o valor não couber no seu bolso, você não é obrigado a aprovar — o importante é decidir com a informação na mão, não com o serviço já feito.',
+        ],
+      },
+      {
+        heading: 'Como economizar sem piorar o problema',
+        paragraphs: [
+          'Chame cedo: obstrução parcial, com escoamento lento, costuma ser mais simples de resolver do que retorno total de esgoto. Evite produtos químicos e água fervente em tubulação de PVC — além do risco, eles podem danificar o encanamento e encarecer o reparo. Não tente desmontar sifões e conexões se não tiver prática: um vazamento criado na tentativa vira um segundo serviço.',
+          'Para condomínios, restaurantes e comércios, a manutenção preventiva — limpeza programada de caixa de gordura e inspeção periódica da rede — evita a emergência em horário de movimento, que é o cenário mais caro e mais estressante. A ADP atende residências e empresas em toda Curitiba e na Região Metropolitana, com nota fiscal para quem precisa comprovar.',
+        ],
+      },
+      {
+        heading: 'Formas de pagamento e o que está incluído',
+        paragraphs: [
+          'O orçamento informado antes do início é o valor do serviço combinado: avaliação, execução com o equipamento indicado e testes de escoamento ao final, na sua presença. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+          'Se durante a execução a equipe encontrar algo diferente do avaliado — por exemplo, um cano rompido que exige abertura — o trabalho para e a nova situação é explicada e orçada antes de continuar. Nada é feito sem a sua aprovação.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês passam o preço pelo WhatsApp?', a: 'A central orienta pelo WhatsApp (41) 98517-1966 a partir da descrição do problema, mas o valor final é informado após a avaliação no local, antes de começar o serviço. Preço fechado sem avaliar costuma gerar surpresa depois.' },
+      { q: 'A avaliação tem custo?', a: 'Informe seu bairro e o problema ao chamar: a central explica as condições da visita e do orçamento antes do deslocamento, sem compromisso de aprovar o serviço.' },
+      { q: 'O que mais influencia o valor?', a: 'O ponto entupido, a extensão e o diâmetro da tubulação, o tipo de obstrução, o acesso ao local, o equipamento necessário, a distância e o horário do atendimento.' },
+      { q: 'Vocês aceitam cartão e PIX?', a: 'Sim: PIX, cartão de crédito ou débito e dinheiro. Condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.' },
+      { q: 'Se eu não aprovar o orçamento, sou obrigado a fazer?', a: 'Não. O orçamento é informado antes de qualquer procedimento e o serviço só começa com a sua aprovação.' },
+    ],
+  },
+  urgente: {
+    path: '/desentupidora-urgente-curitiba',
+    title: 'Desentupidora urgente em Curitiba — hoje | ADP Serviços',
+    description: 'Precisa de desentupidora urgente hoje em Curitiba? Esgoto voltando, vaso ou pia entupidos: chame a ADP no WhatsApp (41) 98517-1966, informe o bairro e consulte a equipe disponível.',
+    kicker: 'Desentupidora urgente · Atendimento hoje em Curitiba',
+    h1: 'Desentupidora urgente em Curitiba: atendimento para hoje',
+    intro: [
+      'Esgoto retornando pelo ralo, vaso transbordando, pia da cozinha parada com a casa cheia: quando o problema é urgente, você não precisa de promessa bonita — precisa de uma equipe a caminho. A ADP Desentupidora, com base no CIC, na Rua Luiz Maltaca, 36, atende chamados urgentes em Curitiba e na Região Metropolitana, conforme a escala e a disponibilidade das equipes.',
+      'Chame agora no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro, o que está acontecendo e a urgência. A central verifica a equipe mais próxima, combina a previsão de chegada e o técnico informa o valor no local, antes de começar. Sem prazo fixo inventado e sem surpresa no pagamento.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-chegada-40-minutos-desentupidora-rapida-curitiba-16-97.jpg',
+    imageAlt: 'Encanador atendendo vaso sanitário entupido com urgência em Curitiba',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora urgente hoje em Curitiba. Podem me atender?',
+    sections: [
+      {
+        heading: 'O que conta como urgência de desentupidora',
+        paragraphs: [
+          'Retorno de esgoto dentro de casa, vaso sanitário entupido em imóvel com um único banheiro, caixa de gordura transbordando, pia de restaurante parada em horário de funcionamento e mau cheiro forte com água voltando pelos ralos são urgências reais: cada hora de espera aumenta o dano, o odor e o risco para a saúde.',
+          'Já o ralo que escoa devagar, sem retorno, pode ser agendado com calma em horário comercial. Ao chamar, descreva os sintomas como eles são — a central ajuda a classificar a urgência e prioriza quem está com esgoto dentro de casa.',
+        ],
+      },
+      {
+        heading: 'O que fazer nos primeiros minutos',
+        paragraphs: [
+          'Pare de usar o ponto entupido: cada descarga ou torneira aberta empurra mais água para o retorno. Se houver vazamento junto, feche o registro geral. Afaste crianças e animais da água de esgoto e, se possível, deixe livre o acesso à caixa de inspeção ou à caixa de gordura.',
+          'Não jogue soda cáustica nem outros químicos no encanamento: o risco de queimadura é real e o produto pode danificar a tubulação, dificultando o trabalho da máquina rotativa. Também evite forçar desentupidores e cabos caseiros em vasos e ralos — objetos empurrados para dentro da rede transformam um serviço simples em um mais complexo.',
+        ],
+      },
+      {
+        heading: 'Como o atendimento urgente funciona',
+        paragraphs: [
+          'Você chama, informa bairro e problema, e a central consulta a equipe disponível mais próxima da sua região — no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Centro, no Portão e nos demais bairros, além de São José dos Pinhais, Colombo, Pinhais, Araucária e outras cidades da Região Metropolitana.',
+          'No local, o técnico avalia a tubulação, explica o método — máquina rotativa, hidrojateamento ou vídeo inspeção — e informa o orçamento antes de iniciar. Aprovado, o serviço é executado e o escoamento é testado na sua presença, com registro em ordem de serviço.',
+        ],
+      },
+      {
+        heading: 'Urgência hoje, sem cair em golpe',
+        paragraphs: [
+          'Na pressa, muita gente aceita qualquer valor. Proteja-se: exija o orçamento antes de começar, desconfie de preço fechado por telefone sem avaliação e de quem só fala o valor com o serviço feito. Empresa séria tem endereço, telefone fixo e registro do atendimento — a ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br.',
+          'Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal. Urgência não precisa significar falta de transparência.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês atendem ainda hoje?', a: 'Chamados urgentes são atendidos conforme a escala e a disponibilidade das equipes em Curitiba e Região Metropolitana. Chame no WhatsApp (41) 98517-1966 informando bairro e problema para consultar a disponibilidade de hoje.' },
+      { q: 'Quanto tempo leva para chegar?', a: 'A previsão de chegada é combinada no chamado, conforme a localização e a agenda da equipe. Não prometemos prazo fixo para toda a cidade — prometemos previsão combinada e valor informado antes de começar.' },
+      { q: 'O valor da urgência é informado antes?', a: 'Sim. O técnico avalia no local e informa o orçamento antes de qualquer procedimento, inclusive em atendimento urgente. O serviço só começa com a sua aprovação.' },
+      { q: 'Quais urgências vocês resolvem?', a: 'Retorno de esgoto, vaso, pia e ralo entupidos, caixa de gordura transbordando, limpeza de fossa, caça-vazamentos com geofone e hidrojateamento de redes.' },
+      { q: 'Atendem restaurante e condomínio com urgência?', a: 'Sim. Atendemos residências, restaurantes, comércios, condomínios e indústrias, com ordem de serviço e nota fiscal para quem precisa comprovar o atendimento.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -376,7 +479,11 @@ function HubPage({ data }: { data: HubData }) {
         </div>
 
         <p className="mt-8 text-slate-700">
-          Veja também: <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
+          Veja também: <Link to="/desentupidora-perto-de-mim" className="font-bold text-red-800 underline underline-offset-2">Desentupidora perto de mim</Link> ·{' '}
+          <Link to="/encanador-24h-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador 24h em Curitiba</Link> ·{' '}
+          <Link to="/quanto-custa-desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Quanto custa uma desentupidora</Link> ·{' '}
+          <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
+          <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
           <Link to="/duvidas" className="font-bold text-red-800 underline underline-offset-2">Dúvidas frequentes</Link>
         </p>
@@ -391,4 +498,12 @@ export function DesentupidoraPertoDeMim() {
 
 export function Encanador24hCuritiba() {
   return <HubPage data={HUBS.encanador24h} />;
+}
+
+export function QuantoCustaDesentupidora() {
+  return <HubPage data={HUBS.valor} />;
+}
+
+export function DesentupidoraUrgenteCuritiba() {
+  return <HubPage data={HUBS.urgente} />;
 }
