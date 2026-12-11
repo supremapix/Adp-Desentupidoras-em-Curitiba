@@ -12,7 +12,7 @@ import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
 import CuritibaSEOPage from './pages/CuritibaSEOPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
-import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba } from './pages/HubPage';
+import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba } from './pages/HubPage';
 import NotFound from './pages/NotFound';
 
 export const AppRoutes: React.FC = () => {
@@ -25,6 +25,8 @@ export const AppRoutes: React.FC = () => {
         <Route path="/encanador-24h-curitiba" element={<Encanador24hCuritiba />} />
         <Route path="/quanto-custa-desentupidora-curitiba" element={<QuantoCustaDesentupidora />} />
         <Route path="/desentupidora-urgente-curitiba" element={<DesentupidoraUrgenteCuritiba />} />
+        <Route path="/desentupidora-24-horas-curitiba" element={<Desentupidora24HorasCuritiba />} />
+        <Route path="/encanador-perto-de-mim-curitiba" element={<EncanadorPertoDeMimCuritiba />} />
         <Route path="/local/cidade/:city/:bairro" element={<MetroNeighborhoodPage />} />
         <Route path="/local/:type/:slug" element={<LocationPage />} />
         <Route path="/servicos/:slug" element={<ServicePage />} />

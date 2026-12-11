@@ -287,6 +287,109 @@ const HUBS: Record<string, HubData> = {
       { q: 'Atendem restaurante e condomínio com urgência?', a: 'Sim. Atendemos residências, restaurantes, comércios, condomínios e indústrias, com ordem de serviço e nota fiscal para quem precisa comprovar o atendimento.' },
     ],
   },
+
+  desentupidora24h: {
+    path: '/desentupidora-24-horas-curitiba',
+    title: 'Desentupidora 24 horas em Curitiba | ADP Serviços',
+    description: 'Desentupidora 24 horas em Curitiba e Região Metropolitana: esgoto voltando, vaso, pia e ralo entupidos a qualquer hora. Chame a ADP no WhatsApp (41) 98517-1966 e consulte a equipe.',
+    kicker: 'Desentupidora 24 horas · Curitiba e Região Metropolitana',
+    h1: 'Desentupidora 24 horas em Curitiba: chame a qualquer hora',
+    intro: [
+      'Entupimento não marca hora: o esgoto volta de madrugada, o vaso entope no domingo, a caixa de gordura transborda no meio do almoço de família. Quem procura uma desentupidora 24 horas em Curitiba precisa de uma empresa que atenda o chamado a qualquer hora e organize a equipe conforme a urgência — é assim que a ADP Desentupidora trabalha, com base no CIC, na Rua Luiz Maltaca, 36.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro e o que está acontecendo. A central consulta a escala e a disponibilidade das equipes, combina a previsão de chegada e o técnico informa o valor no local, antes de qualquer procedimento. Atendimento emergencial sem prazo fixo inventado e sem surpresa no pagamento.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-chegada-40-minutos-desentupidora-rapida-curitiba-16-92.jpg',
+    imageAlt: 'Equipamento de hidrojateamento desentupindo tubulação em Curitiba',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora 24 horas em Curitiba. Podem me atender agora?',
+    sections: [
+      {
+        heading: 'Quando chamar a desentupidora 24 horas',
+        paragraphs: [
+          'Retorno de esgoto dentro de casa, vaso sanitário entupido em imóvel com um único banheiro, pia de cozinha parada, caixa de gordura transbordando e mau cheiro forte com água voltando pelos ralos são casos para chamar na hora, seja dia, noite, fim de semana ou feriado. Cada hora de espera aumenta o dano, o odor e o risco para a saúde da família.',
+          'Se o problema for apenas um ralo escoando devagar, sem retorno, o atendimento pode ser programado em horário comercial. Descreva os sintomas ao chamar: a central ajuda a classificar a urgência e prioriza quem está com esgoto dentro de casa.',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento a qualquer hora',
+        paragraphs: [
+          'Você chama, informa bairro, problema e urgência, e a central verifica a equipe disponível mais próxima da sua região — no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão e nos demais bairros de Curitiba, além de São José dos Pinhais, Colombo, Pinhais, Araucária e outras cidades da Região Metropolitana.',
+          'No local, o técnico avalia a tubulação, explica o método indicado — máquina rotativa com cabos de aço, hidrojateamento de alta pressão ou vídeo inspeção — e informa o orçamento antes de iniciar. Aprovado, o serviço é executado, o escoamento é testado na sua presença e o atendimento fica registrado em ordem de serviço.',
+        ],
+      },
+      {
+        heading: 'O que fazer enquanto a equipe não chega',
+        paragraphs: [
+          'Pare de usar o ponto entupido: cada descarga ou torneira aberta empurra mais água para o retorno. Se houver vazamento junto, feche o registro geral. Afaste crianças e animais da água de esgoto e deixe livre o acesso à caixa de inspeção ou à caixa de gordura, se souber onde ficam.',
+          'Não jogue soda cáustica nem produtos químicos no encanamento: o risco de queimadura é real e o produto pode danificar a tubulação de PVC, dificultando o trabalho da máquina. Também evite forçar cabos caseiros em vasos e ralos — objetos empurrados para dentro da rede transformam um serviço simples em um mais complexo.',
+        ],
+      },
+      {
+        heading: 'Valor transparente, também de madrugada',
+        paragraphs: [
+          'O valor de um atendimento fora do horário comercial depende do problema encontrado, do equipamento necessário e do acesso à tubulação. Por isso a ADP avalia no local e informa o orçamento antes de começar, inclusive à noite e em fins de semana. Você só aprova se concordar — nada é feito sem a sua autorização.',
+          'Desconfie de preço fechado por telefone sem avaliação e de quem só revela o valor com o serviço já feito. Empresa séria tem endereço e telefone fixo: a ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês atendem desentupimento de madrugada e em feriado?', a: 'A ADP mantém suporte voltado a atendimentos emergenciais em Curitiba e Região Metropolitana, conforme a escala e a disponibilidade das equipes. Chame no WhatsApp (41) 98517-1966 informando bairro e urgência para consultar a disponibilidade do momento.' },
+      { q: 'Quanto tempo a desentupidora leva para chegar?', a: 'A previsão de chegada é combinada no chamado, conforme a localização e a agenda da equipe. Não prometemos prazo fixo para toda a cidade — prometemos previsão combinada e valor informado antes de começar.' },
+      { q: 'O preço do atendimento noturno é informado antes?', a: 'Sim. O técnico avalia no local e informa o orçamento antes de qualquer procedimento, também em atendimentos de madrugada, fim de semana e feriado. O serviço só começa com a sua aprovação.' },
+      { q: 'Quais serviços a desentupidora 24 horas faz?', a: 'Desentupimento de esgoto, vasos, pias e ralos, limpeza de caixa de gordura e de fossa, hidrojateamento, caça-vazamentos com geofone, limpeza de caixa d’água e vídeo inspeção de tubulações.' },
+      { q: 'Precisa quebrar piso ou parede para desentupir?', a: 'Na maioria dos casos, não. As máquinas rotativas entram por ralos, vasos e caixas de inspeção e contornam as curvas da tubulação. Se a avaliação indicar cano rompido ou deformado, a equipe explica a situação antes de qualquer abertura.' },
+    ],
+  },
+  encanadorPerto: {
+    path: '/encanador-perto-de-mim-curitiba',
+    title: 'Encanador perto de mim em Curitiba | ADP Serviços',
+    description: 'Procurando um encanador perto de você em Curitiba ou na Região Metropolitana? Encanadores da ADP atendem do CIC a todos os bairros, com avaliação no local e valor antes de começar.',
+    kicker: 'Encanador perto de mim · Curitiba e Região Metropolitana',
+    h1: 'Encanador perto de mim: atendimento em Curitiba e Região Metropolitana',
+    intro: [
+      'Vazamento pingando, torneira que não fecha, descarga vazando, ralo voltando: quando o problema aparece, a busca é por um encanador perto de mim, que chegue logo, explique o que encontrou e resolva sem enrolação. Os encanadores da ADP têm base no CIC, na Rua Luiz Maltaca, 36, e de lá atendem todos os bairros de Curitiba e as cidades da Região Metropolitana.',
+      'Perto, para a gente, não é só distância no mapa: é você falar direto com a central pelo WhatsApp (41) 98517-1966, informar seu bairro e o problema, receber uma previsão de chegada combinada conforme a localização e a agenda, e saber o valor do serviço antes de qualquer procedimento começar.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-chegada-40-minutos-desentupidora-rapida-curitiba-16-94.jpg',
+    imageAlt: 'Encanador conferindo tubulação e registros em condomínio de Curitiba',
+    whatsappMessage: 'Olá! Procurei um encanador perto de mim e achei o site da ADP. Preciso de atendimento, pode me ajudar?',
+    sections: [
+      {
+        heading: 'Como funciona o atendimento do encanador perto de você',
+        paragraphs: [
+          'Você chama no WhatsApp (41) 98517-1966 ou liga para (41) 3345-1194, conta o que está acontecendo — vazamento, entupimento, mau cheiro, caixa d’água, fossa cheia — e informa o bairro ou a cidade. Com essas informações, a central verifica a equipe mais próxima da sua região e combina a previsão de chegada.',
+          'No local, o encanador avalia a tubulação, identifica a causa do problema e explica o método indicado: máquina rotativa, hidrojateamento, caça-vazamentos com geofone ou vídeo inspeção, conforme o caso. O orçamento é informado antes de iniciar, e o serviço só começa com a sua aprovação. Ao final, tudo é testado na sua presença.',
+        ],
+      },
+      {
+        heading: 'Encanadores nos bairros de Curitiba e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos residências, comércios, restaurantes, condomínios e indústrias em toda a capital: no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba e em todos os demais bairros. Cada bairro tem uma página própria aqui no site, com orientações para a sua região — é só escolher abaixo.',
+          'Na Região Metropolitana, atendemos São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura. Para localidades mais distantes, o atendimento pode ser programado conforme a rota do dia.',
+        ],
+      },
+      {
+        heading: 'Quanto custa um encanador perto de mim?',
+        paragraphs: [
+          'O valor depende do que a avaliação encontra: tipo de problema, extensão e diâmetro da tubulação, acesso ao ponto do serviço e equipamento necessário. Por isso, desconfie de preço fechado por telefone sem ninguém ver o problema — e também de quem só fala o valor depois de terminar.',
+          'Na ADP, o técnico avalia no local e informa o orçamento claro antes de começar qualquer procedimento. Você aprova, a gente executa, testa com você e registra o atendimento em ordem de serviço. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+        ],
+      },
+      {
+        heading: 'Sinais de que você precisa de um encanador agora',
+        paragraphs: [
+          'Conta de água subindo sem explicação, umidade ou mofo na parede, som de água correndo com tudo fechado, ralo voltando, vaso borbulhando e mau cheiro persistente são sinais de vazamento ou obstrução na rede — e eles pioram com o tempo, não melhoram sozinhos. Vazamento escondido, além do desperdício, pode danificar estrutura, piso e móveis.',
+          'Enquanto a equipe não chega, feche o registro se houver vazamento ativo, não use o ponto entupido e evite produtos químicos no encanamento: além de perigosos, eles podem danificar a tubulação e dificultar o trabalho. Se o problema for retorno de esgoto, evite contato com a água.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês atendem perto do meu bairro em Curitiba?', a: 'Sim. A base da ADP fica no CIC e as equipes atendem todos os bairros de Curitiba e as cidades da Região Metropolitana. Informe seu bairro no WhatsApp (41) 98517-1966 para receber a previsão de chegada conforme a localização e a agenda.' },
+      { q: 'Quanto tempo demora para o encanador chegar?', a: 'A previsão de chegada é combinada quando você chama, conforme a distância e a agenda do dia — não prometemos um prazo fixo para toda a cidade. Informe endereço, acesso e urgência para a central consultar a equipe mais próxima.' },
+      { q: 'Vocês encontram vazamento sem quebrar a parede?', a: 'Sim. O caça-vazamentos usa geofone eletrônico para localizar vazamentos não visíveis sem sair quebrando. A abertura, quando necessária, é pontual e só é feita depois que a equipe explica a situação e o orçamento.' },
+      { q: 'O valor é informado antes do serviço?', a: 'Sim. O técnico avalia no local, explica o método indicado e informa o orçamento antes de iniciar. O serviço só começa com a sua aprovação, e ao final tudo é testado na sua presença.' },
+      { q: 'Quais serviços os encanadores da ADP fazem?', a: 'Desentupimento de esgoto, pias, ralos e vasos, limpeza de fossa e de caixa d’água, caça-vazamentos com geofone, hidrojateamento e vídeo inspeção de tubulações.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -482,6 +585,8 @@ function HubPage({ data }: { data: HubData }) {
           Veja também: <Link to="/desentupidora-perto-de-mim" className="font-bold text-red-800 underline underline-offset-2">Desentupidora perto de mim</Link> ·{' '}
           <Link to="/encanador-24h-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador 24h em Curitiba</Link> ·{' '}
           <Link to="/quanto-custa-desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Quanto custa uma desentupidora</Link> ·{' '}
+          <Link to="/desentupidora-24-horas-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora 24 horas</Link> ·{' '}
+          <Link to="/encanador-perto-de-mim-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador perto de mim</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -506,4 +611,12 @@ export function QuantoCustaDesentupidora() {
 
 export function DesentupidoraUrgenteCuritiba() {
   return <HubPage data={HUBS.urgente} />;
+}
+
+export function Desentupidora24HorasCuritiba() {
+  return <HubPage data={HUBS.desentupidora24h} />;
+}
+
+export function EncanadorPertoDeMimCuritiba() {
+  return <HubPage data={HUBS.encanadorPerto} />;
 }
