@@ -37,6 +37,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/desentupidora-urgente-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/desentupidora-24-horas-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/encanador-perto-de-mim-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/encanadores-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/caca-vazamentos-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },

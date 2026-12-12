@@ -390,6 +390,109 @@ const HUBS: Record<string, HubData> = {
       { q: 'Quais serviços os encanadores da ADP fazem?', a: 'Desentupimento de esgoto, pias, ralos e vasos, limpeza de fossa e de caixa d’água, caça-vazamentos com geofone, hidrojateamento e vídeo inspeção de tubulações.' },
     ],
   },
+
+  encanadores: {
+    path: '/encanadores-em-curitiba',
+    title: 'Encanadores em Curitiba | ADP Serviços',
+    description: 'Encanadores em Curitiba e Região Metropolitana: desentupimento, caça-vazamentos, hidrojateamento, fossa e caixa d’água. ADP no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Encanadores · Curitiba e Região Metropolitana',
+    h1: 'Encanadores em Curitiba: equipe da ADP em todos os bairros',
+    intro: [
+      'Procurar encanadores em Curitiba é procurar quem resolva o problema inteiro, não só o sintoma: o vazamento escondido atrás da parede, o esgoto que volta toda semana, a caixa de gordura que transborda, a fossa cheia, a caixa d’água que precisa de limpeza. Os encanadores da ADP Desentupidora têm base no CIC, na Rua Luiz Maltaca, 36, e atendem residências, condomínios, comércios, restaurantes e indústrias em toda a capital e na Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro e o que está acontecendo. A central combina a previsão de chegada conforme a localização e a agenda, o técnico avalia no local, explica o método indicado e informa o valor antes de qualquer procedimento. Você só aprova se concordar — sem preço fechado no escuro e sem surpresa no final.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/adp-desentupidora-equipe-fazendinha.jpg',
+    imageAlt: 'Encanador da ADP Desentupidora uniformizado em Curitiba',
+    whatsappMessage: 'Olá! Procurei encanadores em Curitiba e achei o site da ADP. Preciso de atendimento, pode me ajudar?',
+    sections: [
+      {
+        heading: 'O que os encanadores da ADP fazem',
+        paragraphs: [
+          'Desentupimento de esgoto, pias, ralos e vasos com máquina rotativa e cabos de aço; hidrojateamento de alta pressão para redes e galerias; caça-vazamentos com geofone eletrônico para localizar vazamentos não visíveis sem sair quebrando; limpeza de fossa e de caixa de gordura; limpeza e higienização de caixa d’água; e vídeo inspeção para diagnosticar a tubulação por dentro antes de qualquer obra.',
+          'Na maioria dos casos o serviço é feito pelos acessos existentes — ralos, vasos e caixas de inspeção — sem quebrar piso ou parede. Quando a avaliação indica cano rompido, raiz na rede ou deformação, a equipe mostra o que encontrou e explica as opções antes de qualquer abertura.',
+        ],
+      },
+      {
+        heading: 'Encanadores nos bairros de Curitiba e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba. Cada bairro tem página própria aqui no site — escolha a sua região abaixo.',
+          'Na Região Metropolitana, os encanadores atendem São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+        ],
+      },
+      {
+        heading: 'Como escolher encanadores de confiança em Curitiba',
+        paragraphs: [
+          'Empresa séria tem endereço, telefone fixo e registro do atendimento: a ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Desconfie de quem passa preço fechado por telefone sem ver o problema e de quem só revela o valor com o serviço já feito.',
+          'Aqui, o técnico avalia no local, explica a causa, o método e o orçamento antes de iniciar. Aprovado, executa, testa o escoamento ou o reparo na sua presença e registra tudo em ordem de serviço. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar os encanadores',
+        paragraphs: [
+          'Ralo escoando cada vez mais devagar, vaso borbulhando, mau cheiro persistente, conta de água subindo sem explicação, umidade ou mofo na parede e som de água correndo com tudo fechado são sinais de obstrução ou vazamento na rede — e eles pioram com o tempo, não melhoram sozinhos.',
+          'Enquanto a equipe não chega, feche o registro se houver vazamento ativo, pare de usar o ponto entupido e evite soda cáustica e produtos químicos no encanamento: além do risco de queimadura, eles podem danificar a tubulação de PVC e dificultar o trabalho da máquina.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês atendem encanadores em todos os bairros de Curitiba?', a: 'Sim. A base da ADP fica no CIC, na Rua Luiz Maltaca, 36, e as equipes atendem todos os bairros de Curitiba e as cidades da Região Metropolitana. Informe seu bairro no WhatsApp (41) 98517-1966 para receber a previsão de chegada.' },
+      { q: 'Quanto custam os encanadores em Curitiba?', a: 'O valor depende do problema encontrado, do acesso à tubulação e do equipamento necessário. O técnico avalia no local e informa o orçamento antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Precisa quebrar piso ou parede?', a: 'Na maioria dos casos, não. Máquina rotativa, hidrojateamento, geofone e vídeo inspeção trabalham pelos acessos existentes. Se houver cano rompido, a equipe explica a situação e o orçamento antes de qualquer abertura.' },
+      { q: 'Vocês atendem condomínios e empresas?', a: 'Sim, residências, condomínios, comércios, restaurantes e indústrias, com ordem de serviço e nota fiscal para condomínios e empresas que solicitarem.' },
+      { q: 'Atendem emergência fora do horário comercial?', a: 'A ADP mantém suporte voltado a atendimentos emergenciais conforme a escala e a disponibilidade das equipes. Chame no WhatsApp (41) 98517-1966 informando bairro e urgência para consultar a disponibilidade do momento.' },
+    ],
+  },
+  cacaVazamentos: {
+    path: '/caca-vazamentos-em-curitiba',
+    title: 'Caça-vazamentos em Curitiba sem quebrar | ADP Serviços',
+    description: 'Caça-vazamentos em Curitiba com geofone eletrônico: localize vazamento escondido sem sair quebrando parede ou piso. ADP no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Caça-vazamentos · Curitiba e Região Metropolitana',
+    h1: 'Caça-vazamentos em Curitiba: encontre o vazamento sem quebrar tudo',
+    intro: [
+      'Conta de água subindo, parede úmida, mofo aparecendo, som de água correndo com tudo fechado: vazamento escondido não se resolve quebrando a casa inteira no chute. O caça-vazamentos da ADP usa geofone eletrônico para escutar a rede e localizar o ponto do vazamento em Curitiba e na Região Metropolitana, com abertura pontual só onde realmente precisa — quando precisa.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e descreva os sinais. A central combina a previsão de chegada conforme o bairro e a agenda; no local, o técnico faz a varredura, indica o ponto provável, explica o reparo necessário e informa o valor antes de qualquer procedimento.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-hidrojateamento-desentupimento-sem-quebrar-16-9.jpg',
+    imageAlt: 'Técnico de caça-vazamentos com geofone eletrônico em parede de Curitiba',
+    whatsappMessage: 'Olá! Preciso de caça-vazamentos em Curitiba, acho que tenho um vazamento escondido. Podem me ajudar?',
+    sections: [
+      {
+        heading: 'Como funciona o caça-vazamentos com geofone',
+        paragraphs: [
+          'O geofone amplifica o ruído da água escapando pela tubulação pressurizada. O técnico percorre os trechos da rede — cavalete, ramais, paredes e piso — comparando a intensidade do som até isolar o ponto de maior ruído, que indica onde o vazamento está. Assim, a abertura, quando necessária, é pequena e no lugar certo.',
+          'Antes da varredura, a equipe confere registros, válvulas de descarga, caixa d’água e pontos visíveis, porque parte dos “vazamentos escondidos” está em boias, registros e conexões acessíveis. Encontrada a causa, você recebe a explicação e o orçamento do reparo antes de aprovar qualquer quebra.',
+        ],
+      },
+      {
+        heading: 'Sinais de vazamento escondido',
+        paragraphs: [
+          'Hidrômetro girando com todos os pontos fechados, conta de água bem acima do consumo habitual, umidade ou bolhas na pintura, mofo em parede que não faz divisa com banheiro, piso estufando e barulho de água em horário de silêncio são os sinais mais comuns. Vazamento na rede de esgoto aparece de outro jeito: mau cheiro persistente e umidade junto a ralos e caixas de inspeção.',
+          'Não espere o problema “secar sozinho”: vazamento contínuo desperdiça água, pode danificar estrutura, piso, móveis e ainda gerar infiltração no imóvel do vizinho. Quanto antes localizar, menor a abertura e menor o custo do reparo.',
+        ],
+      },
+      {
+        heading: 'Caça-vazamentos nos bairros e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos casas, apartamentos, condomínios, comércios e indústrias no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba e em todos os demais bairros de Curitiba, além de São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré e Piraquara.',
+          'Em condomínios, a varredura ajuda a separar o que é vazamento da unidade do que é da área comum, com registro em ordem de serviço para a administração. Informe ao chamar se o imóvel é casa, apartamento ou comércio e onde os sinais apareceram — isso agiliza a triagem.',
+        ],
+      },
+      {
+        heading: 'Valor do caça-vazamentos: transparente, antes de começar',
+        paragraphs: [
+          'O valor depende do tamanho da rede a varrer, do tipo de imóvel e do reparo necessário depois de localizado o ponto. Por isso a ADP avalia no local e informa o orçamento antes de iniciar — nada de preço fechado por telefone sem ver a rede, e nada de revelar o valor só depois de quebrar.',
+          'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'O caça-vazamentos encontra vazamento sem quebrar?', a: 'A localização é feita com geofone eletrônico, sem quebra. A abertura só acontece se o reparo exigir acesso ao cano — e nesse caso ela é pontual, no ponto localizado, depois que a equipe explica a situação e o orçamento.' },
+      { q: 'Como saber se tenho vazamento escondido?', a: 'Feche todos os pontos de água e observe o hidrômetro: se ele continuar girando, há consumo sem uso. Conta subindo, umidade, mofo e som de água com tudo fechado também são sinais fortes.' },
+      { q: 'Vocês consertam o vazamento depois de localizar?', a: 'Sim. Localizado o ponto, o técnico explica o reparo indicado e o orçamento; aprovado, a equipe executa e testa a rede na sua presença, com registro em ordem de serviço.' },
+      { q: 'Atendem apartamento e condomínio?', a: 'Sim. A varredura com geofone ajuda a identificar se o vazamento é da unidade ou da área comum, e o atendimento fica registrado para a administração do condomínio.' },
+      { q: 'Quanto custa o caça-vazamentos em Curitiba?', a: 'Depende do tamanho da rede, do tipo de imóvel e do reparo necessário. O valor é informado no local, antes de qualquer procedimento, e o serviço só começa com a sua aprovação.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -587,6 +690,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/quanto-custa-desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Quanto custa uma desentupidora</Link> ·{' '}
           <Link to="/desentupidora-24-horas-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora 24 horas</Link> ·{' '}
           <Link to="/encanador-perto-de-mim-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador perto de mim</Link> ·{' '}
+          <Link to="/encanadores-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanadores em Curitiba</Link> ·{' '}
+          <Link to="/caca-vazamentos-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Caça-vazamentos em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -619,4 +724,12 @@ export function Desentupidora24HorasCuritiba() {
 
 export function EncanadorPertoDeMimCuritiba() {
   return <HubPage data={HUBS.encanadorPerto} />;
+}
+
+export function EncanadoresCuritiba() {
+  return <HubPage data={HUBS.encanadores} />;
+}
+
+export function CacaVazamentosCuritiba() {
+  return <HubPage data={HUBS.cacaVazamentos} />;
 }
