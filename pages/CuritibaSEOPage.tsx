@@ -267,6 +267,7 @@ const CuritibaSEOPage = () => {
                   ["#triagem-esgoto-curitiba", "Esgoto na rua ou voltando no imóvel"],
                   ["#entupimento-recorrente", "Entupimento que voltou após o serviço"],
                   ["#ralo-volta-ao-dar-descarga", "Ralo sobe ao dar descarga"],
+                  ["#vaso-entupido", "Só o vaso sanitário entupiu"],
                   ["#ralo-transborda-na-chuva", "Ralo transborda durante a chuva"],
                   ["#pia-restaurante-entupida", "Pia da cozinha do restaurante entupida"]
                 ].map(([href, label]) => (
@@ -328,6 +329,16 @@ const CuritibaSEOPage = () => {
               <p className="mt-4 text-slate-700">A <a href="https://www.sanepar.com.br/noticias/sanepar-alerta-veja-o-que-fazer-para-evitar-transtornos-em-temporais" className="font-semibold text-blue-700 underline underline-offset-2">Sanepar orienta que a água da chuva siga por uma rede separada do esgoto</a>. A coincidência com o temporal não identifica o ponto do bloqueio. Se houver indícios de retorno de esgoto no imóvel, veja os sinais e como solicitar uma avaliação no <Link to="/servicos/desentupimento-de-esgoto" className="font-semibold text-blue-700 underline underline-offset-2">guia de desentupimento de esgoto</Link>.</p>
             </section>
 
+
+            <section id="vaso-entupido" aria-labelledby="vaso-entupido-titulo" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 scroll-mt-28">
+              <h2 id="vaso-entupido-titulo" className="text-2xl font-bold text-slate-900 mb-3">Vaso sanitário entupido em Curitiba: o que fazer antes de chamar?</h2>
+              <p className="text-slate-700 leading-relaxed mb-3">Se o nível da água subiu e não baixou normalmente, não dê outra descarga para testar. Observe apenas o que já aconteceu: a água ficou represada só no vaso ou também voltou pelo ralo do banheiro?</p>
+              <ul className="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
+                <li><strong>Só o vaso:</strong> diga desde quando ele não escoa e se caiu algum objeto ou se usaram algum produto na tentativa de desentupir. Não acrescente outro produto nem tente retirar um objeto preso às cegas.</li>
+                <li><strong>Mais de um ponto:</strong> informe se outros ralos ou vasos já estavam lentos. Em prédio, avise a portaria ou o síndico se o problema também atingiu outra unidade. Isso orienta a avaliação, mas não confirma o ponto do bloqueio.</li>
+              </ul>
+              <p className="mt-3 text-slate-700 leading-relaxed">Ao falar com a ADP, informe o bairro e se há risco de transbordar. Se a água já está voltando por outro ponto, veja <a href="#ralo-volta-ao-dar-descarga" className="font-semibold text-blue-800 underline underline-offset-2">o que relatar quando o ralo sobe ao dar descarga</a>.</p>
+            </section>
 
             <section id="pia-restaurante-entupida" aria-labelledby="pia-restaurante-titulo" className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 scroll-mt-28">
               <h2 id="pia-restaurante-titulo" className="text-2xl font-bold text-slate-900 mb-3">Pia de restaurante entupida em Curitiba: o que informar?</h2>
