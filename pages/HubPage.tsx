@@ -493,6 +493,109 @@ const HUBS: Record<string, HubData> = {
       { q: 'Quanto custa o caça-vazamentos em Curitiba?', a: 'Depende do tamanho da rede, do tipo de imóvel e do reparo necessário. O valor é informado no local, antes de qualquer procedimento, e o serviço só começa com a sua aprovação.' },
     ],
   },
+  caixaDagua: {
+    path: '/limpeza-de-caixa-dagua-em-curitiba',
+    title: 'Limpeza de caixa d’água em Curitiba | ADP Serviços',
+    description: 'Limpeza e higienização de caixa d’água em Curitiba e Região Metropolitana para casas, condomínios e empresas. ADP no CIC, WhatsApp (41) 98517-1966, valor informado antes de começar.',
+    kicker: 'Limpeza de caixa d’água · Curitiba e Região Metropolitana',
+    h1: 'Limpeza de caixa d’água em Curitiba para casas e condomínios',
+    intro: [
+      'A água que sai da torneira passa pela caixa d’água antes de chegar ao copo, ao banho e à comida. Com o tempo, o reservatório acumula sedimentos, lodo e microrganismos — e tampa mal vedada ainda deixa entrar poeira, insetos e sujeira do telhado. A limpeza de caixa d’água da ADP higieniza reservatórios residenciais, comerciais e de condomínios em Curitiba e na Região Metropolitana, com base no CIC, na Rua Luiz Maltaca, 36.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro, o tamanho aproximado da caixa e se é casa, apartamento, condomínio ou empresa. A central combina o agendamento conforme a rota e a agenda, e o valor é informado antes de qualquer procedimento começar.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-chegada-40-minutos-desentupidora-rapida-curitiba-16-93.jpg',
+    imageAlt: 'Kit de limpeza e higienização de caixa d’água em Curitiba',
+    whatsappMessage: 'Olá! Preciso de limpeza de caixa d’água em Curitiba. Podem me passar as informações?',
+    sections: [
+      {
+        heading: 'Como funciona a limpeza da caixa d’água',
+        paragraphs: [
+          'O serviço começa pelo fechamento do registro e pelo esvaziamento controlado do reservatório. Depois, a equipe remove sedimentos e lodo do fundo, escova paredes e tampa, enxágua e faz a desinfecção do reservatório antes de liberar o reabastecimento. Ao final, a tampa é recolocada e vedada, e a equipe confere boia, extravasor e possíveis vazamentos visíveis.',
+          'Se durante a limpeza forem encontrados trincas, tampa danificada, boia com defeito ou sinais de vazamento, a equipe mostra o problema e explica as opções antes de qualquer reparo adicional. Nada é feito sem a sua aprovação, e o atendimento fica registrado em ordem de serviço.',
+        ],
+      },
+      {
+        heading: 'Sinais de que a caixa d’água precisa de limpeza',
+        paragraphs: [
+          'Água com gosto, cheiro ou cor alterados, partículas saindo da torneira, coceira na pele após o banho, tampa quebrada ou deslocada e reservatório sem limpeza há muito tempo são sinais de alerta. Em condomínios e empresas, a higienização periódica também ajuda a manter a qualidade da água para todos os usuários e a comprovar a manutenção quando solicitado.',
+          'Não tente limpar reservatório alto ou de difícil acesso por conta própria: subir em telhado, entrar em caixa d’água e manusear produto de desinfecção sem equipamento de proteção envolve risco de queda e de contaminação. Deixe o acesso livre, avise os moradores sobre a interrupção temporária e deixe o restante com a equipe.',
+        ],
+      },
+      {
+        heading: 'Limpeza de caixa d’água nos bairros e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos casas, condomínios, comércios, restaurantes, clínicas e indústrias no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba e em todos os demais bairros de Curitiba, além de São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré e Piraquara.',
+          'Para condomínios, o agendamento pode ser combinado com a administração para avisar os moradores e reduzir o transtorno da interrupção. Informe ao chamar a quantidade de reservatórios e a capacidade aproximada, se souber — isso agiliza a triagem e o orçamento.',
+        ],
+      },
+      {
+        heading: 'Valor da limpeza de caixa d’água: antes de começar',
+        paragraphs: [
+          'O valor depende da capacidade do reservatório, da quantidade de caixas, do acesso (telhado, laje, casa de máquinas) e das condições encontradas. Por isso a ADP informa o orçamento antes de iniciar, sem preço fechado no escuro e sem surpresa depois do serviço feito.',
+          'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês limpam caixa d’água de condomínio e empresa?', a: 'Sim. Atendemos casas, apartamentos, condomínios, comércios, restaurantes, clínicas e indústrias em Curitiba e Região Metropolitana, com agendamento combinado e registro em ordem de serviço.' },
+      { q: 'Preciso esvaziar a caixa antes da equipe chegar?', a: 'Não precisa. A equipe fecha o registro e faz o esvaziamento controlado. Se puder, avise os moradores sobre a interrupção temporária e deixe o acesso ao reservatório livre.' },
+      { q: 'A limpeza inclui desinfecção?', a: 'Sim: remoção de sedimentos, escovação, enxágue e desinfecção do reservatório, com recolocação e vedação da tampa ao final.' },
+      { q: 'Quanto custa limpar a caixa d’água em Curitiba?', a: 'Depende da capacidade, da quantidade de reservatórios e do acesso. O valor é informado antes de qualquer procedimento, e o serviço só começa com a sua aprovação.' },
+      { q: 'Vocês atendem fora de Curitiba?', a: 'Sim, atendemos a Região Metropolitana, incluindo São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré e Piraquara, conforme a rota e a agenda.' },
+    ],
+  },
+  mauCheiro: {
+    path: '/mau-cheiro-de-esgoto-em-curitiba',
+    title: 'Mau cheiro de esgoto em Curitiba: causas e solução | ADP',
+    description: 'Mau cheiro de esgoto voltando pelo ralo em Curitiba? Veja as causas mais comuns e chame a ADP no WhatsApp (41) 98517-1966: avaliação no local e valor antes de começar.',
+    kicker: 'Mau cheiro de esgoto · Curitiba e Região Metropolitana',
+    h1: 'Mau cheiro de esgoto em Curitiba: por que volta pelo ralo e como resolver',
+    intro: [
+      'Cheiro de esgoto no banheiro, na cozinha ou na área de serviço não é “normal da casa antiga”: é sinal de que algo na rede não está vedando, escoando ou ventilando como deveria. Sifão seco, caixa de gordura saturada, ralo sem fecho hídrico, obstrução parcial e vazamento escondido estão entre as causas mais comuns — e cada uma pede uma solução diferente.',
+      'A ADP Desentupidora, com base no CIC, na Rua Luiz Maltaca, 36, avalia o problema no local em Curitiba e na Região Metropolitana, explica a causa encontrada e informa o valor antes de qualquer procedimento. Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 informando o bairro e onde o cheiro aparece.',
+    ],
+    image: 'https://img.supremasite.com.br/adp/blog-caca-vazamento-ultrassom-curitiba-16-9.jpg',
+    imageAlt: 'Ralo de banheiro com mau cheiro de esgoto em Curitiba',
+    whatsappMessage: 'Olá! Estou com mau cheiro de esgoto voltando pelo ralo em Curitiba. Podem me ajudar?',
+    sections: [
+      {
+        heading: 'Causas mais comuns do mau cheiro de esgoto',
+        paragraphs: [
+          'O sifão e o fecho hídrico do ralo funcionam como uma barreira de água contra os gases da rede. Quando o banheiro fica muito tempo sem uso, essa água evapora e o cheiro sobe. Caixa de gordura cheia, restos acumulados na tubulação, obstrução parcial que retém matéria orgânica e vedação ressecada do vaso sanitário também produzem odor persistente.',
+          'Quando o mau cheiro vem acompanhado de borbulhamento no vaso, escoamento lento ou retorno de água pelos ralos, a causa costuma estar mais adiante na rede: obstrução, caixa de inspeção saturada ou problema de ventilação. Nesses casos, perfume e produto químico só mascaram — a rede precisa ser avaliada.',
+        ],
+      },
+      {
+        heading: 'O que você pode verificar antes de chamar',
+        paragraphs: [
+          'Despeje água nos ralos pouco usados para refazer o fecho hídrico e observe se o cheiro diminui. Confira se a caixa de gordura está cheia, se há vazamento sob pias e se o vaso está firme no piso, sem balançar. Anote quando o cheiro piora — ao dar descarga, ao usar a máquina de lavar, em dias de chuva — porque esse padrão ajuda muito na triagem.',
+          'Evite soda cáustica e produtos químicos fortes no encanamento: além do risco de queimadura, eles podem danificar a tubulação de PVC e dificultar o trabalho da máquina. Se houver retorno de esgoto, pare de usar o ponto, afaste crianças e animais da água e chame a equipe.',
+        ],
+      },
+      {
+        heading: 'Como a ADP resolve o mau cheiro na origem',
+        paragraphs: [
+          'No local, o técnico avalia ralos, sifões, caixa de gordura, caixas de inspeção e o escoamento da rede. Conforme a causa, a solução pode ser desentupimento com máquina rotativa, limpeza de caixa de gordura, hidrojateamento da rede, caça-vazamentos com geofone ou vídeo inspeção para enxergar a tubulação por dentro antes de qualquer obra.',
+          'Na maioria dos casos o serviço é feito pelos acessos existentes, sem quebrar piso ou parede. Se a avaliação indicar cano rompido ou deformado, a equipe mostra o que encontrou, explica as opções e orça antes de qualquer abertura. Ao final, o escoamento é testado na sua presença.',
+        ],
+      },
+      {
+        heading: 'Atendimento nos bairros e valor transparente',
+        paragraphs: [
+          'Atendemos residências, condomínios, restaurantes e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba e em todos os demais bairros de Curitiba, além de São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré e Piraquara.',
+          'O valor depende da causa encontrada e do equipamento necessário, por isso é informado no local, antes de começar. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Por que o mau cheiro de esgoto volta pelo ralo?', a: 'As causas mais comuns são sifão ou fecho hídrico seco, caixa de gordura saturada, obstrução parcial na rede, vedação do vaso ressecada e vazamento escondido. A avaliação no local identifica qual é o seu caso.' },
+      { q: 'Jogar água no ralo resolve o mau cheiro?', a: 'Se a causa for fecho hídrico seco em ralo pouco usado, sim, temporariamente. Se o cheiro voltar rápido ou vier com borbulhamento e escoamento lento, a causa está na rede e precisa de avaliação.' },
+      { q: 'Produto químico resolve mau cheiro de esgoto?', a: 'Não resolve a causa e pode danificar a tubulação de PVC, além do risco de queimadura. O correto é identificar a origem do odor e tratar a rede.' },
+      { q: 'Precisa quebrar piso ou parede para resolver?', a: 'Na maioria dos casos, não. Máquina rotativa, hidrojateamento, geofone e vídeo inspeção trabalham pelos acessos existentes. Abertura só é indicada se houver cano rompido, e sempre orçada antes.' },
+      { q: 'Quanto custa resolver o mau cheiro de esgoto?', a: 'Depende da causa encontrada e do equipamento necessário. O técnico avalia no local e informa o orçamento antes de qualquer procedimento — o serviço só começa com a sua aprovação.' },
+    ],
+  },
+
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -692,6 +795,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-perto-de-mim-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador perto de mim</Link> ·{' '}
           <Link to="/encanadores-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanadores em Curitiba</Link> ·{' '}
           <Link to="/caca-vazamentos-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Caça-vazamentos em Curitiba</Link> ·{' '}
+          <Link to="/limpeza-de-caixa-dagua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa d’água em Curitiba</Link> ·{' '}
+          <Link to="/mau-cheiro-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Mau cheiro de esgoto em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -732,4 +837,12 @@ export function EncanadoresCuritiba() {
 
 export function CacaVazamentosCuritiba() {
   return <HubPage data={HUBS.cacaVazamentos} />;
+}
+
+export function LimpezaCaixaDaguaCuritiba() {
+  return <HubPage data={HUBS.caixaDagua} />;
+}
+
+export function MauCheiroEsgotoCuritiba() {
+  return <HubPage data={HUBS.mauCheiro} />;
 }

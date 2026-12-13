@@ -39,6 +39,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/encanador-perto-de-mim-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/encanadores-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/caca-vazamentos-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/limpeza-de-caixa-dagua-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/mau-cheiro-de-esgoto-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
