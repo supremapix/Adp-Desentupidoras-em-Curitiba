@@ -12,7 +12,7 @@ import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
 import CuritibaSEOPage from './pages/CuritibaSEOPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
-import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba } from './pages/HubPage';
+import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba } from './pages/HubPage';
 import NotFound from './pages/NotFound';
 
 export const AppRoutes: React.FC = () => {
@@ -31,6 +31,8 @@ export const AppRoutes: React.FC = () => {
         <Route path="/caca-vazamentos-em-curitiba" element={<CacaVazamentosCuritiba />} />
         <Route path="/limpeza-de-caixa-dagua-em-curitiba" element={<LimpezaCaixaDaguaCuritiba />} />
         <Route path="/mau-cheiro-de-esgoto-em-curitiba" element={<MauCheiroEsgotoCuritiba />} />
+        <Route path="/limpeza-de-fossa-em-curitiba" element={<LimpezaFossaCuritiba />} />
+        <Route path="/hidrojateamento-em-curitiba" element={<HidrojateamentoCuritiba />} />
         <Route path="/local/cidade/:city/:bairro" element={<MetroNeighborhoodPage />} />
         <Route path="/local/:type/:slug" element={<LocationPage />} />
         <Route path="/servicos/:slug" element={<ServicePage />} />

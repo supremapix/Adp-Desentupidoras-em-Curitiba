@@ -596,6 +596,109 @@ const HUBS: Record<string, HubData> = {
     ],
   },
 
+
+  limpezaFossa: {
+    path: '/limpeza-de-fossa-em-curitiba',
+    title: 'Limpeza de fossa em Curitiba | ADP Serviços',
+    description: 'Limpeza de fossa em Curitiba e Região Metropolitana com caminhão auto-vácuo: esgotamento de fossa séptica, caixa de gordura e sumidouro. ADP no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Limpeza de fossa · Curitiba e Região Metropolitana',
+    h1: 'Limpeza de fossa em Curitiba: esgotamento completo com caminhão auto-vácuo',
+    intro: [
+      'Fossa cheia não avisa com antecedência: é o vaso que não desce, o ralo que borbulha, o mau cheiro no quintal e, no pior caso, o esgoto voltando para dentro de casa. A limpeza de fossa da ADP Desentupidora é feita com caminhão auto-vácuo, que suga todo o conteúdo da fossa séptica, da caixa de gordura e do sumidouro em Curitiba e na Região Metropolitana, sem espalhar sujeira pelo terreno.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro e se a fossa é de casa, condomínio, comércio ou indústria. A central combina a previsão de chegada conforme a localização e a agenda; no local, a equipe avalia o acesso e o volume, explica o procedimento e informa o valor antes de começar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/limpeza-de-fossa-em-curitiba-adp.jpg',
+    imageAlt: 'Caminhão auto-vácuo da ADP fazendo limpeza de fossa em Curitiba',
+    whatsappMessage: 'Olá! Preciso de limpeza de fossa em Curitiba. Podem me ajudar?',
+    sections: [
+      {
+        heading: 'Como é feita a limpeza de fossa',
+        paragraphs: [
+          'O caminhão auto-vácuo estaciona no ponto mais próximo possível da fossa e a mangueira de sucção é inserida pela tampa de inspeção. Todo o lodo e o líquido acumulados são aspirados para o tanque do caminhão; em seguida, a equipe lava as paredes internas com jato de água e aspira novamente, para a fossa voltar a funcionar com a capacidade total.',
+          'Quando o problema não é só a fossa cheia — tubulação obstruída entre a casa e a fossa, caixa de gordura transbordando ou rede entupida — a mesma visita resolve: desentupimento com máquina rotativa e hidrojateamento estão no mesmo caminhão de atendimento. A equipe mostra o que encontrou e só executa o que você aprovar.',
+        ],
+      },
+      {
+        heading: 'Sinais de que a fossa precisa de limpeza',
+        paragraphs: [
+          'Descarga fraca ou vaso que enche e desce devagar, ralos borbulhando, mau cheiro persistente no quintal, grama muito verde e úmida sobre a fossa, água empoçando perto da tampa e retorno de esgoto em dias de chuva são os sinais clássicos de fossa no limite. Esperar transbordar contamina o solo, atrai pragas e pode gerar multa e transtorno com a vizinhança.',
+          'A frequência ideal depende do tamanho da fossa e do número de pessoas no imóvel: casas com fossa séptica costumam precisar de limpeza periódica preventiva, e comércios de alimentação, de limpeza de caixa de gordura com frequência maior. A equipe orienta o intervalo certo para o seu caso depois de ver a instalação — sem empurrar serviço desnecessário.',
+        ],
+      },
+      {
+        heading: 'Limpeza de fossa nos bairros e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos casas, condomínios, restaurantes, comércios e indústrias no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+          'Na Região Metropolitana, a limpeza de fossa atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes. Ao chamar, informe se o caminhão consegue chegar perto da fossa ou se a mangueira precisa atravessar o terreno.',
+        ],
+      },
+      {
+        heading: 'Valor da limpeza de fossa: transparente, antes de começar',
+        paragraphs: [
+          'O valor depende do volume da fossa, da distância entre o caminhão e a tampa, do acesso ao terreno e de serviços complementares, como desentupimento da rede. Por isso a ADP avalia no local e informa o orçamento antes de iniciar — nada de preço fechado por telefone sem ver a instalação, e nada de revelar o valor só com o serviço feito.',
+          'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Vocês fazem limpeza de fossa em todos os bairros de Curitiba?', a: 'Sim. A base da ADP fica no CIC, na Rua Luiz Maltaca, 36, e os caminhões atendem todos os bairros de Curitiba e as cidades da Região Metropolitana. Informe seu bairro no WhatsApp (41) 98517-1966 para receber a previsão de chegada.' },
+      { q: 'Quanto custa a limpeza de fossa em Curitiba?', a: 'Depende do volume da fossa, do acesso do caminhão e da distância da mangueira. A equipe avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'A limpeza de fossa faz muita sujeira no quintal?', a: 'Não. A sucção é feita por mangueira fechada, direto da fossa para o tanque do caminhão, e a equipe lava o ponto de acesso ao final. O resíduo sai lacrado no caminhão, sem contato com o terreno.' },
+      { q: 'Vocês limpam caixa de gordura também?', a: 'Sim, caixa de gordura de casas, restaurantes e condomínios, junto com a fossa ou em visita separada. Se a rede estiver entupida, o desentupimento e o hidrojateamento podem ser feitos na mesma visita.' },
+      { q: 'De quanto em quanto tempo devo limpar a fossa?', a: 'Depende do tamanho da fossa e do uso do imóvel. Depois de ver a instalação, a equipe orienta o intervalo preventivo ideal para o seu caso, para você não esperar o transbordamento.' },
+    ],
+  },
+  hidrojateamento: {
+    path: '/hidrojateamento-em-curitiba',
+    title: 'Hidrojateamento em Curitiba | ADP Serviços',
+    description: 'Hidrojateamento em Curitiba e Região Metropolitana: jato de água em alta pressão que desobstrui e limpa redes de esgoto, galerias e tubulações sem quebrar. ADP no CIC, WhatsApp (41) 98517-1966.',
+    kicker: 'Hidrojateamento · Curitiba e Região Metropolitana',
+    h1: 'Hidrojateamento em Curitiba: alta pressão que limpa a rede sem quebrar',
+    intro: [
+      'Quando o entupimento volta toda semana, o problema não é só um tampão na tubulação: é gordura incrustada, areia, raiz e resíduo grudado na parede do cano, estreitando a passagem até fechar. O hidrojateamento da ADP Desentupidora usa jato de água em alta pressão para desobstruir e lavar a rede de esgoto por dentro em Curitiba e na Região Metropolitana, restaurando o diâmetro original do tubo sem quebrar piso nem parede.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e descreva o que está acontecendo: retorno de esgoto, ralo lento, caixa de inspeção cheia, galeria pluvial obstruída. A central combina a previsão de chegada conforme o bairro e a agenda; no local, o técnico avalia a rede, explica o método e informa o valor antes de qualquer procedimento.',
+    ],
+    image: 'https://adpservicos.app.br/images/hidrojateamento-em-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP fazendo hidrojateamento em caixa de inspeção em Curitiba',
+    whatsappMessage: 'Olá! Preciso de hidrojateamento em Curitiba, minha rede de esgoto está entupindo direto. Podem me ajudar?',
+    sections: [
+      {
+        heading: 'Como funciona o hidrojateamento',
+        paragraphs: [
+          'Uma mangueira com bico especial é inserida na tubulação por um acesso existente — caixa de inspeção, ralo ou vaso. Os jatos traseiros do bico empurram a mangueira rede adentro enquanto cortam e arrastam gordura, areia, papel e raízes para fora; o jato frontal rompe a obstrução. O resultado não é só desentupir: a parede interna do cano sai lavada, o que atrasa muito o próximo entupimento.',
+          'É o método indicado para redes longas, tubulações de grande diâmetro, galerias de águas pluviais, redes de condomínios, restaurantes e indústrias — situações em que o cabo rotativo sozinho não alcança ou não limpa o suficiente. Quando a avaliação sugere cano rompido ou deformado, a vídeo inspeção mostra a rede por dentro antes de qualquer obra.',
+        ],
+      },
+      {
+        heading: 'Quando o hidrojateamento é a melhor escolha',
+        paragraphs: [
+          'Esgoto que volta com frequência mesmo depois de desentupir, vários pontos da casa escoando devagar ao mesmo tempo, caixa de gordura que enche rápido, mau cheiro que não sai, galeria do quintal transbordando em dia de chuva e rede de condomínio com retorno nos apartamentos do térreo são os casos clássicos.',
+          'Restaurantes, lanchonetes e cozinhas industriais se beneficiam da limpeza preventiva programada da rede de gordura, evitando o fechamento emergencial em horário de movimento. A equipe avalia a rede e orienta a frequência conforme o uso — sem vender pacote desnecessário.',
+        ],
+      },
+      {
+        heading: 'Hidrojateamento nos bairros e na Região Metropolitana',
+        paragraphs: [
+          'Atendemos casas, condomínios, comércios, restaurantes e indústrias no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+          'Na Região Metropolitana, o hidrojateamento atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+        ],
+      },
+      {
+        heading: 'Valor do hidrojateamento: transparente, antes de começar',
+        paragraphs: [
+          'O valor depende da extensão e do diâmetro da rede, do nível de incrustação e do acesso às caixas de inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar — nada de preço fechado por telefone sem ver a rede, e nada de revelar o valor só com o serviço feito.',
+          'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'O hidrojateamento quebra piso ou parede?', a: 'Não. A mangueira entra pelos acessos existentes — caixas de inspeção, ralos e vasos — e limpa a tubulação por dentro com água em alta pressão. Só há abertura se a avaliação encontrar cano rompido, e isso é explicado e orçado antes.' },
+      { q: 'Quanto custa o hidrojateamento em Curitiba?', a: 'Depende da extensão e do diâmetro da rede e do nível de incrustação. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Qual a diferença entre desentupimento comum e hidrojateamento?', a: 'O desentupimento com máquina rotativa rompe a obstrução pontual. O hidrojateamento, além de desobstruir, lava a parede interna do cano, removendo gordura e resíduo incrustados — por isso o entupimento demora muito mais para voltar.' },
+      { q: 'Vocês fazem hidrojateamento em condomínio e restaurante?', a: 'Sim, redes de condomínios, restaurantes, comércios e indústrias, inclusive limpeza preventiva programada da rede de gordura, com ordem de serviço e nota fiscal para quem solicitar.' },
+      { q: 'O hidrojateamento resolve raiz na tubulação?', a: 'Na maioria dos casos, sim: o jato corta e arrasta as raízes que invadiram a rede. Se a vídeo inspeção mostrar o cano danificado, a equipe explica as opções de reparo antes de qualquer obra.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -797,6 +900,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/caca-vazamentos-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Caça-vazamentos em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-dagua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa d’água em Curitiba</Link> ·{' '}
           <Link to="/mau-cheiro-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Mau cheiro de esgoto em Curitiba</Link> ·{' '}
+          <Link to="/limpeza-de-fossa-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de fossa em Curitiba</Link> ·{' '}
+          <Link to="/hidrojateamento-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Hidrojateamento em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -845,4 +950,12 @@ export function LimpezaCaixaDaguaCuritiba() {
 
 export function MauCheiroEsgotoCuritiba() {
   return <HubPage data={HUBS.mauCheiro} />;
+}
+
+export function LimpezaFossaCuritiba() {
+  return <HubPage data={HUBS.limpezaFossa} />;
+}
+
+export function HidrojateamentoCuritiba() {
+  return <HubPage data={HUBS.hidrojateamento} />;
 }

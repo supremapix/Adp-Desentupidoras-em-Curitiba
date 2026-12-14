@@ -13,6 +13,7 @@ import {
   getAllRedirectRules 
 } from '../consolidations';
 import { QUALIFIED_PAGES } from '../data/metroNeighborhoods';
+import { SITE_ASSETS } from './site-assets';
 
 const HelmetProvider = (reactHelmetAsync as any).HelmetProvider || (reactHelmetAsync as any).default?.HelmetProvider;
 
@@ -41,6 +42,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/caca-vazamentos-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/limpeza-de-caixa-dagua-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/mau-cheiro-de-esgoto-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/limpeza-de-fossa-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/hidrojateamento-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
@@ -264,6 +267,14 @@ async function prerender() {
   fs.writeFileSync(publicSitemap, sitemapXml, 'utf-8');
   fs.writeFileSync(distSitemap, sitemapXml, 'utf-8');
   console.log(`✓ Gerado: sitemap.xml estritamente com ${indexableCount} URLs canônicas indexáveis (Status 200)`);
+
+  // Grava assets binários (OG, favicons RealFavicon, imagens dos hubs) no dist
+  for (const [rel, b64] of Object.entries(SITE_ASSETS)) {
+    const dest = path.join(DIST_DIR, rel);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.writeFileSync(dest, Buffer.from(b64, 'base64'));
+  }
+  console.log(`✓ Gravados ${Object.keys(SITE_ASSETS).length} assets (og-adp.jpg, favicons, imagens)`);
 
   // Atualiza _redirects e vercel.json
   updateRedirectConfigFiles();
