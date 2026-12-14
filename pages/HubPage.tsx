@@ -765,34 +765,39 @@ function HubPage({ data }: { data: HubData }) {
         <script type="application/ld+json">{JSON.stringify(graph)}</script>
       </Helmet>
 
-      <article className="mx-auto max-w-4xl px-5 py-12 leading-relaxed text-slate-900 lg:py-16">
+      <article className="bg-[#faf6ef] leading-relaxed text-slate-900">
+        <div className="mx-auto max-w-7xl px-4 pt-10 pb-14 sm:px-6 lg:px-8 lg:pt-16 lg:pb-20">
         <nav aria-label="Caminho da página" className="mb-5 text-sm text-slate-700">
           <Link className="underline" to="/">Início</Link> / <span aria-current="page">{data.kicker}</span>
         </nav>
-        <p className="mb-3 text-sm font-bold uppercase tracking-wide text-red-700">{data.kicker}</p>
-        <h1 className="mb-5 text-4xl font-black leading-tight lg:text-5xl">{data.h1}</h1>
+        <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+        <p className="kicker font-bold uppercase tracking-wide text-red-700">{data.kicker}</p>
+        <h1 className="mt-4 font-display text-[44px] font-extrabold uppercase leading-[0.95] text-slate-900 sm:text-6xl">{data.h1}</h1>
         {data.intro.map((p) => (
           <p key={p.slice(0, 40)} className="mb-4 text-lg text-slate-800">{p}</p>
         ))}
 
-        <div className="my-7 flex flex-col gap-3 sm:flex-row">
+        <div className="my-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a
             href={whatsappLink(data.whatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 px-6 py-4 text-lg font-bold text-white shadow-sm transition hover:bg-emerald-800"
+            className="inline-flex min-h-[58px] items-center justify-center gap-3 rounded-lg bg-[#1f9d55] px-7 text-lg font-bold text-white shadow-[0_4px_0_#11663a] transition hover:bg-[#178246] active:translate-y-[2px] active:shadow-[0_2px_0_#11663a]"
           >
             <MessageCircle size={22} /> Chamar no WhatsApp {WHATSAPP_DISPLAY}
           </a>
           <a
             href={PHONE_LINK}
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-red-700 px-6 py-4 text-lg font-bold text-white shadow-sm transition hover:bg-red-800"
+            className="inline-flex min-h-[58px] items-center justify-center gap-3 rounded-lg border-2 border-slate-900 bg-white px-7 text-lg font-bold text-slate-900 transition hover:bg-[#ffc629]"
           >
             <Phone size={22} /> Ligar {PHONE_DISPLAY}
           </a>
         </div>
 
-        <figure className="my-7 overflow-hidden rounded-xl border border-slate-200 bg-white">
+          </div>
+          <div className="lg:col-span-5">
+        <figure className="relative overflow-hidden rounded-xl border-4 border-white bg-white shadow-[12px_12px_0_#c4161c]">
           <img className="block h-auto w-full" src={data.image} alt={data.imageAlt} width={1280} height={720} loading="eager" decoding="async" />
           <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-2 bg-slate-900 px-4 py-3 text-sm font-semibold text-white">
             <img src={LOGO} alt="ADP Desentupidora" width={44} height={44} className="h-11 w-11 rounded-full bg-white object-contain p-1" loading="lazy" decoding="async" />
@@ -800,19 +805,25 @@ function HubPage({ data }: { data: HubData }) {
             <span className="inline-flex items-center gap-1"><MapPin size={16} /> {ADDRESS_LINE}</span>
           </figcaption>
         </figure>
+          </div>
+        </div>
+        </div>
+        <div className="faixa-obra h-3" aria-hidden="true" />
+        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+        <div className="max-w-4xl">
 
         <ul className="my-7 grid gap-4 sm:grid-cols-3">
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+          <li className="rounded-xl border border-slate-200 bg-white p-5">
             <Clock className="mb-2 text-red-700" size={26} />
             <strong className="block">Previsão combinada no chamado</strong>
             Informe bairro e urgência e receba a previsão de chegada conforme a rota e a agenda.
           </li>
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+          <li className="rounded-xl border border-slate-200 bg-white p-5">
             <ShieldCheck className="mb-2 text-red-700" size={26} />
             <strong className="block">Valor antes de começar</strong>
             Avaliação no local e orçamento informado antes de qualquer procedimento.
           </li>
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+          <li className="rounded-xl border border-slate-200 bg-white p-5">
             <Wrench className="mb-2 text-red-700" size={26} />
             <strong className="block">Sem quebrar na maioria dos casos</strong>
             Máquina rotativa, hidrojateamento e vídeo inspeção pelos acessos existentes.
@@ -847,7 +858,7 @@ function HubPage({ data }: { data: HubData }) {
         <ul className="flex flex-wrap gap-2">
           {BAIRROS.map((b) => (
             <li key={b.slug}>
-              <Link to={`/local/bairro/${b.slug}`} className="inline-block rounded-full border border-slate-300 bg-slate-50 px-4 py-2 font-semibold text-slate-900 transition hover:border-red-700 hover:text-red-800">
+              <Link to={`/local/bairro/${b.slug}`} className="inline-block rounded-full border border-slate-300 bg-white px-4 py-2 font-semibold text-slate-900 transition hover:border-red-700 hover:text-red-800">
                 Desentupidora no {b.name}
               </Link>
             </li>
@@ -858,7 +869,7 @@ function HubPage({ data }: { data: HubData }) {
         <ul className="flex flex-wrap gap-2">
           {CIDADES.map((c) => (
             <li key={c.slug}>
-              <Link to={`/local/cidade/${c.slug}`} className="inline-block rounded-full border border-slate-300 bg-slate-50 px-4 py-2 font-semibold text-slate-900 transition hover:border-red-700 hover:text-red-800">
+              <Link to={`/local/cidade/${c.slug}`} className="inline-block rounded-full border border-slate-300 bg-white px-4 py-2 font-semibold text-slate-900 transition hover:border-red-700 hover:text-red-800">
                 Desentupidora em {c.name}
               </Link>
             </li>
@@ -868,7 +879,7 @@ function HubPage({ data }: { data: HubData }) {
         <h2 className="mb-4 mt-10 text-3xl font-bold">Perguntas frequentes</h2>
         <div className="space-y-4">
           {data.faqs.map((f) => (
-            <section key={f.q} className="rounded-xl border border-slate-200 bg-slate-50 p-5">
+            <section key={f.q} className="rounded-xl border border-slate-200 bg-white p-5">
               <h3 className="mb-2 text-xl font-bold">{f.q}</h3>
               <p className="text-slate-800">{f.a}</p>
             </section>
@@ -907,6 +918,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
           <Link to="/duvidas" className="font-bold text-red-800 underline underline-offset-2">Dúvidas frequentes</Link>
         </p>
+        </div>
+        </div>
       </article>
     </>
   );
