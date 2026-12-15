@@ -699,6 +699,85 @@ const HUBS: Record<string, HubData> = {
       { q: 'O hidrojateamento resolve raiz na tubulação?', a: 'Na maioria dos casos, sim: o jato corta e arrasta as raízes que invadiram a rede. Se a vídeo inspeção mostrar o cano danificado, a equipe explica as opções de reparo antes de qualquer obra.' },
     ],
   },
+
+  vasoEntupido: {
+    path: '/vaso-sanitario-entupido-curitiba',
+    title: 'Vaso sanitário entupido em Curitiba | ADP Serviços',
+    description: 'Vaso sanitário entupido em Curitiba? A ADP desentope vaso e rede de esgoto sem quebrar, com máquina profissional. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Vaso sanitário entupido · Curitiba e Região Metropolitana',
+    h1: 'Vaso sanitário entupido em Curitiba: desentupimento sem quebrar',
+    intro: [
+      'Água subindo na bacia, descarga que não desce, borbulha no ralo do box e mau cheiro no banheiro: vaso sanitário entupido é emergência doméstica — principalmente em casa com um banheiro só, em apartamento e em comércio com banheiro de clientes. A ADP Desentupidora desentope vaso sanitário em Curitiba e na Região Metropolitana com máquina profissional de cabo flexível, que alcança a obstrução dentro da tubulação sem retirar a louça e sem quebrar piso ou parede na grande maioria dos casos.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro e o que acontece quando dá descarga. A central combina a previsão de chegada conforme a localização e a agenda; no local, o técnico avalia se o entupimento é só do vaso ou da rede, explica o procedimento e informa o valor antes de começar qualquer serviço. Enquanto espera, feche o registro do banheiro e não insista na descarga, para a água não transbordar.',
+    ],
+    image: 'https://adpservicos.app.br/images/vaso-sanitario-entupido-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo vaso sanitário com máquina profissional em Curitiba',
+    whatsappMessage: 'Olá! Meu vaso sanitário está entupido em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Por que o vaso entope — e por que o desentupidor de borracha nem sempre resolve', paragraphs: [
+        'Papel higiênico em excesso, lenços umedecidos, absorventes, fraldas, objetos que caem na bacia e acúmulo de resíduo na curva do sifão são as causas mais comuns. Em imóveis mais antigos, a rede de esgoto estreitada por incrustação faz o vaso entupir de novo a cada poucos dias — sinal de que o problema não está só na louça, e sim na tubulação.',
+        'O desentupidor de borracha e a água quente ajudam em entupimento leve e recente. Produto químico forte, ao contrário, pode danificar a louça e a tubulação e ainda queimar quem for abrir a rede depois. Quando a água volta, borbulha em outro ponto ou o entupimento se repete, a máquina desentupidora resolve pela raiz: o cabo rotativo percorre o sifão e a rede, rompe e arrasta a obstrução e o técnico testa várias descargas na sua frente antes de encerrar.',
+      ]},
+      { heading: 'Quando o problema é a rede de esgoto, não só o vaso', paragraphs: [
+        'Se junto com o vaso entupido o ralo do banheiro também volta, a pia escoa devagar ou há mau cheiro na caixa de inspeção, a obstrução está na rede principal. Nesses casos a mesma visita pode incluir desentupimento da rede com máquina maior ou hidrojateamento, que lava a parede interna do cano com água em alta pressão e atrasa muito o próximo entupimento.',
+        'Em apartamento, o retorno pelo vaso pode indicar entupimento da prumada do prédio: a equipe identifica se o problema é da unidade ou da coluna comum e orienta o síndico, com registro em ordem de serviço. Quando há suspeita de cano rompido ou deformado, a vídeo inspeção mostra a rede por dentro antes de qualquer obra — nada de quebrar no escuro.',
+      ]},
+      { heading: 'Vaso entupido nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o desentupimento de vaso sanitário atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+      ]},
+      { heading: 'Valor do desentupimento de vaso: transparente, antes de começar', paragraphs: [
+        'O valor depende de onde está a obstrução — só no vaso ou também na rede —, do acesso e de serviços complementares, como hidrojateamento. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver o problema, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês desentopem vaso sanitário sem quebrar o banheiro?', a: 'Na grande maioria dos casos, sim: a máquina de cabo flexível entra pela própria bacia e alcança a obstrução no sifão e na rede, sem retirar a louça. Só há abertura se a avaliação encontrar cano rompido, e isso é explicado e orçado antes.' },
+      { q: 'Quanto custa desentupir um vaso sanitário em Curitiba?', a: 'Depende de onde está a obstrução e se a rede também está comprometida. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'O vaso entope toda semana. O que pode ser?', a: 'Geralmente rede de esgoto incrustada ou parcialmente obstruída, e não só o vaso. Nesses casos, o desentupimento da rede ou o hidrojateamento lava a tubulação por dentro e resolve a repetição.' },
+      { q: 'Posso jogar produto químico para desentupir o vaso?', a: 'Não é o recomendado: soda e ácidos podem danificar a louça e a tubulação e oferecem risco para quem abrir a rede depois. Feche o registro, não insista na descarga e chame a desentupidora.' },
+      { q: 'Vocês atendem vaso entupido em apartamento e condomínio?', a: 'Sim. A equipe identifica se o entupimento é da unidade ou da prumada do prédio e registra em ordem de serviço para o síndico, com nota fiscal para quem solicitar.' },
+    ],
+  },
+  piaEntupida: {
+    path: '/pia-entupida-curitiba',
+    title: 'Pia entupida em Curitiba | ADP Serviços',
+    description: 'Pia de cozinha ou banheiro entupida em Curitiba? A ADP desentope pia, sifão e rede de gordura sem quebrar. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Pia entupida · Curitiba e Região Metropolitana',
+    h1: 'Pia entupida em Curitiba: desentupimento de pia, sifão e rede de gordura',
+    intro: [
+      'Pia que enche e desce devagar, água parada com gordura, mau cheiro subindo pelo ralo e vazamento no sifão quando força a descarga da cuba: pia entupida trava a cozinha e o banheiro e, em restaurante e lanchonete, trava o movimento. A ADP Desentupidora desentope pia de cozinha e de banheiro em Curitiba e na Região Metropolitana, do sifão à rede de gordura, com máquina profissional e sem quebrar armário, bancada ou parede.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e diga se é pia de cozinha, de banheiro ou de comércio, e em qual bairro. A central combina a previsão de chegada conforme a localização e a agenda; no local, o técnico avalia onde está a obstrução, explica o procedimento e informa o valor antes de começar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/pia-entupida-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo pia de cozinha e sifão em Curitiba',
+    whatsappMessage: 'Olá! Minha pia está entupida em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Gordura: a causa número um da pia de cozinha entupida', paragraphs: [
+        'Óleo de fritura, resto de comida e sabão vão se depositando na parede do cano até fechar a passagem — primeiro a pia fica lenta, depois para de vez e começa a voltar água com mau cheiro. Limpar só o sifão resolve por poucos dias quando a incrustação já tomou a rede; o desentupimento profissional com cabo rotativo alcança a tubulação inteira e, nos casos de gordura pesada, o hidrojateamento lava o cano por dentro.',
+        'Para atrasar o próximo entupimento: nunca despeje óleo na pia (guarde em garrafa e descarte em coleta), use ralinho para reter restos sólidos e evite água fervendo em tubulação de PVC, que pode deformar o cano. Produto químico forte também danifica sifão e vedação e pode vazar dentro do armário.',
+      ]},
+      { heading: 'Pia de banheiro, tanque e área de serviço', paragraphs: [
+        'Na pia do banheiro, cabelo, pasta de dente e sabonete formam o tampão clássico no sifão e no ramal. No tanque e na área de serviço, fiapos de roupa e areia fazem o mesmo. A equipe desmonta e limpa o sifão quando é o caso, desentope o ramal com máquina, troca vedação ressecada se necessário e testa o escoamento com a cuba cheia antes de encerrar — sem deixar vazamento escondido dentro do armário.',
+        'Se a pia entupida vem acompanhada de ralo borbulhando, vaso lento ou retorno na caixa de gordura, o problema já desceu para a rede principal ou para a caixa de gordura cheia. A mesma visita avalia e pode incluir limpeza de caixa de gordura e desentupimento da rede, tudo explicado e orçado antes.',
+      ]},
+      { heading: 'Pia entupida nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios, restaurantes e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o desentupimento de pia atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+      ]},
+      { heading: 'Valor do desentupimento de pia: transparente, antes de começar', paragraphs: [
+        'O valor depende de onde está a obstrução — sifão, ramal ou rede de gordura — e de serviços complementares, como limpeza de caixa de gordura ou hidrojateamento. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver o problema, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; restaurantes, condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês desentopem pia de cozinha e de banheiro?', a: 'Sim, pia de cozinha, de banheiro, tanque e área de serviço, do sifão à rede de gordura, em casas, apartamentos, condomínios e comércios de Curitiba e Região Metropolitana.' },
+      { q: 'Quanto custa desentupir uma pia em Curitiba?', a: 'Depende de onde está a obstrução e se a rede de gordura também está comprometida. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Limpei o sifão e a pia entupiu de novo. Por quê?', a: 'Porque a gordura provavelmente já incrustou a rede além do sifão. O desentupimento com máquina — e, em gordura pesada, o hidrojateamento — limpa a tubulação inteira e resolve a repetição.' },
+      { q: 'Posso jogar água fervendo ou soda na pia entupida?', a: 'Não é o recomendado: água fervendo deforma tubulação de PVC e soda danifica sifão e vedação, com risco de vazamento dentro do armário. O desentupimento profissional resolve sem danificar a instalação.' },
+      { q: 'Vocês atendem restaurante com pia e caixa de gordura entupidas?', a: 'Sim, inclusive limpeza de caixa de gordura e hidrojateamento da rede, com ordem de serviço e nota fiscal para quem solicitar. Informe que é comércio ao chamar no WhatsApp (41) 98517-1966.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -913,6 +992,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/mau-cheiro-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Mau cheiro de esgoto em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-fossa-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de fossa em Curitiba</Link> ·{' '}
           <Link to="/hidrojateamento-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Hidrojateamento em Curitiba</Link> ·{' '}
+          <Link to="/vaso-sanitario-entupido-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vaso sanitário entupido em Curitiba</Link> ·{' '}
+          <Link to="/pia-entupida-curitiba" className="font-bold text-red-800 underline underline-offset-2">Pia entupida em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -971,4 +1052,12 @@ export function LimpezaFossaCuritiba() {
 
 export function HidrojateamentoCuritiba() {
   return <HubPage data={HUBS.hidrojateamento} />;
+}
+
+export function VasoEntupidoCuritiba() {
+  return <HubPage data={HUBS.vasoEntupido} />;
+}
+
+export function PiaEntupidaCuritiba() {
+  return <HubPage data={HUBS.piaEntupida} />;
 }

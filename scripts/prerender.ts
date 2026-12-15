@@ -44,6 +44,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/mau-cheiro-de-esgoto-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/limpeza-de-fossa-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/hidrojateamento-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/vaso-sanitario-entupido-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/pia-entupida-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
