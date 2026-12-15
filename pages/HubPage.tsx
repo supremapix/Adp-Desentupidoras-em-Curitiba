@@ -889,7 +889,7 @@ function HubPage({ data }: { data: HubData }) {
         </div>
         <div className="faixa-obra h-3" aria-hidden="true" />
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-        <div className="max-w-4xl">
+        <div className="mx-auto max-w-4xl">
 
         <ul className="my-7 grid gap-4 sm:grid-cols-3">
           <li className="rounded-xl border border-slate-200 bg-white p-5">
