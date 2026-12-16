@@ -778,6 +778,85 @@ const HUBS: Record<string, HubData> = {
       { q: 'Vocês atendem restaurante com pia e caixa de gordura entupidas?', a: 'Sim, inclusive limpeza de caixa de gordura e hidrojateamento da rede, com ordem de serviço e nota fiscal para quem solicitar. Informe que é comércio ao chamar no WhatsApp (41) 98517-1966.' },
     ],
   },
+
+  raloEntupido: {
+    path: '/ralo-entupido-curitiba',
+    title: 'Ralo entupido em Curitiba | ADP Serviços',
+    description: 'Ralo entupido em Curitiba? A ADP desentope ralo de banheiro, box, quintal e área de serviço sem quebrar, com máquina profissional. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Ralo entupido · Curitiba e Região Metropolitana',
+    h1: 'Ralo entupido em Curitiba: desentupimento de ralo sem quebrar',
+    intro: [
+      'Água do box que não desce, ralo do banheiro borbulhando, água voltando pelo ralo do quintal em dia de chuva e mau cheiro subindo pela grelha: ralo entupido parece problema pequeno, mas quase sempre é o primeiro sinal de que a rede de esgoto está obstruindo. A ADP Desentupidora desentope ralo de banheiro, de box, de quintal, de sacada e de área de serviço em Curitiba e na Região Metropolitana com máquina profissional de cabo flexível, sem quebrar piso nem revestimento.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e diga qual ralo entupiu e em qual bairro. A central combina a previsão de chegada conforme a localização e a agenda; no local, o técnico avalia se o entupimento é só do ralo ou já desceu para a rede, explica o procedimento e informa o valor antes de começar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/ralo-entupido-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo ralo de banheiro com máquina profissional em Curitiba',
+    whatsappMessage: 'Olá! Meu ralo está entupido em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Por que o ralo entope: cabelo, sabão, areia e gordura', paragraphs: [
+        'No ralo do box e do banheiro, cabelo, fio dental, sabão e pasta formam um tampão que cresce semana a semana. No ralo do quintal e da sacada, entram folha, terra, areia e até brinquedo de criança. Na área de serviço, fiapo de roupa e areia de obra fazem o mesmo estrago. Retirar a grelha e limpar a parte visível resolve só quando o tampão está na boca do ralo — quando ele já desceu para o sifão e o ramal, a água continua lenta e volta na primeira chuva ou no primeiro banho mais demorado.',
+        'O desentupimento profissional usa a máquina de cabo rotativo, que percorre o ramal inteiro, rompe o tampão e arrasta o resíduo até a rede. O técnico testa com água corrente na sua frente e, se encontrar incrustação pesada ou retorno da rede principal, explica na hora se vale complementar com hidrojateamento — tudo orçado antes, sem surpresa.',
+      ]},
+      { heading: 'Ralo voltando água: quando o problema é a rede de esgoto', paragraphs: [
+        'Se o ralo borbulha quando alguém dá descarga, se a água do box sobe quando a máquina de lavar escoa ou se mais de um ponto da casa está lento ao mesmo tempo, a obstrução está na rede principal, e não só no ralo. Nesses casos a mesma visita pode incluir o desentupimento da rede com máquina maior ou o hidrojateamento, que lava a parede interna do cano com água em alta pressão.',
+        'Em apartamento, ralo voltando pode indicar prumada obstruída: a equipe identifica se o problema é da unidade ou da coluna comum do prédio e registra em ordem de serviço para o síndico. Suspeita de cano rompido ou deformado pede vídeo inspeção antes de qualquer quebra — nada de abrir piso no escuro.',
+      ]},
+      { heading: 'Ralo entupido nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o desentupimento de ralo atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+      ]},
+      { heading: 'Valor do desentupimento de ralo: transparente, antes de começar', paragraphs: [
+        'O valor depende de onde está a obstrução — só no ralo, no ramal ou já na rede — e de serviços complementares, como hidrojateamento. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver o problema, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês desentopem ralo de box, banheiro e quintal?', a: 'Sim, ralo de box, de banheiro, de quintal, de sacada e de área de serviço, com máquina profissional de cabo flexível, em casas, apartamentos, condomínios e comércios de Curitiba e Região Metropolitana.' },
+      { q: 'Quanto custa desentupir um ralo em Curitiba?', a: 'Depende de onde está a obstrução e se a rede também está comprometida. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Limpei a grelha do ralo e continua entupido. Por quê?', a: 'Porque o tampão de cabelo, sabão ou areia provavelmente já desceu para o sifão e o ramal. O desentupimento com máquina percorre a tubulação inteira e resolve pela raiz.' },
+      { q: 'O ralo volta água quando chove. É entupimento?', a: 'Pode ser obstrução na rede de águas pluviais ou na rede de esgoto do imóvel. A equipe avalia a caixa de inspeção e o ramal e, se necessário, faz vídeo inspeção antes de indicar a solução.' },
+      { q: 'Posso jogar soda ou produto químico no ralo entupido?', a: 'Não é o recomendado: produtos fortes danificam a tubulação e a vedação e oferecem risco para quem abrir a rede depois. O desentupimento profissional resolve sem danificar a instalação.' },
+    ],
+  },
+  desentupimentoEsgoto: {
+    path: '/desentupimento-de-esgoto-em-curitiba',
+    title: 'Desentupimento de esgoto em Curitiba | ADP Serviços',
+    description: 'Desentupimento de esgoto em Curitiba com máquina profissional e hidrojateamento, sem quebrar. Rede, caixa de inspeção e ramal. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Desentupimento de esgoto · Curitiba e Região Metropolitana',
+    h1: 'Desentupimento de esgoto em Curitiba: rede desobstruída sem quebrar',
+    intro: [
+      'Esgoto voltando pelo ralo, vaso borbulhando, caixa de inspeção transbordando e mau cheiro na casa inteira são sinais de rede de esgoto obstruída — o entupimento mais urgente que existe, porque cada descarga nova empurra mais água suja para dentro do imóvel. A ADP Desentupidora faz desentupimento de esgoto em Curitiba e na Região Metropolitana com máquina profissional de grande porte e hidrojateamento, direto pela caixa de inspeção, sem quebrar piso, calçada ou parede na grande maioria dos casos.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o bairro e os sinais que percebeu. A central combina a previsão de chegada conforme a localização e a agenda; no local, o técnico localiza onde a rede travou, explica o procedimento e informa o valor antes de começar qualquer serviço. Enquanto espera, evite usar descargas e torneiras para não aumentar o retorno.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupimento-de-esgoto-curitiba-adp.jpg',
+    imageAlt: 'Equipe da ADP fazendo desentupimento de esgoto com máquina profissional em Curitiba',
+    whatsappMessage: 'Olá! Meu esgoto está entupido e voltando em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'O que obstrui a rede de esgoto: gordura, raiz, obra e incrustação', paragraphs: [
+        'Gordura de cozinha que endurece na parede do cano, lenço umedecido e papel em excesso, resto de obra, areia, raiz de árvore que invade a junta e incrustação acumulada em redes antigas são as causas mais comuns do esgoto entupido. O sintoma clássico é a lentidão geral: primeiro um ponto escoa devagar, depois o ralo borbulha, até a caixa de inspeção transbordar no quintal ou na calçada.',
+        'A máquina desentupidora de grande porte percorre a rede a partir da caixa de inspeção com cabos e ponteiras adequadas a cada obstrução, rompe o bloqueio e restabelece o fluxo. Quando a parede do cano está tomada por gordura e incrustação, o hidrojateamento completa o serviço: água em alta pressão lava o tubo por dentro e devolve o diâmetro original, atrasando muito o próximo entupimento.',
+      ]},
+      { heading: 'Quebrar ou não quebrar: diagnóstico antes de qualquer obra', paragraphs: [
+        'Desentupir não é sinônimo de quebrar. A grande maioria das redes é desobstruída pela caixa de inspeção ou pelos pontos de acesso existentes. Quando a máquina encontra resistência anormal, cano deformado ou trecho que não libera, a vídeo inspeção entra com a câmera dentro da tubulação e mostra exatamente onde está o problema e o que ele é — raiz, ruptura, desnível ou objeto.',
+        'Só com esse diagnóstico a equipe indica abertura pontual, se ela for realmente necessária, sempre explicada e orçada antes. Em condomínios e empresas, o diagnóstico e o serviço são registrados em ordem de serviço, com nota fiscal para quem solicitar.',
+      ]},
+      { heading: 'Desentupimento de esgoto nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios, restaurantes e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o desentupimento de esgoto atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+      ]},
+      { heading: 'Valor do desentupimento de esgoto: transparente, antes de começar', paragraphs: [
+        'O valor depende do trecho obstruído, da extensão da rede, do acesso às caixas e de serviços complementares, como hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver o problema, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios, restaurantes e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês fazem desentupimento de esgoto sem quebrar?', a: 'Na grande maioria dos casos, sim: o trabalho é feito pela caixa de inspeção e pelos pontos de acesso, com máquina profissional ou hidrojateamento. Abertura só é indicada com diagnóstico por vídeo inspeção e orçamento aprovado antes.' },
+      { q: 'Quanto custa desentupir a rede de esgoto em Curitiba?', a: 'Depende do trecho obstruído, da extensão da rede e dos serviços complementares. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Qual a diferença entre desentupir com máquina e hidrojateamento?', a: 'A máquina de cabo rompe e arrasta a obstrução pontual. O hidrojateamento lava a parede interna do cano com água em alta pressão, removendo gordura e incrustação de toda a extensão — indicado quando o entupimento se repete.' },
+      { q: 'O esgoto está voltando pela caixa de inspeção. O que faço até a equipe chegar?', a: 'Evite descargas e o uso de torneiras e máquinas que despejam na rede, mantenha crianças e animais longe da caixa aberta e chame a ADP no WhatsApp (41) 98517-1966 informando o bairro.' },
+      { q: 'Vocês atendem esgoto entupido em condomínio e empresa?', a: 'Sim, com ordem de serviço, registro do diagnóstico e nota fiscal para quem solicitar. Condomínios podem combinar atendimento programado de manutenção preventiva das caixas e da rede.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -994,6 +1073,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/hidrojateamento-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Hidrojateamento em Curitiba</Link> ·{' '}
           <Link to="/vaso-sanitario-entupido-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vaso sanitário entupido em Curitiba</Link> ·{' '}
           <Link to="/pia-entupida-curitiba" className="font-bold text-red-800 underline underline-offset-2">Pia entupida em Curitiba</Link> ·{' '}
+          <Link to="/ralo-entupido-curitiba" className="font-bold text-red-800 underline underline-offset-2">Ralo entupido em Curitiba</Link> ·{' '}
+          <Link to="/desentupimento-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupimento de esgoto em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -1060,4 +1141,12 @@ export function VasoEntupidoCuritiba() {
 
 export function PiaEntupidaCuritiba() {
   return <HubPage data={HUBS.piaEntupida} />;
+}
+
+export function RaloEntupidoCuritiba() {
+  return <HubPage data={HUBS.raloEntupido} />;
+}
+
+export function DesentupimentoEsgotoCuritiba() {
+  return <HubPage data={HUBS.desentupimentoEsgoto} />;
 }

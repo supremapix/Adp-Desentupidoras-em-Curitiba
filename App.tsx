@@ -12,7 +12,7 @@ import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
 import CuritibaSEOPage from './pages/CuritibaSEOPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
-import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba } from './pages/HubPage';
+import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba } from './pages/HubPage';
 import NotFound from './pages/NotFound';
 
 export const AppRoutes: React.FC = () => {
@@ -35,6 +35,8 @@ export const AppRoutes: React.FC = () => {
         <Route path="/hidrojateamento-em-curitiba" element={<HidrojateamentoCuritiba />} />
         <Route path="/vaso-sanitario-entupido-curitiba" element={<VasoEntupidoCuritiba />} />
         <Route path="/pia-entupida-curitiba" element={<PiaEntupidaCuritiba />} />
+        <Route path="/ralo-entupido-curitiba" element={<RaloEntupidoCuritiba />} />
+        <Route path="/desentupimento-de-esgoto-em-curitiba" element={<DesentupimentoEsgotoCuritiba />} />
         <Route path="/local/cidade/:city/:bairro" element={<MetroNeighborhoodPage />} />
         <Route path="/local/:type/:slug" element={<LocationPage />} />
         <Route path="/servicos/:slug" element={<ServicePage />} />
