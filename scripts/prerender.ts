@@ -48,6 +48,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/pia-entupida-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/ralo-entupido-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/desentupimento-de-esgoto-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/video-inspecao-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/encanador-urgente-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },

@@ -857,6 +857,85 @@ const HUBS: Record<string, HubData> = {
       { q: 'Vocês atendem esgoto entupido em condomínio e empresa?', a: 'Sim, com ordem de serviço, registro do diagnóstico e nota fiscal para quem solicitar. Condomínios podem combinar atendimento programado de manutenção preventiva das caixas e da rede.' },
     ],
   },
+
+  videoInspecao: {
+    path: '/video-inspecao-em-curitiba',
+    title: 'Vídeo inspeção em Curitiba | ADP Serviços',
+    description: 'Vídeo inspeção de tubulação em Curitiba: câmera dentro do cano mostra entupimento, raiz, ruptura e desnível sem quebrar. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar.',
+    kicker: 'Vídeo inspeção · Curitiba e Região Metropolitana',
+    h1: 'Vídeo inspeção em Curitiba: câmera na tubulação, diagnóstico sem quebrar',
+    intro: [
+      'Entupimento que volta toda hora, esgoto que some e reaparece, suspeita de cano rompido, raiz dentro da rede ou desnível na tubulação: sem ver por dentro, qualquer solução é chute — e chute em rede de esgoto costuma virar quebra de piso no lugar errado. A ADP Desentupidora faz vídeo inspeção em Curitiba e na Região Metropolitana com câmera profissional que percorre a tubulação e mostra, na tela e na sua frente, exatamente onde está o problema e o que ele é.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo no imóvel. A central combina a previsão de chegada conforme a localização e a agenda; no local, o técnico introduz a câmera pela caixa de inspeção ou pelo ponto de acesso, percorre a rede metro a metro e apresenta o diagnóstico com a distância exata do ponto problemático antes de indicar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/video-inspecao-em-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP fazendo vídeo inspeção de tubulação com câmera e monitor em Curitiba',
+    whatsappMessage: 'Olá! Preciso de vídeo inspeção na tubulação em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'O que a vídeo inspeção encontra: raiz, ruptura, desnível e objeto', paragraphs: [
+        'A câmera de vídeo inspeção tem iluminação própria e contador de distância: ela mostra a obstrução por gordura ou incrustação, a raiz de árvore que invadiu a junta, o trecho rompido, amassado ou desnivelado, o objeto que caiu na rede e até ligação clandestina ou ramal esquecido. Cada achado aparece na tela em tempo real, para você ver junto com o técnico — nada de diagnóstico no escuro.',
+        'Esse retrato fiel da rede muda a decisão: muita tubulação dada como condenada precisa só de desentupimento com máquina ou hidrojateamento no trecho certo; e quando a quebra é mesmo necessária, ela é pontual, no metro exato do defeito, sem abrir o quintal ou o piso inteiro.',
+      ]},
+      { heading: 'Quando a vídeo inspeção vale a pena', paragraphs: [
+        'Vale a pena quando o entupimento se repete sem explicação, quando a máquina encontra resistência anormal, antes de comprar ou reformar um imóvel, em condomínios com rede antiga e em comércios que não podem parar por causa de esgoto. Também é o passo certo antes de qualquer obra na rede: primeiro a câmera mostra, depois se decide — desentupir, hidrojatear, reparar o trecho ou, em último caso, trocar a tubulação afetada.',
+        'Em condomínios e empresas, o diagnóstico é registrado em ordem de serviço para o síndico ou responsável acompanhar a decisão, com nota fiscal para quem solicitar.',
+      ]},
+      { heading: 'Vídeo inspeção nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, a vídeo inspeção atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota para localidades mais distantes.',
+      ]},
+      { heading: 'Valor da vídeo inspeção: transparente, antes de começar', paragraphs: [
+        'O valor depende da extensão da rede a inspecionar, dos pontos de acesso e de serviços combinados na mesma visita, como desentupimento ou hidrojateamento. Por isso a ADP avalia a situação, explica o procedimento e informa o orçamento antes de iniciar: o serviço só começa com a sua aprovação.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A vídeo inspeção precisa quebrar piso ou parede?', a: 'Não: a câmera entra pela caixa de inspeção ou pelos pontos de acesso existentes e percorre a tubulação por dentro, mostrando o problema na tela sem nenhuma quebra.' },
+      { q: 'Quanto custa uma vídeo inspeção em Curitiba?', a: 'Depende da extensão da rede e dos pontos de acesso. O técnico explica o procedimento e informa o valor antes de começar — o serviço só inicia com a sua aprovação.' },
+      { q: 'A câmera mostra a distância exata do problema?', a: 'Sim: o equipamento tem contador de distância, e o técnico indica em qual metro da rede está a obstrução, a raiz ou a ruptura, para o reparo ser pontual.' },
+      { q: 'Meu esgoto entope toda hora. A vídeo inspeção resolve?', a: 'Ela mostra a causa da repetição — gordura incrustada, raiz, desnível ou trecho rompido — e a partir do diagnóstico a equipe indica o serviço certo na mesma visita, sempre orçado antes.' },
+      { q: 'Vocês fazem vídeo inspeção em condomínio e empresa?', a: 'Sim, com ordem de serviço e registro do diagnóstico para o síndico ou responsável, e nota fiscal para quem solicitar.' },
+    ],
+  },
+  encanadorUrgente: {
+    path: '/encanador-urgente-curitiba',
+    title: 'Encanador urgente em Curitiba | ADP Serviços',
+    description: 'Encanador urgente em Curitiba para vazamento, cano estourado e entupimento que não pode esperar. Base no CIC, WhatsApp (41) 98517-1966, valor antes de começar o serviço.',
+    kicker: 'Encanador urgente · Curitiba e Região Metropolitana',
+    h1: 'Encanador urgente em Curitiba: emergência hidráulica atendida hoje',
+    intro: [
+      'Cano estourado alagando a cozinha, vazamento que não para, vaso transbordando, esgoto voltando pelo ralo e registro que não fecha: emergência hidráulica não espera até amanhã, porque cada minuto de água correndo é prejuízo no piso, no móvel e na conta. A ADP atende encanador urgente em Curitiba e na Região Metropolitana para conter o vazamento, desentupir o ponto crítico e resolver a causa — não só o sintoma.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e diga o que está acontecendo e em qual bairro. A central prioriza as emergências na rota conforme a localização e a agenda e combina a previsão de chegada no chamado; enquanto espera, feche o registro geral do imóvel, se conseguir, para conter a água. No local, o técnico avalia, explica o procedimento e informa o valor antes de começar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-urgente-curitiba-adp.jpg',
+    imageAlt: 'Encanador urgente da ADP chegando com máquina desentupidora e ferramentas a uma casa em Curitiba',
+    whatsappMessage: 'Olá! Preciso de um encanador urgente em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Emergências que o encanador urgente resolve', paragraphs: [
+        'Vazamento em cano, flexível ou registro; cano estourado; vaso sanitário transbordando ou com descarga vazando sem parar; pia, ralo ou esgoto voltando água; caixa de inspeção transbordando; e mau cheiro forte de esgoto dentro de casa. São situações em que esperar agrava o dano: a água infiltra, o esgoto contamina o ambiente e o problema pequeno vira obra.',
+        'A equipe chega com máquina desentupidora, ferramentas de encanador e peças de reparo mais comuns. Quando a causa exige diagnóstico por dentro do cano, a vídeo inspeção mostra o ponto exato; quando é gordura e incrustação, o hidrojateamento resolve na mesma visita — tudo explicado e orçado antes de executar.',
+      ]},
+      { heading: 'O que fazer até o encanador urgente chegar', paragraphs: [
+        'Feche o registro geral de água do imóvel — em casa, ele costuma ficar junto ao hidrômetro; em apartamento, no banheiro ou na área de serviço. Evite descargas e torneiras ligadas à rede com retorno, afaste móveis e eletrônicos da água e, em vazamento elétrico próximo, desligue o disjuntor do ambiente. Não aplique soda nem produto químico: além de não resolver a emergência, ele agride a tubulação e oferece risco a quem for abrir a rede.',
+        'Se puder, fotografe o ponto do vazamento ou do retorno e envie no WhatsApp (41) 98517-1966: a foto ajuda a central a separar a ferramenta e a peça certas já na saída da base no CIC.',
+      ]},
+      { heading: 'Encanador urgente nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o atendimento urgente alcança São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com prioridade e rota combinadas no chamado conforme a distância.',
+      ]},
+      { heading: 'Valor do encanador urgente: transparente, antes de começar', paragraphs: [
+        'O valor depende do problema encontrado — um flexível rompido é diferente de uma rede de esgoto obstruída. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver a emergência, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios, restaurantes e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês atendem encanador urgente hoje em Curitiba?', a: 'As emergências são priorizadas na rota conforme a localização e a agenda. Chame no WhatsApp (41) 98517-1966, informe o bairro e o que está acontecendo, e a central combina a previsão de chegada no chamado.' },
+      { q: 'Quanto custa um encanador urgente em Curitiba?', a: 'Depende do problema encontrado na avaliação. O técnico informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'O que faço com um cano estourado até a equipe chegar?', a: 'Feche o registro geral do imóvel, afaste móveis e eletrônicos da água e desligue o disjuntor se houver tomada ou fiação molhada. Depois chame a ADP no WhatsApp (41) 98517-1966.' },
+      { q: 'Encanador urgente também desentope esgoto e vaso?', a: 'Sim: a equipe atende vazamentos e reparos hidráulicos e também desentupimento urgente de vaso, pia, ralo e rede de esgoto, com máquina profissional e hidrojateamento quando necessário.' },
+      { q: 'Vocês atendem emergência em condomínio e comércio?', a: 'Sim, inclusive restaurantes e empresas que não podem parar, com ordem de serviço e nota fiscal para quem solicitar. Informe que é comércio ao chamar no WhatsApp.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -1075,6 +1154,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/pia-entupida-curitiba" className="font-bold text-red-800 underline underline-offset-2">Pia entupida em Curitiba</Link> ·{' '}
           <Link to="/ralo-entupido-curitiba" className="font-bold text-red-800 underline underline-offset-2">Ralo entupido em Curitiba</Link> ·{' '}
           <Link to="/desentupimento-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupimento de esgoto em Curitiba</Link> ·{' '}
+          <Link to="/video-inspecao-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vídeo inspeção em Curitiba</Link> ·{' '}
+          <Link to="/encanador-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador urgente em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -1149,4 +1230,12 @@ export function RaloEntupidoCuritiba() {
 
 export function DesentupimentoEsgotoCuritiba() {
   return <HubPage data={HUBS.desentupimentoEsgoto} />;
+}
+
+export function VideoInspecaoCuritiba() {
+  return <HubPage data={HUBS.videoInspecao} />;
+}
+
+export function EncanadorUrgenteCuritiba() {
+  return <HubPage data={HUBS.encanadorUrgente} />;
 }
