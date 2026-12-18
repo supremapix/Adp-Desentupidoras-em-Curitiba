@@ -1,5 +1,6 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import MovedToHomePage from './pages/MovedToHomePage';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import LocationPage from './pages/LocationPage';
@@ -19,7 +20,7 @@ export const AppRoutes: React.FC = () => {
     <Layout>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/desentupidora-curitiba" element={<Navigate to="/" replace />} />
+        <Route path="/desentupidora-curitiba" element={<MovedToHomePage />} />
         <Route path="/desentupidora-perto-de-mim" element={<DesentupidoraPertoDeMim />} />
         <Route path="/encanador-24h-curitiba" element={<Encanador24hCuritiba />} />
         <Route path="/quanto-custa-desentupidora-curitiba" element={<QuantoCustaDesentupidora />} />

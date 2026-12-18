@@ -56,7 +56,9 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/mapa-do-site', isIndexable: true, priority: '0.8', changefreq: 'weekly' },
     { path: '/guias/historia-do-saneamento', isIndexable: true, priority: '0.7', changefreq: 'monthly' },
-    { path: '/suprema-sites', isIndexable: false, priority: '0.1', changefreq: 'yearly' }
+    { path: '/suprema-sites', isIndexable: false, priority: '0.1', changefreq: 'yearly' },
+    // Unificada na home em 2026-12-18: página noindex com canonical e refresh para "/"
+    { path: '/desentupidora-curitiba', isIndexable: false, priority: '0.1', changefreq: 'yearly' }
   ];
 
   // 6 Serviços Especializados
