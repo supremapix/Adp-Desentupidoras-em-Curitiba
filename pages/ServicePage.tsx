@@ -482,7 +482,7 @@ const ServicePage = () => {
               <p className="text-sm leading-relaxed text-slate-700">
                 O esgoto voltou pelo ralo ou o problema parece vir da rua? Antes de pedir
                 atendimento, consulte o{" "}
-                <Link to="/desentupidora-curitiba" className="font-bold text-blue-700 underline underline-offset-2 hover:text-blue-900">
+                <Link to="/" className="font-bold text-blue-700 underline underline-offset-2 hover:text-blue-900">
                   guia da ADP sobre desentupimento em Curitiba
                 </Link>
                 . Ele explica o que informar à equipe e quando acionar a Sanepar.

@@ -173,9 +173,9 @@ const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link to="/desentupidora-curitiba" className="text-slate-300 hover:text-white transition flex items-center gap-1.5 py-1">
+                <Link to="/" className="text-slate-300 hover:text-white transition flex items-center gap-1.5 py-1">
                   <ArrowRight size={13} className="text-blue-400" />
-                  <span>Central Curitiba</span>
+                  <span>Desentupidora em Curitiba</span>
                 </Link>
               </li>
               <li>
@@ -235,7 +235,7 @@ const Footer: React.FC = () => {
         {/* Rodapé Inferior */}
         <div className="border-t border-slate-800 pt-8 mt-12 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
           <div>
-            &copy; {new Date().getFullYear()} ADP Desentupidora. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} ADP Serviços Hidráulicos (ADP Desentupidora). Todos os direitos reservados.
           </div>
           <div>
             Base Operacional: Rua Luiz Maltaca, 36, CIC, Curitiba - PR.

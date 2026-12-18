@@ -1238,7 +1238,7 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/desentupidora-hoje-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora hoje em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
-          <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
+          <Link to="/" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
           <Link to="/duvidas" className="font-bold text-red-800 underline underline-offset-2">Dúvidas frequentes</Link>
         </p>

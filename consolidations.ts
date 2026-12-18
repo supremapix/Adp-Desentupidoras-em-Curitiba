@@ -89,11 +89,11 @@ export const CONSOLIDATED_BAIRROS: Record<string, { targetSlug: string; targetNa
 
 /**
  * Cidades consolidadas:
- * - Curitiba -> unificada na landing principal canônica /desentupidora-curitiba
+ * - Curitiba -> unificada na home (página principal de "desentupidora em Curitiba")
  * - 17 municípios periféricos distantes da RMC -> consolidados em /cobertura com atendimento sob consulta
  */
 export const CONSOLIDATED_CITIES: Record<string, { targetPath: string; targetName: string; reason: string }> = {
-  "curitiba": { targetPath: "/desentupidora-curitiba", targetName: "Curitiba", reason: "Unificação na landing page canônica e principal da capital" },
+  "curitiba": { targetPath: "/", targetName: "Curitiba", reason: "Unificação na home, página principal de desentupidora em Curitiba" },
   "adrianopolis": { targetPath: "/cobertura", targetName: "Área de Cobertura RMC", reason: "Município periférico (130 km) - atendimento programado sob consulta" },
   "agudos-do-sul": { targetPath: "/cobertura", targetName: "Área de Cobertura RMC", reason: "Município periférico (65 km) - atendimento programado sob consulta" },
   "bocaiuva-do-sul": { targetPath: "/cobertura", targetName: "Área de Cobertura RMC", reason: "Município periférico (45 km) - atendimento programado sob consulta" },
@@ -188,6 +188,14 @@ export function getAllRedirectRules(): ConsolidationRule[] {
       reason: data.reason
     });
   }
+
+  // Antiga landing de Curitiba, unificada na home em 2026-12-18
+  rules.push({
+    fromPath: '/desentupidora-curitiba',
+    targetPath: '/',
+    targetName: 'Desentupidora em Curitiba',
+    reason: 'Uma única URL para a busca desentupidora em Curitiba'
+  });
 
   return rules;
 }

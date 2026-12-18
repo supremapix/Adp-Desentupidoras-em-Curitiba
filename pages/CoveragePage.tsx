@@ -100,10 +100,10 @@ const CoveragePage: React.FC = () => {
                 </p>
                 <div>
                   <Link 
-                    to="/desentupidora-curitiba" 
+                    to="/#bairros-curitiba" 
                     className="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm shadow-sm transition"
                   >
-                    <span>Acessar Guia de Curitiba</span>
+                    <span>Ver bairros de Curitiba</span>
                     <ArrowRight size={14} />
                   </Link>
                 </div>

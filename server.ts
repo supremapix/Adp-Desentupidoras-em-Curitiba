@@ -42,7 +42,6 @@ async function startServer() {
 
     const knownStaticRoutes = [
       '/',
-      '/desentupidora-curitiba',
       '/como-funciona',
       '/cobertura',
       '/duvidas',

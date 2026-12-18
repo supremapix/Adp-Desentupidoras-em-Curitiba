@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import LocationPage from './pages/LocationPage';
@@ -10,7 +10,6 @@ import HowItWorksPage from './pages/HowItWorksPage';
 import CoveragePage from './pages/CoveragePage';
 import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
-import CuritibaSEOPage from './pages/CuritibaSEOPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
 import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba, VideoInspecaoCuritiba, EncanadorUrgenteCuritiba, DesentupidoraHojeCuritiba, LimpezaCaixaGorduraCuritiba } from './pages/HubPage';
 import NotFound from './pages/NotFound';
@@ -20,7 +19,7 @@ export const AppRoutes: React.FC = () => {
     <Layout>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/desentupidora-curitiba" element={<CuritibaSEOPage />} />
+        <Route path="/desentupidora-curitiba" element={<Navigate to="/" replace />} />
         <Route path="/desentupidora-perto-de-mim" element={<DesentupidoraPertoDeMim />} />
         <Route path="/encanador-24h-curitiba" element={<Encanador24hCuritiba />} />
         <Route path="/quanto-custa-desentupidora-curitiba" element={<QuantoCustaDesentupidora />} />

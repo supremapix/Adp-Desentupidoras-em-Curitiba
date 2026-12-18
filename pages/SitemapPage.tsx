@@ -50,7 +50,7 @@ const SitemapPage: React.FC = () => {
             </h2>
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="text-gray-700 hover:text-adp-blue transition font-medium">Início / Página Principal</Link></li>
-              <li><Link to="/desentupidora-curitiba" className="text-gray-700 hover:text-adp-blue transition font-medium">Desentupidora em Curitiba (Central)</Link></li>
+              <li><Link to="/" className="text-gray-700 hover:text-adp-blue transition font-medium">Desentupidora em Curitiba (página inicial)</Link></li>
               <li><Link to="/como-funciona" className="text-gray-700 hover:text-adp-blue transition font-medium">Como Funciona o Atendimento</Link></li>
               <li><Link to="/cobertura" className="text-gray-700 hover:text-adp-blue transition font-medium">Áreas Atendidas e Cobertura</Link></li>
               <li><Link to="/duvidas" className="text-gray-700 hover:text-adp-blue transition font-medium">Dúvidas Frequentes (FAQ)</Link></li>

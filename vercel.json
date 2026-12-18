@@ -359,7 +359,7 @@
     },
     {
       "source": "/local/cidade/curitiba",
-      "destination": "/desentupidora-curitiba",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -420,6 +420,11 @@
     {
       "source": "/local/cidade/tunas-do-parana",
       "destination": "/cobertura",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-curitiba",
+      "destination": "/",
       "statusCode": 301
     }
   ],

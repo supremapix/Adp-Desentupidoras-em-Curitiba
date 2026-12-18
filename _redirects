@@ -70,7 +70,7 @@
 /local/bairro/uberaba-de-cima /local/bairro/uberaba 301!
 /local/bairro/uberaba-de-baixo /local/bairro/uberaba 301!
 /local/bairro/sao-braz-velho /local/bairro/sao-braz 301!
-/local/cidade/curitiba /desentupidora-curitiba 301!
+/local/cidade/curitiba / 301!
 /local/cidade/adrianopolis /cobertura 301!
 /local/cidade/agudos-do-sul /cobertura 301!
 /local/cidade/bocaiuva-do-sul /cobertura 301!
@@ -83,6 +83,7 @@
 /local/cidade/quitandinha /cobertura 301!
 /local/cidade/rio-negro /cobertura 301!
 /local/cidade/tunas-do-parana /cobertura 301!
+/desentupidora-curitiba / 301!
 
 # Rota 404 para URLs inexistentes
 /* /404.html 404

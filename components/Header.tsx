@@ -111,7 +111,7 @@ const Header: React.FC = () => {
                 </div>
               </div>
 
-              <Link to="/desentupidora-curitiba" className="hover:text-blue-700 transition py-2">Curitiba</Link>
+              <Link to="/" className="hover:text-blue-700 transition py-2">Desentupidora em Curitiba</Link>
               <Link to="/cobertura" className="hover:text-blue-700 transition py-2">Área de Cobertura</Link>
               <Link to="/como-funciona" className="hover:text-blue-700 transition py-2">Como Funciona</Link>
               <Link to="/duvidas" className="hover:text-blue-700 transition py-2">Dúvidas Frequentes</Link>
@@ -272,11 +272,11 @@ const Header: React.FC = () => {
                 </div>
 
                 <Link 
-                  to="/desentupidora-curitiba" 
+                  to="/" 
                   className="flex items-center justify-between p-4 text-base sm:text-lg font-bold text-slate-800 hover:bg-slate-50 transition"
                   onClick={() => setIsMenuOpen(false)}
                 >
-                  <span>Atendimento em Curitiba</span>
+                  <span>Desentupidora em Curitiba</span>
                   <ArrowRight size={18} className="text-slate-400" />
                 </Link>
 

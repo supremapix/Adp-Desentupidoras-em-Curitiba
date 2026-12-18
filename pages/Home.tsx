@@ -12,6 +12,7 @@ import {
 import { Link } from 'react-router-dom';
 import EnhancedSEO from '../components/EnhancedSEO';
 import { BlogArticlesSection } from '../components/BlogCover';
+import CuritibaDesentupimentoGuia from '../components/CuritibaDesentupimentoGuia';
 
 const Home: React.FC = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -60,10 +61,32 @@ const Home: React.FC = () => {
       a: "Atendemos bairros de Curitiba e municípios da Região Metropolitana, incluindo São José dos Pinhais, Araucária, Colombo, Pinhais, Fazenda Rio Grande e Campo Largo, com equipes técnicas volantes."
     },
     {
+      q: "Como solicitar um orçamento de desentupimento em Curitiba?",
+      a: "Fale com a ADP por telefone ou WhatsApp e diga se o ponto afetado fica em casa, no comércio ou em uma área comum do condomínio. O orçamento depende do acesso à tubulação, do trecho afetado e do método necessário. Antes de agendar, pergunte se a avaliação tem custo; antes de autorizar o serviço, confirme o que está incluído no valor apresentado."
+    },
+    {
+      q: "Quais tipos de desentupimento a ADP faz em Curitiba?",
+      a: "Desobstrução de ramais de pias, ralos, vasos sanitários, caixas de gordura, colunas prediais de esgoto e redes pluviais em residências, comércios e condomínios de Curitiba e da Região Metropolitana."
+    },
+    {
+      q: "Onde fica a base da ADP em Curitiba?",
+      a: `A base fica na ${COMPANY_ADDRESS}, no bairro ${COMPANY_NEIGHBORHOOD}, em Curitiba - PR. De lá, as equipes atendem os bairros de Curitiba e cidades da Região Metropolitana.`
+    },
+    {
       q: "Como é confirmada a conclusão do serviço?",
       a: "O serviço é testado na presença do cliente ao término do procedimento para comprovar o escoamento normal da água, com orientações técnicas e registro do serviço na ordem de atendimento."
     }
   ];
+
+  const homeFaqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": homeFaqs.map(faq => ({
+      "@type": "Question",
+      "name": faq.q,
+      "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+    }))
+  };
 
   const sintomas = [
     { texto: 'A pia ou o ralo está escoando devagar', slug: 'desentupimento-de-esgoto' },
@@ -83,11 +106,12 @@ const Home: React.FC = () => {
   return (
     <div className="bg-[#faf6ef] text-slate-900">
       <EnhancedSEO 
-        title="Encanador e Desentupidora em Curitiba | ADP Serviços"
-        description="Precisa de encanador em Curitiba? ADP: avaliação de vazamentos e desentupimento de pias, ralos e esgoto. Consulte atendimento e orçamento antes de começar."
-        keywords="encanador curitiba, encanadores curitiba, desentupidora curitiba, desentupimento curitiba, desentupidora de esgoto, caca vazamentos curitiba, limpa fossa curitiba"
+        title="Desentupidora em Curitiba e Encanador | ADP Serviços Hidráulicos"
+        description="Desentupidora em Curitiba com base no CIC: pia, ralo, vaso, esgoto e caixa de gordura, além de caça-vazamento e limpeza de fossa. Avaliação no local e valor antes de começar."
+        keywords="desentupidora em curitiba, desentupidora curitiba, desentupimento curitiba, desentupidora de esgoto curitiba, encanador curitiba, desentupidora cic"
         canonicalPath="/"
         includeLocalBusiness={true}
+        schemaData={homeFaqSchema}
       />
 
       {/* ABERTURA */}
@@ -96,14 +120,14 @@ const Home: React.FC = () => {
           <div className="lg:col-span-6">
             <p className="flex items-center gap-3 text-[15px] font-semibold text-slate-700">
               <span className="inline-block w-8 h-[3px] bg-[#c4161c]" aria-hidden="true" />
-              ADP Encanadores · {COMPANY_NEIGHBORHOOD}, Curitiba
+              ADP Serviços Hidráulicos · {COMPANY_NEIGHBORHOOD}, Curitiba
             </p>
             <h1 className="mt-4 font-display font-extrabold uppercase leading-[0.95] text-[44px] sm:text-6xl lg:text-7xl text-slate-900">
-              Encanador em Curitiba
-              <span className="block text-[#c4161c]">Vazou ou entupiu? Fale com a ADP.</span>
+              Desentupidora em Curitiba
+              <span className="block text-[#c4161c]">Entupiu ou vazou? Fale com a ADP.</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl leading-relaxed text-slate-700 max-w-xl">
-              Desentupimento de pias, ralos, vasos e esgoto, limpeza de fossa e caça-vazamento em Curitiba e Região Metropolitana. O técnico avalia no local e passa o valor antes de começar.
+              Desentupidora e encanadores em Curitiba e Região Metropolitana: desentupimento de pias, ralos, vasos, esgoto e caixa de gordura, limpeza de fossa e caça-vazamento. O técnico avalia no local e passa o valor antes de começar.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer"
@@ -201,6 +225,8 @@ const Home: React.FC = () => {
         </div>
       </section>
 
+      <CuritibaDesentupimentoGuia />
+
       {/* COMO PEDIR */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <h2 className="font-display font-extrabold uppercase text-4xl sm:text-5xl leading-none max-w-2xl">Como pedir atendimento</h2>
@@ -229,9 +255,9 @@ const Home: React.FC = () => {
               Nossa base fica na {COMPANY_ADDRESS}, bairro {COMPANY_NEIGHBORHOOD}. De lá, as equipes atendem os bairros de Curitiba e as cidades da Região Metropolitana. O horário de chegada depende da distância e da agenda do dia — informamos uma previsão quando você chama.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <Link to="/desentupidora-curitiba" className="inline-flex items-center gap-2 min-h-[52px] px-6 rounded-lg bg-[#ffc629] text-slate-900 font-bold hover:bg-yellow-300 transition">
-                Atendimento em Curitiba <ArrowRight size={18} aria-hidden="true" />
-              </Link>
+              <a href="#bairros-curitiba" className="inline-flex items-center gap-2 min-h-[52px] px-6 rounded-lg bg-[#ffc629] text-slate-900 font-bold hover:bg-yellow-300 transition">
+                Bairros de Curitiba <ArrowRight size={18} aria-hidden="true" />
+              </a>
               <Link to="/cobertura" className="inline-flex items-center gap-2 min-h-[52px] px-6 rounded-lg border-2 border-white/70 font-bold hover:bg-white hover:text-slate-900 transition">
                 Bairros e cidades atendidos
               </Link>
@@ -265,7 +291,7 @@ const Home: React.FC = () => {
       <section id="contato" className="bg-[#c4161c] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 grid lg:grid-cols-2 gap-10 items-start">
           <div>
-            <h2 className="font-display font-extrabold uppercase text-4xl sm:text-6xl leading-none">Precisa de um encanador agora?</h2>
+            <h2 className="font-display font-extrabold uppercase text-4xl sm:text-6xl leading-none">Precisa de desentupidora agora?</h2>
             <p className="mt-5 text-xl text-white/90 leading-relaxed">Ligue ou chame no WhatsApp. Atendimento por pessoas, sem robô.</p>
             <a href={PHONE_LINK} className="mt-8 inline-flex items-center gap-3 font-display font-extrabold text-4xl sm:text-5xl hover:text-[#ffc629] transition">
               <Phone size={36} aria-hidden="true" /> {PHONE_DISPLAY}

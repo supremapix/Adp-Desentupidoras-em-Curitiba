@@ -31,7 +31,6 @@ interface RouteInfo {
 function getAllRoutes(): RouteInfo[] {
   const routes: RouteInfo[] = [
     { path: '/', isIndexable: true, priority: '1.0', changefreq: 'weekly' },
-    { path: '/desentupidora-curitiba', isIndexable: true, priority: '1.0', changefreq: 'weekly' },
     { path: '/desentupidora-perto-de-mim', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/encanador-24h-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/quanto-custa-desentupidora-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },

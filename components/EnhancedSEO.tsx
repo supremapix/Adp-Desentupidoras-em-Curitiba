@@ -9,7 +9,8 @@ import {
   COMPANY_STATE, 
   COMPANY_POSTAL_CODE, 
   COMPANY_COUNTRY,
-  COMPANY_GEO
+  COMPANY_GEO,
+  SERVICES
 } from '../constants';
 
 const Helmet = (reactHelmetAsync as any).Helmet || (reactHelmetAsync as any).default?.Helmet || (reactHelmetAsync as any);
@@ -37,6 +38,8 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   const baseUrl = "https://adpservicos.app.br";
   const currentUrl = `${baseUrl}${canonicalPath || location.pathname}`;
   const siteName = COMPANY_NAME;
+  // Nome igual ao do Perfil da Empresa no Google, para o Google ligar site e ficha à mesma empresa
+  const businessName = "ADP Serviços Hidráulicos";
   const logoUrl = 'https://img.supremasite.com.br/adp/logomarca-adp-encanadores-cic-em-curitiba.webp';
 
   const defaultSchema = [
@@ -53,8 +56,9 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       "@context": "https://schema.org",
       "@type": "Plumber",
       "@id": `${baseUrl}/#organization`,
-      "name": COMPANY_LEGAL_NAME,
-      "alternateName": siteName,
+      "name": businessName,
+      "alternateName": [siteName, "ADP Serviços", COMPANY_LEGAL_NAME],
+      "description": "Desentupidora e encanadores em Curitiba, com base no CIC: desentupimento de pias, ralos, vasos, esgoto e caixa de gordura, limpeza de fossa, caça-vazamento, hidrojateamento, limpeza de caixa d'água e vídeo inspeção.",
       "url": baseUrl,
       "telephone": "+554133451194",
       "email": "contato@adpservicos.app.br",
@@ -90,7 +94,22 @@ const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       "areaServed": [
         { "@type": "City", "name": "Curitiba" },
         { "@type": "AdministrativeArea", "name": "Região Metropolitana de Curitiba" }
-      ]
+      ],
+      "knowsAbout": ["Desentupimento", "Desentupidora", "Encanamento", "Caça-vazamento", "Hidrojateamento", "Limpeza de fossa"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de desentupimento e encanamento em Curitiba",
+        "itemListElement": SERVICES.map(s => ({
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": s.title,
+            "description": s.shortDesc,
+            "url": `${baseUrl}/servicos/${s.slug}`,
+            "areaServed": { "@type": "City", "name": "Curitiba" }
+          }
+        }))
+      }
     }
   ];
 
