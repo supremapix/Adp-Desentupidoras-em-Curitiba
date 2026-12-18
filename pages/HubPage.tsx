@@ -936,6 +936,85 @@ const HUBS: Record<string, HubData> = {
       { q: 'Vocês atendem emergência em condomínio e comércio?', a: 'Sim, inclusive restaurantes e empresas que não podem parar, com ordem de serviço e nota fiscal para quem solicitar. Informe que é comércio ao chamar no WhatsApp.' },
     ],
   },
+
+  desentupidoraHoje: {
+    path: '/desentupidora-hoje-curitiba',
+    title: 'Desentupidora hoje em Curitiba | ADP Serviços',
+    description: 'Desentupidora hoje em Curitiba para entupimento que não pode esperar: vaso, pia, ralo e esgoto. Base no CIC, WhatsApp (41) 98517-1966, valor informado antes de começar.',
+    kicker: 'Desentupidora hoje · Curitiba e Região Metropolitana',
+    h1: 'Desentupidora hoje em Curitiba: atendimento para o entupimento de agora',
+    intro: [
+      'Vaso transbordando, pia que não escoa, ralo voltando água e esgoto com mau cheiro são problemas que não combinam com "a gente vê amanhã": cada hora de espera aumenta o transtorno e o risco de dano no imóvel. A ADP Desentupidora organiza a rota do dia em Curitiba e na Região Metropolitana para atender hoje os entupimentos urgentes, conforme a localização e a agenda de chamados — sem prometer prazo fixo que não possa cumprir.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, diga o que entupiu e em qual bairro. A central confirma a disponibilidade do dia, combina a previsão de chegada no chamado e, no local, o técnico avalia, explica o procedimento e informa o valor antes de começar qualquer serviço.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-hoje-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP chegando hoje com máquina desentupidora a uma casa em Curitiba',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora hoje em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'O que a desentupidora resolve hoje: vaso, pia, ralo e esgoto', paragraphs: [
+        'A rota de hoje atende desentupimento de vaso sanitário, pia de cozinha e banheiro, ralo de box, banheiro e quintal, caixa de inspeção e rede de esgoto, além de limpeza de caixa de gordura de casas e comércios. A equipe sai da base no CIC com máquina de cabo rotativo, ponteiras variadas e, quando o caso pede, hidrojateamento e vídeo inspeção na mesma visita.',
+        'Se mais de um ponto da casa está lento ou voltando água ao mesmo tempo, avise já no chamado: isso indica obstrução na rede principal, e a central já separa o equipamento de grande porte para a sua visita.',
+      ]},
+      { heading: 'Como funciona o atendimento de hoje, sem prazo inventado', paragraphs: [
+        'O atendimento do dia é organizado por rota: os chamados entram conforme o bairro e a urgência, e a central combina a previsão de chegada com você antes de a equipe sair — nada de prometer "30 minutos" sem conhecer a sua localização. Emergências com retorno de esgoto e vaso transbordando têm prioridade na fila.',
+        'Enquanto a equipe não chega, evite descargas e torneiras ligadas à rede com retorno, afaste móveis e objetos da água e não aplique soda ou produto químico, que agride a tubulação e oferece risco a quem for abrir a rede.',
+      ]},
+      { heading: 'Desentupidora hoje nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o atendimento de hoje alcança São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com a previsão combinada no chamado conforme a distância e a rota do dia.',
+      ]},
+      { heading: 'Valor da desentupidora hoje: transparente, antes de começar', paragraphs: [
+        'O valor depende do ponto entupido, de onde está a obstrução e de serviços complementares, como hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar: nada de preço fechado por telefone sem ver o problema, e nada de revelar o valor só com o serviço feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Vocês atendem desentupimento hoje em Curitiba?', a: 'A rota do dia atende os chamados conforme o bairro e a urgência, com prioridade para retorno de esgoto e vaso transbordando. Chame no WhatsApp (41) 98517-1966 e a central confirma a disponibilidade e combina a previsão de chegada.' },
+      { q: 'Quanto custa uma desentupidora hoje em Curitiba?', a: 'Depende do ponto entupido e de onde está a obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação.' },
+      { q: 'Preciso de desentupidora agora à noite ou no fim de semana. Vocês atendem?', a: 'Emergências são tratadas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe o bairro e o que está acontecendo, e a central orienta o atendimento disponível.' },
+      { q: 'O que faço até a desentupidora chegar?', a: 'Evite descargas e o uso de água na rede com retorno, afaste móveis e objetos da água e não jogue soda nem produto químico no encanamento.' },
+      { q: 'Vocês atendem hoje em condomínio e comércio?', a: 'Sim, inclusive restaurantes e empresas que não podem parar, com ordem de serviço e nota fiscal para quem solicitar. Informe que é comércio ao chamar no WhatsApp.' },
+    ],
+  },
+  limpezaCaixaGordura: {
+    path: '/limpeza-de-caixa-de-gordura-curitiba',
+    title: 'Limpeza de caixa de gordura em Curitiba | ADP Serviços',
+    description: 'Limpeza de caixa de gordura em Curitiba para casas, restaurantes e condomínios: retirada da gordura, desentupimento do ramal e prevenção de retorno. WhatsApp (41) 98517-1966.',
+    kicker: 'Limpeza de caixa de gordura · Curitiba e Região Metropolitana',
+    h1: 'Limpeza de caixa de gordura em Curitiba: sem retorno, sem mau cheiro',
+    intro: [
+      'Pia da cozinha lenta, água voltando pelo ralo, mau cheiro perto da caixa e gordura transbordando no quintal são sinais clássicos de caixa de gordura cheia. Quando ela satura, a gordura escapa para a rede, endurece na parede do cano e vira entupimento de esgoto — bem mais caro e urgente. A ADP faz limpeza de caixa de gordura em Curitiba e na Região Metropolitana para casas, restaurantes, lanchonetes e condomínios, com retirada completa da gordura acumulada e teste do escoamento na sua frente.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e informe o tipo de imóvel e o bairro. A central combina o atendimento conforme a rota; no local, a equipe abre a caixa, retira a gordura e os resíduos, lava o interior, confere o ramal de saída e informa o valor antes de começar qualquer serviço complementar.',
+    ],
+    image: 'https://adpservicos.app.br/images/limpeza-de-caixa-de-gordura-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP fazendo limpeza de caixa de gordura de restaurante em Curitiba',
+    whatsappMessage: 'Olá! Preciso de limpeza de caixa de gordura em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Por que a caixa de gordura enche e o que acontece se não limpar', paragraphs: [
+        'A caixa de gordura separa a gordura da água da pia da cozinha antes de ela seguir para a rede de esgoto. Com o uso, a camada de gordura cresce até tomar a caixa inteira: a água passa a escoar devagar, o mau cheiro sobe pelo ralo e, no limite, a caixa transborda e a gordura invade a tubulação, onde endurece e provoca entupimento recorrente.',
+        'Em restaurantes, lanchonetes e condomínios, a limpeza periódica também é exigência sanitária e evita autuação e interdição da cozinha. A frequência ideal depende do volume de uso: comércio de alimentação costuma precisar de limpeza bem mais frequente que uma residência.',
+      ]},
+      { heading: 'Como é feita a limpeza: retirada, lavagem e teste do ramal', paragraphs: [
+        'A equipe abre a caixa, retira toda a gordura e os resíduos sólidos, lava as paredes e o fundo, confere as tubulações de entrada e saída e testa o escoamento com água corrente na sua frente. Se o ramal de saída já estiver obstruído por gordura endurecida, o desentupimento com máquina ou o hidrojateamento pode ser feito na mesma visita — sempre explicado e orçado antes.',
+        'Os resíduos retirados são acondicionados para descarte adequado, e o serviço pode ser registrado em ordem de serviço, com nota fiscal para condomínios e empresas que solicitarem.',
+      ]},
+      { heading: 'Limpeza de caixa de gordura nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, restaurantes, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, a limpeza de caixa de gordura atende São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota.',
+      ]},
+      { heading: 'Valor da limpeza de caixa de gordura: transparente, antes de começar', paragraphs: [
+        'O valor depende do tamanho da caixa, do volume de gordura acumulada e de serviços complementares, como desentupimento do ramal ou hidrojateamento. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento adicional.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; restaurantes e condomínios podem combinar limpeza programada recorrente.',
+      ]},
+    ],
+    faqs: [
+      { q: 'De quanto em quanto tempo devo limpar a caixa de gordura?', a: 'Depende do uso: residências costumam limpar uma ou duas vezes ao ano; restaurantes e lanchonetes, com muito mais frequência, conforme o volume e a exigência sanitária. Pia lenta e mau cheiro são sinais de que já passou da hora.' },
+      { q: 'Quanto custa limpar a caixa de gordura em Curitiba?', a: 'Depende do tamanho da caixa, do volume acumulado e de serviços complementares. A equipe avalia no local e informa o valor antes de começar qualquer procedimento adicional.' },
+      { q: 'Caixa de gordura cheia pode entupir o esgoto da casa?', a: 'Sim: saturada, ela deixa a gordura escapar para a rede, onde endurece na parede do cano e provoca entupimento recorrente de pia e de esgoto.' },
+      { q: 'Vocês limpam caixa de gordura de restaurante e condomínio?', a: 'Sim, com ordem de serviço, nota fiscal para quem solicitar e possibilidade de limpeza programada recorrente para comércios de alimentação e condomínios.' },
+      { q: 'A limpeza resolve a pia da cozinha lenta?', a: 'Quando a lentidão vem da caixa saturada ou do ramal com gordura, sim. A equipe testa o escoamento ao final e, se houver obstrução no ramal, indica o desentupimento na mesma visita, orçado antes.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -1156,6 +1235,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/desentupimento-de-esgoto-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupimento de esgoto em Curitiba</Link> ·{' '}
           <Link to="/video-inspecao-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vídeo inspeção em Curitiba</Link> ·{' '}
           <Link to="/encanador-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador urgente em Curitiba</Link> ·{' '}
+          <Link to="/desentupidora-hoje-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora hoje em Curitiba</Link> ·{' '}
+          <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/desentupidora-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
           <Link to="/como-funciona" className="font-bold text-red-800 underline underline-offset-2">Como funciona o atendimento</Link> ·{' '}
@@ -1238,4 +1319,12 @@ export function VideoInspecaoCuritiba() {
 
 export function EncanadorUrgenteCuritiba() {
   return <HubPage data={HUBS.encanadorUrgente} />;
+}
+
+export function DesentupidoraHojeCuritiba() {
+  return <HubPage data={HUBS.desentupidoraHoje} />;
+}
+
+export function LimpezaCaixaGorduraCuritiba() {
+  return <HubPage data={HUBS.limpezaCaixaGordura} />;
 }
