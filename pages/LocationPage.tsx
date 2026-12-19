@@ -55,6 +55,9 @@ type LocalProfile =
   | 'SUBURBAN_RURAL_FOSSA'
   | 'METROPOLITAN_RMC'
   | 'METROPOLITAN_SCHEDULED'
+  | 'SITIO_CERCADO'
+  | 'BOQUEIRAO'
+  | 'CAJURU'
   | 'RESIDENTIAL_FAMILY_SOBRADOS';
 
 const LocationPage: React.FC = () => {
@@ -153,6 +156,11 @@ const LocationPage: React.FC = () => {
     // Regiões Semi-rurais / Fossa Séptica
     const septicFossa = ['umbara', 'campo-de-santana', 'caximba', 'ganchinho', 'lamenha-pequena', 'butiatuvinha', 'riviera', 'augusta', 'sao-miguel'];
     if (septicFossa.includes(slugLower)) return 'SUBURBAN_RURAL_FOSSA';
+
+    // Bairros de maior conversão com perfil editorial próprio (leva 12)
+    if (slugLower === 'sitio-cercado') return 'SITIO_CERCADO';
+    if (slugLower === 'boqueirao') return 'BOQUEIRAO';
+    if (slugLower === 'cajuru') return 'CAJURU';
 
     // Bairros Residenciais de Casas e Sobrados
     return 'RESIDENTIAL_FAMILY_SOBRADOS';
@@ -348,6 +356,87 @@ const LocationPage: React.FC = () => {
             }
           ]
         };
+      case 'SITIO_CERCADO':
+        return {
+          typeLabel: "Desentupidora no Sítio Cercado — Conjuntos, Sobrados e Comércio",
+          subheadline: `Desentupimento de esgoto, pia, ralo e vaso sanitário no Sítio Cercado, com base próxima no CIC e orçamento informado antes de começar.`,
+          editorial: `O Sítio Cercado é um dos bairros mais populosos da zona sul de Curitiba, formado por grandes conjuntos habitacionais, sobrados e um comércio forte ao longo da Rua São José dos Pinhais e da Rua Isaac Ferreira da Cruz. Nesse perfil de imóvel, os entupimentos mais comuns são a caixa de inspeção do quintal que volta água, a rede de esgoto dos conjuntos sobrecarregada por gordura e o ralo do banheiro obstruído por cabelos. A ADP sai da base no CIC — bairro vizinho — com máquina rotativa de cabos, hidrojateamento e vídeo inspeção, avalia no local e só começa o serviço depois que você aprova o valor.`,
+          highlight: `Base no CIC, ao lado do Sítio Cercado: rota curta para conjuntos habitacionais, sobrados e comércios do bairro.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "A ADP atende conjuntos habitacionais no Sítio Cercado?",
+              a: "Sim. Atendemos casas e sobrados dos conjuntos do Sítio Cercado, além de comércios da Rua São José dos Pinhais e da Rua Isaac Ferreira da Cruz, com desentupimento de esgoto, pia, ralo e vaso e limpeza de caixa de gordura."
+            },
+            {
+              q: "A caixa de inspeção do meu quintal no Sítio Cercado está voltando água. O que pode ser?",
+              a: "Geralmente é obstrução na rede principal entre a caixa e a rua — gordura endurecida, raízes ou acúmulo de detritos. A equipe abre a caixa, localiza o bloqueio com a máquina rotativa e, se precisar, confirma com vídeo inspeção antes de indicar qualquer troca de tubulação."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Sítio Cercado?",
+              a: "Depende do ponto entupido e de onde está a obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "Vocês atendem urgência no Sítio Cercado à noite e no fim de semana?",
+              a: "Emergências como vaso transbordando e retorno de esgoto são tratadas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+      case 'BOQUEIRAO':
+        return {
+          typeLabel: "Desentupidora no Boqueirão — Casas, Condomínios e Eixo Comercial",
+          subheadline: `Desentupimento e encanador no Boqueirão: esgoto, caixa de gordura e redes de cozinhas comerciais, com orçamento antes de começar.`,
+          editorial: `O Boqueirão mistura ruas residenciais de casas e sobrados, condomínios e um eixo comercial movimentado ao longo da Avenida Marechal Floriano Peixoto, na região do Terminal do Boqueirão. É um perfil que gera dois tipos de chamado: o residencial clássico — pia de cozinha com gordura, ralo lento e vaso entupido — e o comercial, com caixa de gordura de restaurantes e lanchonetes saturando e voltando mau cheiro. A ADP atende o Boqueirão a partir da base no CIC com máquina rotativa, hidrojateamento para redes com gordura incrustada e caminhão de apoio quando o caso pede, sempre com avaliação no local e valor informado antes do início.`,
+          highlight: `Atendimento residencial e comercial no Boqueirão, inclusive limpeza programada de caixa de gordura para restaurantes e lanchonetes.`,
+          icon: <UtensilsCrossed className="text-adp-orange" size={32} />,
+          faqs: [
+            {
+              q: "Vocês fazem limpeza de caixa de gordura de restaurante no Boqueirão?",
+              a: "Sim. Retiramos a gordura acumulada, lavamos a caixa, conferimos o ramal de saída e testamos o escoamento. Restaurantes e lanchonetes do eixo da Marechal Floriano podem combinar limpeza programada recorrente, com ordem de serviço e nota fiscal."
+            },
+            {
+              q: "Moro perto do Terminal do Boqueirão e o esgoto da minha casa está lento. Pode ser a rede principal?",
+              a: "Se pia, ralo e vaso estão lentos ao mesmo tempo, a suspeita é obstrução na rede principal ou na caixa de inspeção. A equipe avalia no local, desobstrui com máquina rotativa ou hidrojateamento e só indica obra se houver dano confirmado, por exemplo por vídeo inspeção."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Boqueirão?",
+              a: "Depende do ponto entupido, de onde está a obstrução e de serviços complementares. O técnico avalia no local e informa o valor antes de começar — nada de preço fechado por telefone sem ver o problema."
+            },
+            {
+              q: "A ADP atende condomínios no Boqueirão?",
+              a: "Sim, casas, sobrados e condomínios residenciais e comerciais, com desentupimento de prumadas e caixas coletivas, laudo descritivo e nota fiscal para a prestação de contas do síndico."
+            }
+          ]
+        };
+
+      case 'CAJURU':
+        return {
+          typeLabel: "Desentupidora no Cajuru — Zona Leste, Redes Antigas e Conjuntos",
+          subheadline: `Desentupimento de esgoto, caça-vazamentos e vídeo inspeção no Cajuru, com diagnóstico cuidadoso para redes antigas e orçamento antes de começar.`,
+          editorial: `O Cajuru, na zona leste de Curitiba, reúne conjuntos habitacionais, casas antigas da Vila Oficinas e ruas residenciais ao longo da Avenida Presidente Affonso Camargo, fazendo divisa com o Jardim das Américas e o Capão da Imbuia. Parte das redes do bairro é antiga, com manilhas e conexões que sofrem com invasão de raízes e acúmulo de décadas de gordura — por isso o chamado típico no Cajuru é o esgoto que volta sempre no mesmo ponto. A ADP trata esse perfil com diagnóstico antes da força: máquina rotativa de torque controlado, vídeo inspeção para localizar raiz, ruptura ou desnível e hidrojateamento quando a rede suporta, tudo avaliado no local com o valor informado antes de começar.`,
+          highlight: `Especialidade no Cajuru: entupimento recorrente investigado com vídeo inspeção, sem quebrar piso por tentativa.`,
+          icon: <History className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "O esgoto da minha casa no Cajuru entope sempre no mesmo lugar. Qual é a causa?",
+              a: "Entupimento recorrente no mesmo ponto costuma indicar raiz dentro da tubulação, trecho com desnível ou gordura incrustada que a desobstrução simples não removeu. Com a vídeo inspeção, localizamos a causa exata e indicamos a correção certa, sem quebra desnecessária."
+            },
+            {
+              q: "Vocês atendem a Vila Oficinas e os conjuntos do Cajuru?",
+              a: "Sim, atendemos todo o Cajuru — Vila Oficinas, conjuntos habitacionais e ruas residenciais do bairro — com desentupimento de esgoto, pia, ralo e vaso, caça-vazamentos e limpeza de caixa de gordura."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Cajuru?",
+              a: "Depende do ponto entupido e da causa da obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação."
+            },
+            {
+              q: "Rede antiga de manilha pode receber hidrojateamento no Cajuru?",
+              a: "Depende do estado da tubulação. A equipe avalia primeiro — inclusive com vídeo inspeção quando necessário — e ajusta método e pressão ao material do cano, para desobstruir sem danificar conexões antigas."
+            }
+          ]
+        };
+
           default: // RESIDENTIAL_FAMILY_SOBRADOS
         return {
           typeLabel: "Atendimento Residencial e Comercial Especializado",
