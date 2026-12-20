@@ -77,7 +77,7 @@ export const CITIES: string[] = [
 
 export const NEIGHBORHOODS: string[] = [
   // Bairros Oficiais e Regiões de Curitiba
-  "Água Verde", "Ahú", "Alto Boqueirão", "Alto da Glória", "Alto da Rua XV", "Alto da XV", 
+  "Abranches", "Água Verde", "Ahú", "Alto Boqueirão", "Alto da Glória", "Alto da Rua XV", "Alto da XV", 
   "Atuba", "Augusta", "Bacacheri", "Bairro Alto", "Barreirinha", "Batel", "Batel Soho", 
   "Bigorrilho", "Boa Vista", "Bom Retiro", "Boqueirão", "Boqueirão de Baixo", "Boqueirão de Cima",
   "Butiatuvinha", "Cabral", "Cachoeira", "Cajuru", "Campina do Siqueira", "Campo Comprido", 

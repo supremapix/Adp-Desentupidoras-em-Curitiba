@@ -15,6 +15,7 @@ import {
 import { QUALIFIED_PAGES } from '../data/metroNeighborhoods';
 import { SITE_ASSETS } from './site-assets';
 import { getEncanadorLocations, ENCANADOR_HUB_PATH, ENCANADOR_LASTMOD } from '../lib/encanadorContent';
+import { desentRmcLocations } from '../lib/desentupidoraContent';
 
 const HelmetProvider = (reactHelmetAsync as any).HelmetProvider || (reactHelmetAsync as any).default?.HelmetProvider;
 
@@ -134,6 +135,13 @@ function getAllRoutes(): RouteInfo[] {
       changefreq: 'monthly',
       lastmod: ENCANADOR_LASTMOD
     });
+  }
+
+  // Desentupidora nos bairros da RMC que ainda não tinham página (2026-12-20)
+  const qualified = new Set(QUALIFIED_PAGES.map((p) => `${p.citySlug}/${p.slug}`));
+  for (const l of desentRmcLocations()) {
+    if (qualified.has(`${l.citySlug}/${l.slug}`)) continue;
+    routes.push({ path: `/local/cidade/${l.citySlug}/${l.slug}`, isIndexable: true, priority: '0.6', changefreq: 'monthly', lastmod: ENCANADOR_LASTMOD });
   }
 
   return routes;

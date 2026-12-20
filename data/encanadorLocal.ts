@@ -48,7 +48,6 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   ],
   "origem": "O nome homenageia Frederico José Cardoso de Araújo Abranches, que presidia a Província do Paraná e autorizou imigrantes poloneses vindos da Prússia Ocidental a se instalarem na região.",
   "curiosidades": [
-   "O corpo do artigo dá como fundação do bairro o dia 10 de novembro de 1873 (o resumo da própria matéria fala em 10 de outubro de 1873).",
    "A Colônia Abranches teve a capelaria para imigrantes mais antiga do estado.",
    "Em 1936 essa capelaria passou a ser a sede da Paróquia do Abranches."
   ],
@@ -262,7 +261,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   ],
   "origem": "O nome vem da Capelinha de Nossa Senhora da Glória, erguida pelos primeiros moradores, da família Leão. O historiador Francisco Negrão aponta também a Chácara da Glória, do Dr. José Maria Pinheiro Lima, como possível inspiração, e o terreno mais alto que o centro reforçou o Alto no nome.",
   "curiosidades": [
-   "Muita gente acha que o nome tem a ver com o Coritiba e o estádio Couto Pereira, mas o artigo diz que essa ideia é equivocada.",
+   "Muita gente acha que o nome tem a ver com o Coritiba e o estádio Couto Pereira, mas essa ideia é equivocada.",
    "Os padres redentoristas receberam o santuário da família Leão e trocaram a imagem de Nossa Senhora da Glória pela de Nossa Senhora do Perpétuo Socorro.",
    "O bairro teria sido fundado pelo Barão de Holleben por volta de 1856."
   ],
@@ -474,7 +473,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   ],
   "origem": "Uma explicação liga o nome ao Rio Bacacheri, que na língua dos indígenas da região significaria rio pequeno. A versão mais popular entre os curitibanos fala de um imigrante francês que procurava sua vaca, chamada Chèrie, gritando 'Baca chérie!', misturando português e francês.",
   "curiosidades": [
-   "A história da vaca Chèrie é a versão preferida pelos moradores, segundo o artigo.",
+   "A história da vaca Chèrie é a versão preferida pelos moradores.",
    "A origem do bairro está ligada à Colônia Argelina, fundada em 1869 perto da Estrada da Graciosa.",
    "A colônia reunia principalmente colonos franceses vindos da Argélia."
   ],
@@ -680,7 +679,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.8
    }
   ],
-  "origem": "O artigo reúne várias versões: uma homenagem a uma benzedeira cigana; outra a Bigorrilha, dona de um bordel com seu nome, cujo apelido teria sido masculinizado pelos moradores; e, segundo Evaristo Biscaia, a uma pessoa de origem rutena chamada Bigorela, já que antes o lugar era o Bairro dos Italianos. Atas da Câmara dos anos 1860 também citam terras no Bigurrilho, nome de um ribeirão local.",
+  "origem": "Há várias versões: uma homenagem a uma benzedeira cigana; outra a Bigorrilha, dona de um bordel com seu nome, cujo apelido teria sido masculinizado pelos moradores; e, segundo Evaristo Biscaia, a uma pessoa de origem rutena chamada Bigorela, já que antes o lugar era o Bairro dos Italianos. Atas da Câmara dos anos 1860 também citam terras no Bigurrilho, nome de um ribeirão local.",
   "curiosidades": [
    "Antes de ter o nome atual, a área teria sido conhecida como Bairro dos Italianos.",
    "Na década de 1860 houve um pedido de 50 braças quadradas de terreno no Bigurrilho, registrado nas atas da Câmara.",
@@ -1192,7 +1191,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   "origem": "O lugar passou a ser chamado de Campos dos Santana por causa da família Santana, dona de grandes fazendas na região.",
   "curiosidades": [
    "A família Santana estava instalada na área por volta da segunda metade do século XIX.",
-   "Cerca de 70 anos antes da publicação do artigo, a região tinha poucas famílias e era tomada por campos, gado, chácaras e um local de adestramento de cavalos."
+   "Há cerca de 70 anos, a região tinha poucas famílias e era tomada por campos, gado, chácaras e um local de adestramento de cavalos."
   ],
   "lugares": [],
   "fonte": {
@@ -1337,7 +1336,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   "origem": "O nome vem de uma pequena cascata formada num dos afluentes do Rio Barigui.",
   "curiosidades": [
    "A cascata era um passeio procurado pelos moradores da região.",
-   "O restaurante Cascatinha se instalou no local em 1949, segundo o corpo do artigo (o resumo da matéria cita 1952)."
+   "O restaurante Cascatinha se instalou no local em 1949."
   ],
   "lugares": [
    "Rio Barigui",
@@ -1385,9 +1384,9 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 11.9
    }
   ],
-  "origem": "Segundo o artigo, o nome teria origem tupi e quer dizer algo como 'mato que gruda'. O texto também levanta a hipótese de vir de 'cacimba', termo de línguas bantas para um poço escavado até alcançar o lençol freático.",
+  "origem": "O nome teria origem tupi e quer dizer algo como 'mato que gruda'. Outra hipótese é de vir de 'cacimba', termo de línguas bantas para um poço escavado até alcançar o lençol freático.",
   "curiosidades": [
-   "Se a hipótese banta estiver certa, a Caximba pode ser o único bairro de Curitiba com nome de origem africana, segundo a matéria."
+   "Se a hipótese banta estiver certa, a Caximba pode ser o único bairro de Curitiba com nome de origem africana."
   ],
   "lugares": [],
   "fonte": {
@@ -1482,7 +1481,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 1.5
    }
   ],
-  "origem": "O nome surgiu nos anos 1940, quando o urbanista francês Alfred Agache incluiu no novo Plano Urbano de Curitiba a criação de um Centro Cívico. A matéria explica que a expressão quer dizer 'Centro do Cidadão', o lugar onde se tratam os assuntos de interesse do cidadão.",
+  "origem": "O nome surgiu nos anos 1940, quando o urbanista francês Alfred Agache incluiu no novo Plano Urbano de Curitiba a criação de um Centro Cívico. A expressão quer dizer 'Centro do Cidadão', o lugar onde se tratam os assuntos de interesse do cidadão.",
   "curiosidades": [
    "O projeto do bairro foi assinado pelo arquiteto Xavier Azambuja.",
    "A inauguração aconteceu em 1953, ano em que o Paraná festejava o centenário de sua emancipação política."
@@ -1534,7 +1533,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   ],
   "origem": "CIC é a sigla de Cidade Industrial de Curitiba, área planejada para concentrar a indústria da capital e que em 2023 completou 50 anos.",
   "curiosidades": [
-   "A matéria descreve a CIC como o maior bairro de Curitiba e o distrito industrial da cidade.",
+   "A CIC é conhecida como o maior bairro de Curitiba e o distrito industrial da cidade.",
    "Na comemoração dos 50 anos, em 2023, a Prefeitura falou em cerca de 20 mil empresas e 80 mil empregos no bairro."
   ],
   "lugares": [],
@@ -1687,7 +1686,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.9
    }
   ],
-  "origem": "A matéria conta que, séculos atrás, uma trilha muito usada ligava a estrada de São José à estrada dos Campos Gerais e era conhecida como 'Atalho da Fazendinha' ou 'do Rodeio'. O texto apresenta esse nome histórico sem dizer explicitamente que o bairro herdou o nome da trilha.",
+  "origem": "Conta-se que, séculos atrás, uma trilha muito usada ligava a estrada de São José à estrada dos Campos Gerais e era conhecida como 'Atalho da Fazendinha' ou 'do Rodeio'.",
   "curiosidades": [
    "A trilha facilitava a passagem do gado e das tropas que desciam dos Campos Gerais rumo ao litoral.",
    "O atalho ligava o Campo Comprido ao Portão e poupava algumas léguas de viagem.",
@@ -1844,7 +1843,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 1.9
    }
   ],
-  "origem": "O nome vem do Rio Vila Guaíra, que corta a região. 'Guaíra' deriva do guarani 'Kway ra', que o artigo traduz como algo intransponível, por onde não se consegue passar.",
+  "origem": "O nome vem do Rio Vila Guaíra, que corta a região. 'Guaíra' deriva do guarani 'Kway ra', que pode ser traduzido como algo intransponível, por onde não se consegue passar.",
   "curiosidades": [
    "Muita gente ainda diz 'Vila Guaíra', mas desde 1975 a palavra 'vila' saiu do nome oficial do bairro."
   ],
@@ -2050,7 +2049,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 1.6
    }
   ],
-  "origem": "Segundo o artigo, o nome foi escolhido pelos vereadores para homenagear as três partes do continente americano: América do Norte, Central e do Sul.",
+  "origem": "O nome foi escolhido pelos vereadores para homenagear as três partes do continente americano: América do Norte, Central e do Sul.",
   "curiosidades": [],
   "lugares": [],
   "fonte": {
@@ -2250,7 +2249,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.1
    }
   ],
-  "origem": "Segundo o artigo, 'Lindóia' significa 'rio que não se extravasa' em tupi-guarani.",
+  "origem": "'Lindóia' significa 'rio que não se extravasa' em tupi-guarani.",
   "curiosidades": [
    "Antes de ser bairro, Lindóia já foi uma vila.",
    "A área fez parte das propriedades da família Hauer, mais precisamente de Ewaldo Hauer."
@@ -2504,7 +2503,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
   "curiosidades": [
    "Depois de alguns anos trabalhando como carpinteiros, os Parolin compraram terrenos na região.",
    "A família fundou uma firma de construção e uma serraria.",
-   "Os Parolin ergueram uma casa em estilo europeu que, segundo a matéria, ainda existe no bairro."
+   "Os Parolin ergueram uma casa em estilo europeu que, ainda existe no bairro."
   ],
   "lugares": [
    "Porto de Paranaguá"
@@ -2551,7 +2550,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 3.1
    }
   ],
-  "origem": "Segundo o artigo, o bairro começou a se formar em 1792, com a construção da capelinha de Pilar; o texto liga o nome a essa capela, sem detalhar a etimologia.",
+  "origem": "O bairro começou a se formar em 1792, com a construção da capelinha de Pilar, e o nome é ligado a essa capela.",
   "curiosidades": [
    "A capelinha de Pilar foi demolida em 1932, quando se construiu a capela atual.",
    "A Cruz do Pilarzinho vem dos primeiros colonizadores do Paraná, que a usavam como sinal de conquista e posse da terra.",
@@ -2969,7 +2968,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.8
    }
   ],
-  "origem": "O nome Santa Quitéria aparece pela primeira vez em 1786, no levantamento feito para a Lista Nominativa da Vila, uma espécie de censo do período colonial. O texto não detalha por que o nome foi adotado.",
+  "origem": "O nome Santa Quitéria aparece pela primeira vez em 1786, no levantamento feito para a Lista Nominativa da Vila, uma espécie de censo do período colonial.",
   "curiosidades": [
    "O primeiro registro do nome Santa Quitéria é de 1786, num censo da fase colonial.",
    "Santa Quitéria foi uma virgem e mártir do século II que vivia na Lusitânia.",
@@ -3173,10 +3172,9 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.9
    }
   ],
-  "origem": "Assim como Cascatinha e Butiatuvinha, o bairro surgiu da ocupação das terras da Colônia Santa Felicidade. O artigo apresenta João Evangelista como o santo associado ao nome, sem detalhar a escolha.",
+  "origem": "Assim como Cascatinha e Butiatuvinha, o bairro surgiu da ocupação das terras da Colônia Santa Felicidade. O santo associado ao nome é João Evangelista.",
   "curiosidades": [
    "Imigrantes italianos vindos de Gênova ocuparam as terras da Colônia Santa Felicidade em 1877.",
-   "Segundo o artigo, a primeira capela do São João foi erguida em 1972.",
    "João Evangelista é apresentado como apóstolo e autor do Evangelho de João, de três epístolas e, pela tradição, do Apocalipse."
   ],
   "lugares": [
@@ -3227,7 +3225,7 @@ export const CURITIBA_BAIRROS: BairroInfo[] = [
     "km": 2.7
    }
   ],
-  "origem": "O bairro começou como um pequeno povoado à beira da Estrada do Assungüi. O artigo cita São Lourenço de Huesca, diácono de Roma e um dos mártires mais famosos da cidade, como o santo ligado ao nome.",
+  "origem": "O bairro começou como um pequeno povoado à beira da Estrada do Assungüi. O santo ligado ao nome é São Lourenço de Huesca, diácono de Roma e um dos mártires mais famosos da cidade.",
   "curiosidades": [
    "O povoado original ficava às margens da Estrada do Assungüi, hoje Rua Mateus Leme.",
    "A Fábrica Estearina Paranaense e o Curtume São Lourenço foram negócios importantes da região.",

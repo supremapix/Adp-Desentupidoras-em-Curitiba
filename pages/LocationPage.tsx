@@ -36,6 +36,8 @@ import VideoCTA from '../components/VideoCTA';
 import NotFound from './NotFound';
 import CityNeighborhoodsHub from '../components/CityNeighborhoodsHub';
 import { findEncanadorLocation } from '../lib/encanadorContent';
+import { buildDesentMateria } from '../lib/desentupidoraContent';
+import DesentupidoraMateria from '../components/DesentupidoraMateria';
 import { BlogCover, BLOG_IMAGES } from '../components/BlogCover';
 
 const ClientRedirect: React.FC<{ to: string }> = ({ to }) => {
@@ -118,6 +120,10 @@ const LocationPage: React.FC = () => {
 
   const locationName = locationItem.name;
   const isCity = type === 'cidade';
+  // Matéria local e vantagem do título (2026-12-20)
+  const encLoc = slug ? findEncanadorLocation(slug) : undefined;
+  const desentLoc = encLoc && encLoc.kind === (isCity ? 'cidade' : 'bairro') ? encLoc : undefined;
+  const dm = desentLoc ? buildDesentMateria(desentLoc) : undefined;
 
   // 3. Determinação do Perfil Técnico e Arquitetônico Local
   const profile: LocalProfile = useMemo(() => {
@@ -539,7 +545,7 @@ const LocationPage: React.FC = () => {
   return (
     <div className="bg-slate-50 min-h-screen">
       <EnhancedSEO 
-        title={`Desentupidora em ${locationName} | ADP Serviços`}
+        title={dm ? dm.title : `Desentupidora em ${locationName} | ADP Serviços`}
         description={`Serviços de desentupimento em ${locationName}. Desobstrução técnica de esgoto, pias, ralos e vasos sanitários com máquinas rotativas e hidrojateamento.`}
         canonicalPath={`/local/${type}/${slug}`}
         schemaData={localSchema}
@@ -558,7 +564,7 @@ const LocationPage: React.FC = () => {
               </div>
               
               <h1 className="text-white font-display font-extrabold uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">
-                Desentupidora em <span className="text-blue-400">{locationName}</span>
+                {dm ? (<>Desentupidora <span className="text-blue-400">{locationName}</span> {dm.vantagem.title}</>) : (<>Desentupidora em <span className="text-blue-400">{locationName}</span></>)}
               </h1>
               
               <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-2xl">
@@ -624,7 +630,8 @@ const LocationPage: React.FC = () => {
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid lg:grid-cols-3 gap-12">
         <div className="lg:col-span-2 space-y-12">
-          
+          {desentLoc && <DesentupidoraMateria loc={desentLoc} pagePath={`/local/${type}/${slug}`} />}
+
           <article className="pt-8 border-t-2 border-slate-900">
              <div className="flex items-center gap-4 mb-6">
                <div className="p-3 bg-blue-50 rounded-xl text-blue-700">
@@ -693,13 +700,6 @@ const LocationPage: React.FC = () => {
           {/* Bairros do município (inventário territorial) */}
           {isCity && <CityNeighborhoodsHub citySlug={slug} />}
 
-          {/* Página de encanador da mesma localidade (2026-12-20) */}
-          {slug && findEncanadorLocation(slug) && (
-            <p className="rounded-xl bg-white border border-slate-200 p-5 text-lg text-slate-700">
-              Precisa de encanador para vazamento ou conserto? Veja a página{' '}
-              <Link to={findEncanadorLocation(slug)!.path} className="font-bold text-[#c4161c] underline underline-offset-2">Encanador {locationName}</Link>, com a história do lugar e o contato direto.
-            </p>
-          )}
 
           {/* Serviços Disponíveis na Região */}
           <section className="pt-8 border-t-2 border-slate-900">

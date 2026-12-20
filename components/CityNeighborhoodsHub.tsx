@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import { getCityInventory, qualifiedPathsFor } from '../data/metroNeighborhoods';
+import { getEncanadorLocations } from '../lib/encanadorContent';
 
 /**
  * Lista todos os bairros/localidades inventariados de um município.
@@ -12,7 +13,10 @@ const CityNeighborhoodsHub: React.FC<{ citySlug?: string }> = ({ citySlug }) => 
   const normalize=(v:string)=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const inv = getCityInventory(citySlug);
   if (!inv) return null;
-  const withPage = new Set(qualifiedPathsFor(inv.citySlug));
+  const withPage = new Set([
+    ...qualifiedPathsFor(inv.citySlug),
+    ...getEncanadorLocations().filter((l) => l.kind === 'rmc' && l.citySlug === inv.citySlug).map((l) => l.slug),
+  ]);
   const groups = Array.from(new Set(inv.localities.map((l) => l.classification)));
   const order = ['distrito', 'bairro urbano', 'bairro', 'bairro rural', 'povoado', 'localidade'];
   groups.sort((a, b) => order.indexOf(a) - order.indexOf(b));

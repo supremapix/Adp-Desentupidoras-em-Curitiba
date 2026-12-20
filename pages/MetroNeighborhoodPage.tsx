@@ -6,6 +6,10 @@ import EnhancedSEO from '../components/EnhancedSEO';
 import NotFound from './NotFound';
 import { PHONE_LINK, WHATSAPP_LINK, PHONE_DISPLAY, SERVICES, COMPANY_ADDRESS } from '../constants';
 import { getQualifiedPage, getCityInventory, QUALIFIED_PAGES } from '../data/metroNeighborhoods';
+import { findEncanadorLocation } from '../lib/encanadorContent';
+import { buildDesentMateria } from '../lib/desentupidoraContent';
+import DesentupidoraMateria from '../components/DesentupidoraMateria';
+import DesentupidoraRmcPage from './DesentupidoraRmcPage';
 
 const BASE_URL = 'https://adpservicos.app.br';
 
@@ -15,7 +19,10 @@ const MetroNeighborhoodPage: React.FC = () => {
   const inventory = getCityInventory(city);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
+  const encLoc = findEncanadorLocation(city, bairro);
+  if (!page && encLoc && encLoc.kind === 'rmc') return <DesentupidoraRmcPage loc={encLoc} />;
   if (!page || !inventory) return <NotFound />;
+  const dm = encLoc ? buildDesentMateria(encLoc) : undefined;
 
   const cityName = inventory.city;
   const path = `/local/cidade/${page.citySlug}/${page.slug}`;
@@ -59,7 +66,7 @@ const MetroNeighborhoodPage: React.FC = () => {
 
   return (
     <div className="bg-[#faf6ef] text-slate-900">
-      <EnhancedSEO title={page.title} description={page.description} canonicalPath={path} schemaData={schemaData} />
+      <EnhancedSEO title={dm ? dm.title : page.title} description={page.description} canonicalPath={path} schemaData={schemaData} />
 
       {/* TOPO */}
       <section className="bg-slate-900 text-white">
@@ -98,6 +105,7 @@ const MetroNeighborhoodPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid lg:grid-cols-12 gap-12">
         <main className="lg:col-span-8 space-y-14">
+          {encLoc && <DesentupidoraMateria loc={encLoc} pagePath={path} />}
           <LocalAccessGuidance name={`${page.name}, ${cityName}`} metro />
           {/* SOBRE A LOCALIDADE */}
           <section>
