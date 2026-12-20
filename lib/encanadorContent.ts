@@ -291,7 +291,7 @@ function perfilPara(loc: EncanadorLocation) {
   const h = hashStr('perfil-' + loc.path);
   const n = p.itens.length;
   const itens = [0, 1, 2, 3].map((k) => p.itens[(h + k) % n]).filter((v, i, a) => a.indexOf(v) === i);
-  return { titulo: p.titulos[h % p.titulos.length], intro: p.intros[(h >> 3) % p.intros.length], itens };
+  return { titulo: p.titulos[h % p.titulos.length], intro: p.intros[(h >>> 3) % p.intros.length], itens };
 }
 
 // ---------- Textos ----------
@@ -406,7 +406,7 @@ function bairroContent(loc: EncanadorLocation, vt: Vantagem): Omit<EncanadorCont
     if (b.regionalPop) numeros.push({ label: 'Moradores da regional (Censo 2022)', value: `${fmtInt(b.regionalPop)} pessoas, segundo a Prefeitura` });
   }
   numeros.push({ label: 'Distância até a base da ADP', value: b.kmCic === 0 ? 'A base fica no próprio bairro, na Rua Luiz Maltaca, 36' : `${fmtKm(b.kmCic)} em linha reta, do centro do bairro ao centro da CIC` });
-  numeros.push({ label: 'Bairros mais próximos', value: b.vizinhos.map((v) => `${v.name} (${fmtKm(v.km)})`).join(', ') });
+  numeros.push({ label: 'Bairros mais próximos', value: b.vizinhos.map((v) => v.name).join(', ') });
 
   const fontes = [{ label: b.fonte.label, url: b.fonte.url }];
   if (b.fonte2) fontes.push({ label: 'Prefeitura de Curitiba, 09/05/2023', url: b.fonte2 });
