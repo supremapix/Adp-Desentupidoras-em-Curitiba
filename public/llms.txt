@@ -46,3 +46,97 @@
 - Desentupidora no Cajuru (redes antigas, vídeo inspeção e entupimento recorrente): https://adpservicos.app.br/local/bairro/cajuru
 - Mapa do site (todas as localidades atendidas): https://adpservicos.app.br/mapa-do-site
 - Sitemap completo: https://adpservicos.app.br/sitemap.xml
+
+## Encanador por bairro e cidade (páginas com a história de cada lugar)
+- Todos os bairros e cidades: https://adpservicos.app.br/encanador
+- Encanador Abranches (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/abranches
+- Encanador Água Verde (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/agua-verde
+- Encanador Ahú (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/ahu
+- Encanador Alto Boqueirão (Curitiba, Regional Boqueirão): https://adpservicos.app.br/encanador/alto-boqueirao
+- Encanador Alto da Glória (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/alto-da-gloria
+- Encanador Alto da XV (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/alto-da-xv
+- Encanador Atuba (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/atuba
+- Encanador Augusta (Curitiba, Regional CIC): https://adpservicos.app.br/encanador/augusta
+- Encanador Bacacheri (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/bacacheri
+- Encanador Bairro Alto (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/bairro-alto
+- Encanador Barreirinha (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/barreirinha
+- Encanador Batel (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/batel
+- Encanador Bigorrilho (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/bigorrilho
+- Encanador Boa Vista (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/boa-vista
+- Encanador Bom Retiro (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/bom-retiro
+- Encanador Boqueirão (Curitiba, Regional Boqueirão): https://adpservicos.app.br/encanador/boqueirao
+- Encanador Butiatuvinha (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/butiatuvinha
+- Encanador Cabral (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/cabral
+- Encanador Cachoeira (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/cachoeira
+- Encanador Cajuru (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/cajuru
+- Encanador Campina do Siqueira (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/campina-do-siqueira
+- Encanador Campo Comprido (Curitiba): https://adpservicos.app.br/encanador/campo-comprido
+- Encanador Campo de Santana (Curitiba, Regional Tatuquara): https://adpservicos.app.br/encanador/campo-de-santana
+- Encanador Capão da Imbuia (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/capao-da-imbuia
+- Encanador Capão Raso (Curitiba, Regional Pinheirinho): https://adpservicos.app.br/encanador/capao-raso
+- Encanador Cascatinha (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/cascatinha
+- Encanador Caximba (Curitiba, Regional Tatuquara): https://adpservicos.app.br/encanador/caximba
+- Encanador Centro (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/centro
+- Encanador Centro Cívico (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/centro-civico
+- Encanador CIC (Curitiba, Regional CIC): https://adpservicos.app.br/encanador/cic
+- Encanador Cristo Rei (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/cristo-rei
+- Encanador Fanny (Curitiba, Regional Pinheirinho): https://adpservicos.app.br/encanador/fanny
+- Encanador Fazendinha (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/fazendinha
+- Encanador Ganchinho (Curitiba, Regional Bairro Novo): https://adpservicos.app.br/encanador/ganchinho
+- Encanador Guabirotuba (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/guabirotuba
+- Encanador Guaíra (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/guaira
+- Encanador Hauer (Curitiba, Regional Boqueirão): https://adpservicos.app.br/encanador/hauer
+- Encanador Hugo Lange (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/hugo-lange
+- Encanador Jardim Botânico (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/jardim-botanico
+- Encanador Jardim das Américas (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/jardim-das-americas
+- Encanador Jardim Social (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/jardim-social
+- Encanador Juvevê (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/juveve
+- Encanador Lamenha Pequena (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/lamenha-pequena
+- Encanador Lindóia (Curitiba, Regional Pinheirinho): https://adpservicos.app.br/encanador/lindoia
+- Encanador Mercês (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/merces
+- Encanador Mossunguê (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/mossungue
+- Encanador Novo Mundo (Curitiba, Regional Pinheirinho): https://adpservicos.app.br/encanador/novo-mundo
+- Encanador Orleans (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/orleans
+- Encanador Parolin (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/parolin
+- Encanador Pilarzinho (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/pilarzinho
+- Encanador Pinheirinho (Curitiba, Regional Pinheirinho): https://adpservicos.app.br/encanador/pinheirinho
+- Encanador Portão (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/portao
+- Encanador Prado Velho (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/prado-velho
+- Encanador Rebouças (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/reboucas
+- Encanador Riviera (Curitiba, Regional CIC): https://adpservicos.app.br/encanador/riviera
+- Encanador Santa Cândida (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/santa-candida
+- Encanador Santa Felicidade (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/santa-felicidade
+- Encanador Santa Quitéria (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/santa-quiteria
+- Encanador Santo Inácio (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/santo-inacio
+- Encanador São Braz (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/sao-braz
+- Encanador São Francisco (Curitiba, Regional Matriz): https://adpservicos.app.br/encanador/sao-francisco
+- Encanador São João (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/sao-joao
+- Encanador São Lourenço (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/sao-lourenco
+- Encanador São Miguel (Curitiba, Regional CIC): https://adpservicos.app.br/encanador/sao-miguel
+- Encanador Seminário (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/seminario
+- Encanador Sítio Cercado (Curitiba, Regional Bairro Novo): https://adpservicos.app.br/encanador/sitio-cercado
+- Encanador Taboão (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/taboao
+- Encanador Tarumã (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/taruma
+- Encanador Tatuquara (Curitiba, Regional Tatuquara): https://adpservicos.app.br/encanador/tatuquara
+- Encanador Tingui (Curitiba, Regional Boa Vista): https://adpservicos.app.br/encanador/tingui
+- Encanador Uberaba (Curitiba, Regional Cajuru): https://adpservicos.app.br/encanador/uberaba
+- Encanador Umbará (Curitiba, Regional Bairro Novo): https://adpservicos.app.br/encanador/umbara
+- Encanador Vila Izabel (Curitiba, Regional Fazendinha/Portão): https://adpservicos.app.br/encanador/vila-izabel
+- Encanador Vista Alegre (Curitiba, Regional Santa Felicidade): https://adpservicos.app.br/encanador/vista-alegre
+- Encanador Xaxim (Curitiba, Regional Boqueirão): https://adpservicos.app.br/encanador/xaxim
+- Encanador São José dos Pinhais (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/sao-jose-dos-pinhais
+- Encanador Araucária (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/araucaria
+- Encanador Colombo (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/colombo
+- Encanador Campo Largo (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/campo-largo
+- Encanador Fazenda Rio Grande (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/fazenda-rio-grande
+- Encanador Piraquara (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/piraquara
+- Encanador Pinhais (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/pinhais
+- Encanador Quatro Barras (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/quatro-barras
+- Encanador Campo Magro (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/campo-magro
+- Encanador Mandirituba (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/mandirituba
+- Encanador Almirante Tamandaré (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/almirante-tamandare
+- Encanador Campina Grande do Sul (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/campina-grande-do-sul
+- Encanador Balsa Nova (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/balsa-nova
+- Encanador Rio Branco do Sul (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/rio-branco-do-sul
+- Encanador Itaperuçu (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/itaperucu
+- Encanador Tijucas do Sul (Região Metropolitana; bairros da cidade listados na página): https://adpservicos.app.br/encanador/tijucas-do-sul

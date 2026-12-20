@@ -185,6 +185,12 @@ const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/encanador" className="text-slate-300 hover:text-white transition flex items-center gap-1.5 py-1">
+                  <ArrowRight size={13} className="text-blue-400" />
+                  <span>Encanador por Bairro</span>
+                </Link>
+              </li>
+              <li>
                 <Link to="/como-funciona" className="text-slate-300 hover:text-white transition flex items-center gap-1.5 py-1">
                   <ArrowRight size={13} className="text-blue-400" />
                   <span>Como Funciona o Serviço</span>

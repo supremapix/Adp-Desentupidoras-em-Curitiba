@@ -14,6 +14,7 @@ import {
 } from '../consolidations';
 import { QUALIFIED_PAGES } from '../data/metroNeighborhoods';
 import { SITE_ASSETS } from './site-assets';
+import { getEncanadorLocations, ENCANADOR_HUB_PATH, ENCANADOR_LASTMOD } from '../lib/encanadorContent';
 
 const HelmetProvider = (reactHelmetAsync as any).HelmetProvider || (reactHelmetAsync as any).default?.HelmetProvider;
 
@@ -120,6 +121,18 @@ function getAllRoutes(): RouteInfo[] {
       priority: '0.6',
       changefreq: 'monthly',
       lastmod: p.lastmod
+    });
+  }
+
+  // Encanador por localidade (bairros de Curitiba, cidades e bairros da RMC), 2026-12-20
+  routes.push({ path: ENCANADOR_HUB_PATH, isIndexable: true, priority: '0.9', changefreq: 'weekly', lastmod: ENCANADOR_LASTMOD });
+  for (const l of getEncanadorLocations()) {
+    routes.push({
+      path: l.path,
+      isIndexable: true,
+      priority: l.kind === 'rmc' ? '0.6' : '0.8',
+      changefreq: 'monthly',
+      lastmod: ENCANADOR_LASTMOD
     });
   }
 

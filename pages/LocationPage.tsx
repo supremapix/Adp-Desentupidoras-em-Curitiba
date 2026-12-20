@@ -35,6 +35,7 @@ import EnhancedSEO from '../components/EnhancedSEO';
 import VideoCTA from '../components/VideoCTA';
 import NotFound from './NotFound';
 import CityNeighborhoodsHub from '../components/CityNeighborhoodsHub';
+import { findEncanadorLocation } from '../lib/encanadorContent';
 import { BlogCover, BLOG_IMAGES } from '../components/BlogCover';
 
 const ClientRedirect: React.FC<{ to: string }> = ({ to }) => {
@@ -691,6 +692,14 @@ const LocationPage: React.FC = () => {
 
           {/* Bairros do município (inventário territorial) */}
           {isCity && <CityNeighborhoodsHub citySlug={slug} />}
+
+          {/* Página de encanador da mesma localidade (2026-12-20) */}
+          {slug && findEncanadorLocation(slug) && (
+            <p className="rounded-xl bg-white border border-slate-200 p-5 text-lg text-slate-700">
+              Precisa de encanador para vazamento ou conserto? Veja a página{' '}
+              <Link to={findEncanadorLocation(slug)!.path} className="font-bold text-[#c4161c] underline underline-offset-2">Encanador {locationName}</Link>, com a história do lugar e o contato direto.
+            </p>
+          )}
 
           {/* Serviços Disponíveis na Região */}
           <section className="pt-8 border-t-2 border-slate-900">
