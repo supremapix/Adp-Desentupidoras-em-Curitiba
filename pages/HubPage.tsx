@@ -1015,6 +1015,93 @@ const HUBS: Record<string, HubData> = {
       { q: 'A limpeza resolve a pia da cozinha lenta?', a: 'Quando a lentidão vem da caixa saturada ou do ramal com gordura, sim. A equipe testa o escoamento ao final e, se houver obstrução no ramal, indica o desentupimento na mesma visita, orçado antes.' },
     ],
   },
+
+  vazamentoAgua: {
+    path: '/vazamento-de-agua-em-curitiba',
+    title: 'Vazamento de água em Curitiba | ADP Serviços',
+    description: 'Vazamento de água em Curitiba: conta alta, mancha de umidade e hidrômetro girando. Detecção com geofone sem quebrar tudo e reparo pelo encanador. WhatsApp (41) 98517-1966.',
+    kicker: 'Vazamento de água · Curitiba e Região Metropolitana',
+    h1: 'Vazamento de água em Curitiba: ache o ponto certo antes que a conta e o estrago cresçam',
+    intro: [
+      'Conta de água que subiu sem explicação, hidrômetro girando com todas as torneiras fechadas, mancha de umidade que cresce na parede, piso estufando ou barulho de água correndo dentro da parede: são os sinais clássicos de vazamento oculto. Cada dia de vazamento é água paga e desperdiçada — e umidade infiltrando na alvenaria, no contrapiso e no apartamento de baixo. A ADP localiza vazamento de água em Curitiba e na Região Metropolitana com geofone e testes de pressão, indicando o ponto exato antes de qualquer quebra.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que você percebeu: conta alta, mancha, barulho ou hidrômetro girando. A central combina a visita conforme a rota; no local, o técnico testa a rede, localiza o vazamento, explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/vazamento-de-agua-curitiba-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento de água sob a pia da cozinha com detector eletrônico em Curitiba',
+    whatsappMessage: 'Olá! Estou com vazamento de água em Curitiba e preciso localizar. Podem me ajudar?',
+    sections: [
+      { heading: 'Sinais de vazamento oculto: conta alta, umidade e hidrômetro girando', paragraphs: [
+        'O teste mais simples é o do hidrômetro: feche todas as torneiras, desligue a máquina de lavar e não use descarga por uma hora; se o marcador continuar se movendo, há vazamento em algum ponto da rede. Outros sinais: conta que dobrou sem mudança de consumo, mancha amarelada ou bolor na parede, tinta descascando, piso de madeira ou laminado estufando, rejunte escurecendo e cheiro de mofo em um cômodo só.',
+        'Vazamentos aparecem também na caixa acoplada (a água escorre em fio contínuo dentro do vaso), no registro, no flexível da torneira e na tubulação do quintal e da calçada. Quanto antes localizar, menor a quebra e menor o desperdício — um vazamento pequeno e contínuo pode jogar fora milhares de litros por mês.',
+      ]},
+      { heading: 'Como localizamos o vazamento sem quebrar a casa inteira', paragraphs: [
+        'A detecção combina geofone (que amplifica o som da água escapando pelo cano), teste de pressão por trechos e inspeção visual dos pontos de consumo. Isolando a rede por partes — rua para dentro, ramal da cozinha, ramal dos banheiros — o técnico estreita a área até apontar o ponto do vazamento com precisão, para abrir só onde precisa.',
+        'Localizado o ponto, o reparo é feito no mesmo atendimento quando o acesso permite: troca do trecho, da conexão ou do registro danificado, com teste de estanqueidade ao final. O que será aberto e reparado é explicado antes, e o valor é informado antes de começar.',
+      ]},
+      { heading: 'Vazamento em apartamento e condomínio: quem paga e como resolver', paragraphs: [
+        'Em apartamento, o vazamento pode estar no seu ramal ou na coluna do prédio — e a umidade costuma aparecer no teto do vizinho de baixo. A detecção aponta de onde a água vem, o que define a responsabilidade pelo reparo e evita briga entre vizinhos e síndico. A ADP atende moradores, síndicos e administradoras com relatório do ponto localizado quando solicitado.',
+        'Se a conta veio muito alta por causa do vazamento, guarde a fatura e o registro do reparo: com o problema resolvido e documentado, o morador pode pedir revisão da conta à concessionária conforme as regras dela — a equipe orienta sobre a documentação do serviço executado.',
+      ]},
+      { heading: 'Vazamento de água nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos casas, apartamentos, condomínios e comércios no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, a detecção e o reparo de vazamentos atendem São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, com atendimento programado conforme a rota.',
+      ]},
+      { heading: 'Valor da localização e do reparo: transparente, antes de começar', paragraphs: [
+        'O valor depende da extensão da rede a testar, do ponto do vazamento e do reparo necessário. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento — nada de quebrar primeiro e revelar o preço depois.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; condomínios e empresas podem solicitar nota fiscal e registro em ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'Como saber se tenho um vazamento oculto em casa?', a: 'Feche tudo que usa água por uma hora e observe o hidrômetro: se ele continuar girando, há vazamento. Conta alta sem explicação, manchas de umidade e barulho de água na parede são outros sinais.' },
+      { q: 'Precisa quebrar a parede para achar o vazamento?', a: 'A detecção com geofone e testes de pressão por trechos aponta o ponto do vazamento antes de abrir — a quebra fica restrita ao local do reparo, sem sair quebrando a casa à procura.' },
+      { q: 'Quanto custa localizar um vazamento de água em Curitiba?', a: 'Depende da extensão da rede e do reparo necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento.' },
+      { q: 'Vazamento no meu apartamento molhou o vizinho de baixo. E agora?', a: 'A detecção identifica se a água vem do seu ramal ou da coluna do prédio, definindo a responsabilidade. Atendemos moradores e síndicos e registramos o ponto localizado quando solicitado.' },
+      { q: 'Vocês localizam vazamento em condomínio e comércio?', a: 'Sim, inclusive redes de grande extensão, com ordem de serviço e nota fiscal para quem solicitar. Informe o tipo de imóvel ao chamar no WhatsApp (41) 98517-1966.' },
+    ],
+  },
+  desentupidoraCondominio: {
+    path: '/desentupidora-em-condominio-curitiba',
+    title: 'Desentupidora em condomínio em Curitiba | ADP Serviços',
+    description: 'Desentupidora em condomínio em Curitiba: rede coletiva, colunas, caixas de inspeção e de gordura, hidrojateamento e manutenção preventiva para síndicos. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em condomínio · Curitiba e Região Metropolitana',
+    h1: 'Desentupidora em condomínio em Curitiba: rede coletiva sem retorno de esgoto',
+    intro: [
+      'Quando o esgoto volta no térreo, a caixa de inspeção transborda no estacionamento ou vários apartamentos reclamam ao mesmo tempo, o problema está na rede coletiva do condomínio — e condomínio parado por esgoto é emergência de verdade. A ADP atende condomínios residenciais e comerciais em Curitiba e na Região Metropolitana com desentupimento de colunas, ramais coletivos, caixas de inspeção e de gordura, hidrojateamento de rede e limpeza de fossa, com ordem de serviço e nota fiscal para a administração.',
+      'Síndico, zelador ou administradora: chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194, informe o condomínio e o que está acontecendo. A central prioriza retorno de esgoto em área comum e combina o atendimento; no local, a equipe identifica se a obstrução está na unidade, na coluna ou na rede externa e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-condominio-curitiba-adp.jpg',
+    imageAlt: 'Técnico da ADP fazendo hidrojateamento na caixa de inspeção coletiva de condomínio em Curitiba',
+    whatsappMessage: 'Olá! Preciso de desentupidora para um condomínio em Curitiba. Podem me ajudar?',
+    sections: [
+      { heading: 'Entupimento é da unidade, da coluna ou da rede do condomínio?', paragraphs: [
+        'Se só um apartamento está lento, a obstrução costuma estar no ramal da unidade. Se os apartamentos de um mesmo prumo reclamam juntos — principalmente os andares baixos — o problema está na coluna. Se volta esgoto no térreo, no subsolo ou nas caixas externas, a obstrução está na rede coletiva, caixa de inspeção cheia ou saída para a rua comprometida.',
+        'Essa leitura define quem paga e como resolver: a ADP diagnostica no local, com vídeo inspeção quando é preciso enxergar dentro da coluna ou da rede, e registra no relatório o ponto da obstrução para a administração decidir com clareza.',
+      ]},
+      { heading: 'Serviços para condomínios: do emergencial ao preventivo', paragraphs: [
+        'No emergencial: desentupimento de colunas e ramais, esvaziamento e limpeza de caixas de inspeção e de gordura, hidrojateamento da rede externa e atendimento a retorno de esgoto em áreas comuns. No programado: limpeza periódica de caixas de gordura e de inspeção, hidrojateamento preventivo da rede e limpeza de fossa onde houver, em agenda combinada com o síndico para não surpreender os moradores.',
+        'A manutenção preventiva custa menos que a emergência: caixa de gordura de cozinha coletiva e rede com gordura acumulada são as causas mais comuns de retorno — e as mais evitáveis com limpeza periódica registrada.',
+      ]},
+      { heading: 'Atendimento pensado para síndico e administradora', paragraphs: [
+        'A equipe trabalha com a área isolada e sinalizada, comunica o zelador sobre interrupções de água quando necessárias e recolhe os resíduos para descarte adequado. Ao final, o condomínio recebe a descrição do serviço executado, com ordem de serviço e nota fiscal para a prestação de contas.',
+        'Para condomínios com chamados frequentes, a ADP pode combinar contrato de manutenção programada com visitas periódicas de limpeza e inspeção — o síndico deixa de apagar incêndio e passa a prevenir o entupimento.',
+      ]},
+      { heading: 'Desentupidora em condomínios nos bairros e na Região Metropolitana', paragraphs: [
+        'Atendemos condomínios verticais e horizontais no CIC, no Sítio Cercado, no Boqueirão, no Cajuru, no Pinheirinho, no Centro, no Portão, no Santa Felicidade, no Água Verde, no Batel, no Xaxim, no Uberaba, no Tatuquara, no Fazendinha, no Bairro Alto, no Capão Raso e em todos os demais bairros de Curitiba — cada bairro tem página própria aqui no site.',
+        'Na Região Metropolitana, o atendimento a condomínios alcança São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara e demais cidades da cobertura, emergencial conforme a rota e preventivo programado.',
+      ]},
+      { heading: 'Valor para condomínio: orçamento antes, sem surpresa na prestação de contas', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e dos serviços combinados, como hidrojateamento, vídeo inspeção ou limpeza de caixas. A ADP avalia no local e apresenta o orçamento antes de iniciar — o síndico aprova sabendo exatamente o que será feito.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, com telefone (41) 3345-1194 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro, com nota fiscal e ordem de serviço para condomínios e administradoras.',
+      ]},
+    ],
+    faqs: [
+      { q: 'O esgoto está voltando nos apartamentos do térreo. É problema do condomínio?', a: 'Geralmente sim: retorno simultâneo nos andares baixos indica obstrução na coluna ou na rede coletiva. A ADP diagnostica o ponto no local e registra no relatório para a administração.' },
+      { q: 'Vocês emitem nota fiscal e ordem de serviço para o condomínio?', a: 'Sim. Todo atendimento a condomínio pode ser registrado em ordem de serviço, com nota fiscal para a prestação de contas do síndico e da administradora.' },
+      { q: 'Fazem manutenção preventiva em condomínio?', a: 'Sim: limpeza periódica de caixas de gordura e de inspeção, hidrojateamento preventivo da rede e agenda programada combinada com o síndico, para evitar emergências de retorno de esgoto.' },
+      { q: 'Quanto custa desentupir a rede de um condomínio em Curitiba?', a: 'Depende do ponto obstruído, da extensão da rede e dos serviços necessários. A equipe avalia no local e apresenta o orçamento antes de começar — o serviço só inicia com a aprovação.' },
+      { q: 'Atendem emergência de esgoto em área comum?', a: 'Retorno de esgoto em área comum tem prioridade na rota. Chame no WhatsApp (41) 98517-1966, informe o condomínio e o bairro, e a central combina o atendimento conforme a disponibilidade.' },
+    ],
+  },
 };
 
 function HubPage({ data }: { data: HubData }) {
@@ -1236,6 +1323,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/video-inspecao-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vídeo inspeção em Curitiba</Link> ·{' '}
           <Link to="/encanador-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador urgente em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-hoje-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora hoje em Curitiba</Link> ·{' '}
+          <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
+          <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-urgente-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora urgente</Link> ·{' '}
           <Link to="/" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Curitiba</Link> ·{' '}
@@ -1327,4 +1416,12 @@ export function DesentupidoraHojeCuritiba() {
 
 export function LimpezaCaixaGorduraCuritiba() {
   return <HubPage data={HUBS.limpezaCaixaGordura} />;
+}
+
+export function VazamentoAguaCuritiba() {
+  return <HubPage data={HUBS.vazamentoAgua} />;
+}
+
+export function DesentupidoraCondominioCuritiba() {
+  return <HubPage data={HUBS.desentupidoraCondominio} />;
 }
