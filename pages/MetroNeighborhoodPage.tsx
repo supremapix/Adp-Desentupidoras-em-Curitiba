@@ -85,6 +85,7 @@ const MetroNeighborhoodPage: React.FC = () => {
           <h1 className="mt-6 font-display font-extrabold uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">
             Desentupidora {page.prep ?? (page.name === 'Cachoeira' || page.name === 'Costeira' ? 'na' : 'no')} {page.name}<span className="sr-only">,</span>{' '}
             <span className="block text-[#ffc629]">{cityName}</span>
+            {dm && <span className="block mt-2 text-2xl sm:text-3xl text-white">{dm.vantagem.title}</span>}
           </h1>
           <p className="mt-5 text-lg text-slate-300 max-w-2xl leading-relaxed">
             Desentupimento, caça-vazamento e limpeza de fossa com avaliação no local e valor informado antes de começar.

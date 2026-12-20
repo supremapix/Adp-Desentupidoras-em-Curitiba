@@ -187,7 +187,7 @@ export function buildDesentMateria(loc: EncanadorLocation): DesentMateria {
     ),
   ];
   if (cur) paragrafos.push(`Você sabia? ${cur.texto}`);
-  if (homs.length) paragrafos.push(`Há outro ${l.name} na região (${homs.map((h) => h.cityName).join(', ')}). No contato, diga sempre "${l.name}, ${c.name}".`);
+  if (homs.length) paragrafos.push(`${homs.length > 1 ? `Há outros lugares chamados ${l.name}` : `Há outro ${l.name}`} na região (${homs.map((h) => h.cityName).join(', ')}). No contato, diga sempre "${l.name}, ${c.name}".`);
   const enc = findEncanadorLocation(loc.citySlug, loc.slug);
   return {
     vantagem: vt,
