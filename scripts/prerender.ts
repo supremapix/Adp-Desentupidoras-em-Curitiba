@@ -55,6 +55,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/limpeza-de-caixa-de-gordura-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/vazamento-de-agua-em-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/desentupidora-em-condominio-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/desentupidora-no-cic-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/encanador-24-horas-curitiba', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
