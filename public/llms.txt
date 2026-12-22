@@ -48,6 +48,8 @@
 - Desentupidora no Sítio Cercado (conjuntos, sobrados e comércio; base vizinha no CIC): https://adpservicos.app.br/local/bairro/sitio-cercado
 - Desentupidora no Boqueirão (casas, condomínios e caixa de gordura comercial): https://adpservicos.app.br/local/bairro/boqueirao
 - Desentupidora no Cajuru (redes antigas, vídeo inspeção e entupimento recorrente): https://adpservicos.app.br/local/bairro/cajuru
+- Desentupidora no Pinheirinho (comércio, casas e galpões no eixo da Av. Winston Churchill e do Terminal do Pinheirinho): https://adpservicos.app.br/local/bairro/pinheirinho
+- Desentupidora no Capão Raso (sobrados, prédios e comércio no eixo da Av. República Argentina e do Terminal do Capão Raso): https://adpservicos.app.br/local/bairro/capao-raso
 - Mapa do site (todas as localidades atendidas): https://adpservicos.app.br/mapa-do-site
 - Sitemap completo: https://adpservicos.app.br/sitemap.xml
 

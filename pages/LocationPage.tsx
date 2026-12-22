@@ -61,6 +61,8 @@ type LocalProfile =
   | 'SITIO_CERCADO'
   | 'BOQUEIRAO'
   | 'CAJURU'
+  | 'PINHEIRINHO'
+  | 'CAPAO_RASO'
   | 'RESIDENTIAL_FAMILY_SOBRADOS';
 
 const LocationPage: React.FC = () => {
@@ -157,7 +159,7 @@ const LocationPage: React.FC = () => {
     if (historical.includes(slugLower)) return 'HISTORICAL_OLD_PIPES';
 
     // Polos Industriais de Curitiba
-    const industrialCuritiba = ['tatuquara', 'hauer', 'pinheirinho'];
+    const industrialCuritiba = ['tatuquara', 'hauer'];
     if (industrialCuritiba.includes(slugLower)) return 'INDUSTRIAL_LOGISTIC';
 
     // Regiões Semi-rurais / Fossa Séptica
@@ -168,6 +170,8 @@ const LocationPage: React.FC = () => {
     if (slugLower === 'sitio-cercado') return 'SITIO_CERCADO';
     if (slugLower === 'boqueirao') return 'BOQUEIRAO';
     if (slugLower === 'cajuru') return 'CAJURU';
+    if (slugLower === 'pinheirinho') return 'PINHEIRINHO';
+    if (slugLower === 'capao-raso') return 'CAPAO_RASO';
 
     // Bairros Residenciais de Casas e Sobrados
     return 'RESIDENTIAL_FAMILY_SOBRADOS';
@@ -440,6 +444,60 @@ const LocationPage: React.FC = () => {
             {
               q: "Rede antiga de manilha pode receber hidrojateamento no Cajuru?",
               a: "Depende do estado da tubulação. A equipe avalia primeiro — inclusive com vídeo inspeção quando necessário — e ajusta método e pressão ao material do cano, para desobstruir sem danificar conexões antigas."
+            }
+          ]
+        };
+
+      case 'PINHEIRINHO':
+        return {
+          typeLabel: "Desentupidora no Pinheirinho — Comércio, Casas e Eixo Sul",
+          subheadline: `Desentupimento de esgoto, caixa de gordura e encanador no Pinheirinho, no eixo da Av. Winston Churchill e do Terminal do Pinheirinho, com orçamento antes de começar.`,
+          editorial: `O Pinheirinho é um dos bairros mais movimentados da zona sul de Curitiba, com comércio forte ao longo da Avenida Winston Churchill e da Rua Nicola Pellanda, a região do Terminal do Pinheirinho, casas e sobrados antigos e pequenos galpões e oficinas. Esse perfil gera chamados variados: caixa de gordura de lanchonetes e restaurantes saturando, esgoto de casas mais antigas voltando pelo ralo e redes de oficinas e comércios obstruídas por gordura e resíduos. A ADP atende o Pinheirinho a partir da base no CIC, bairro vizinho, com máquina rotativa, hidrojateamento e vídeo inspeção, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Base vizinha no CIC: atendimento residencial e comercial no Pinheirinho, inclusive limpeza programada de caixa de gordura.`,
+          icon: <Factory className="text-adp-orange" size={32} />,
+          faqs: [
+            {
+              q: "Vocês atendem comércios e restaurantes no Pinheirinho?",
+              a: "Sim. Limpamos e desentupimos caixas de gordura, ralos e redes de restaurantes, lanchonetes e mercados do eixo da Av. Winston Churchill e da Rua Nicola Pellanda, com horário combinado para não parar o expediente e possibilidade de limpeza programada."
+            },
+            {
+              q: "O esgoto da minha casa no Pinheirinho está voltando. O que pode ser?",
+              a: "Em casas mais antigas do bairro, as causas comuns são gordura endurecida na rede, raízes na tubulação e caixa de inspeção cheia. A equipe localiza o ponto com a máquina rotativa e, se o entupimento for recorrente, confirma a causa com vídeo inspeção."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Pinheirinho?",
+              a: "Depende do ponto entupido e da causa da obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A ADP atende urgência no Pinheirinho à noite e no fim de semana?",
+              a: "Emergências como retorno de esgoto e vaso transbordando são atendidas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+      case 'CAPAO_RASO':
+        return {
+          typeLabel: "Desentupidora no Capão Raso — Sobrados, Prédios e Comércio da República Argentina",
+          subheadline: `Desentupimento e encanador no Capão Raso: esgoto, pia e caixa de gordura no eixo da Av. República Argentina e do Terminal do Capão Raso, com orçamento antes de começar.`,
+          editorial: `O Capão Raso, na zona sul de Curitiba, mistura sobrados e casas, prédios residenciais baixos e um comércio intenso ao longo da Avenida República Argentina, na região do Terminal do Capão Raso, vizinho do Pinheirinho, do Novo Mundo e da Fanny. Os chamados mais comuns no bairro são a pia de cozinha travada por gordura, a caixa de inspeção do quintal voltando água e as redes de prédios e comércios com escoamento lento. A ADP atende o Capão Raso a partir da base no CIC com máquina rotativa, hidrojateamento para redes com gordura incrustada e vídeo inspeção para entupimento recorrente, com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento em casas, prédios e comércios no Capão Raso, com diagnóstico por vídeo inspeção quando o entupimento volta sempre no mesmo ponto.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "Vocês atendem prédios e condomínios no Capão Raso?",
+              a: "Sim. Atendemos prédios residenciais e comerciais do Capão Raso com desentupimento de prumadas, ramais e caixas coletivas, com ordem de serviço e nota fiscal para a administração ou síndico."
+            },
+            {
+              q: "A pia da minha cozinha no Capão Raso vive entupindo de gordura. Tem solução definitiva?",
+              a: "A desobstrução com máquina rotativa remove o bloqueio e o hidrojateamento limpa a gordura incrustada na parede do cano, que é o que faz o entupimento voltar rápido. A equipe avalia a rede no local e indica o método certo para o seu caso."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Capão Raso?",
+              a: "Depende do ponto entupido, de onde está a obstrução e do método necessário. O técnico avalia no local e informa o valor antes de começar — nada de preço fechado por telefone sem ver o problema."
+            },
+            {
+              q: "A ADP atende comércio da Av. República Argentina, no Capão Raso?",
+              a: "Sim, restaurantes, lanchonetes, lojas e mercados do eixo da República Argentina e da região do Terminal do Capão Raso, inclusive com limpeza programada de caixa de gordura em horário combinado."
             }
           ]
         };
