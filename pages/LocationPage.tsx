@@ -63,6 +63,8 @@ type LocalProfile =
   | 'CAJURU'
   | 'PINHEIRINHO'
   | 'CAPAO_RASO'
+  | 'XAXIM'
+  | 'HAUER'
   | 'RESIDENTIAL_FAMILY_SOBRADOS';
 
 const LocationPage: React.FC = () => {
@@ -159,7 +161,7 @@ const LocationPage: React.FC = () => {
     if (historical.includes(slugLower)) return 'HISTORICAL_OLD_PIPES';
 
     // Polos Industriais de Curitiba
-    const industrialCuritiba = ['tatuquara', 'hauer'];
+    const industrialCuritiba = ['tatuquara'];
     if (industrialCuritiba.includes(slugLower)) return 'INDUSTRIAL_LOGISTIC';
 
     // Regiões Semi-rurais / Fossa Séptica
@@ -172,6 +174,8 @@ const LocationPage: React.FC = () => {
     if (slugLower === 'cajuru') return 'CAJURU';
     if (slugLower === 'pinheirinho') return 'PINHEIRINHO';
     if (slugLower === 'capao-raso') return 'CAPAO_RASO';
+    if (slugLower === 'xaxim') return 'XAXIM';
+    if (slugLower === 'hauer') return 'HAUER';
 
     // Bairros Residenciais de Casas e Sobrados
     return 'RESIDENTIAL_FAMILY_SOBRADOS';
@@ -498,6 +502,60 @@ const LocationPage: React.FC = () => {
             {
               q: "A ADP atende comércio da Av. República Argentina, no Capão Raso?",
               a: "Sim, restaurantes, lanchonetes, lojas e mercados do eixo da República Argentina e da região do Terminal do Capão Raso, inclusive com limpeza programada de caixa de gordura em horário combinado."
+            }
+          ]
+        };
+
+      case 'XAXIM':
+        return {
+          typeLabel: "Desentupidora no Xaxim — Casas, Sobrados e Comércio da Zona Sul",
+          subheadline: `Desentupimento de esgoto, pia e caixa de gordura e encanador no Xaxim, no eixo da Rua Francisco Derosso e da Av. Brasília, com orçamento antes de começar.`,
+          editorial: `O Xaxim, na zona sul de Curitiba, é um bairro predominantemente residencial, de casas e sobrados, com comércio de bairro ao longo da Rua Francisco Derosso e da Avenida Brasília, vizinho do Boqueirão, do Hauer, do Alto Boqueirão e do Capão Raso. Os chamados mais comuns no bairro são a pia de cozinha travada por gordura, o esgoto voltando pela caixa de inspeção do quintal e os ralos de banheiro e área de serviço com escoamento lento. Em casas mais antigas do Xaxim, raízes e gordura endurecida na rede são causas frequentes de entupimento recorrente. A ADP atende o Xaxim a partir da base no CIC, com máquina rotativa, hidrojateamento e vídeo inspeção, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento residencial e comercial no Xaxim, com vídeo inspeção para diagnosticar entupimento que volta sempre no mesmo ponto.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "O esgoto da minha casa no Xaxim está voltando pela caixa do quintal. O que pode ser?",
+              a: "As causas mais comuns no bairro são gordura endurecida na rede, raízes invadindo a tubulação e caixa de inspeção cheia. A equipe desobstrui com máquina rotativa e, se o problema for recorrente, confirma a causa com vídeo inspeção antes de indicar a solução definitiva."
+            },
+            {
+              q: "Vocês atendem comércios da Rua Francisco Derosso, no Xaxim?",
+              a: "Sim. Atendemos lojas, lanchonetes, restaurantes e mercados do eixo da Rua Francisco Derosso e da Av. Brasília, com desentupimento e limpeza de caixa de gordura, inclusive em horário combinado para não parar o expediente."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Xaxim?",
+              a: "Depende do ponto entupido e da causa da obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A ADP atende urgência no Xaxim à noite e no fim de semana?",
+              a: "Emergências como retorno de esgoto e vaso transbordando são atendidas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+      case 'HAUER':
+        return {
+          typeLabel: "Desentupidora no Hauer — Comércio, Galpões e Eixo da Linha Verde",
+          subheadline: `Desentupimento de esgoto e caixa de gordura e encanador no Hauer, no eixo da Av. Marechal Floriano Peixoto, do Terminal do Hauer e da Linha Verde, com orçamento antes de começar.`,
+          editorial: `O Hauer, na zona sul de Curitiba, mistura casas e sobrados com um comércio forte ao longo da Avenida Marechal Floriano Peixoto, a região do Terminal do Hauer, galpões, oficinas e empresas no eixo da Linha Verde, vizinho do Boqueirão, do Xaxim e da Fanny. Esse perfil gera chamados variados: caixa de gordura de restaurantes e lanchonetes saturando, redes de galpões e oficinas obstruídas por resíduos e esgoto de casas mais antigas voltando pelo ralo. A ADP atende o Hauer a partir da base no CIC com máquina rotativa, hidrojateamento de alta pressão para redes comerciais e industriais leves e vídeo inspeção, com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento em casas, comércios e galpões no Hauer, inclusive limpeza programada de caixa de gordura para empresas e restaurantes.`,
+          icon: <Factory className="text-adp-orange" size={32} />,
+          faqs: [
+            {
+              q: "Vocês atendem galpões e empresas no Hauer?",
+              a: "Sim. Atendemos galpões, oficinas e empresas do eixo da Linha Verde e da Av. Marechal Floriano Peixoto com hidrojateamento, sucção e limpeza de caixas e redes coletivas, com ordem de serviço e nota fiscal."
+            },
+            {
+              q: "A caixa de gordura do meu restaurante no Hauer vive saturando. Tem como programar a limpeza?",
+              a: "Tem. Além do atendimento de urgência, a ADP faz limpeza programada de caixa de gordura para restaurantes, lanchonetes e mercados do Hauer, em horário combinado, para o comércio não parar e o entupimento não voltar no meio do expediente."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Hauer?",
+              a: "Depende do ponto entupido, da extensão da rede e do método necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação."
+            },
+            {
+              q: "Rede antiga de casa no Hauer pode receber hidrojateamento?",
+              a: "Depende do estado da tubulação. A equipe avalia primeiro — inclusive com vídeo inspeção quando necessário — e ajusta método e pressão ao material do cano, para desobstruir sem danificar conexões antigas."
             }
           ]
         };
