@@ -65,6 +65,8 @@ type LocalProfile =
   | 'CAPAO_RASO'
   | 'XAXIM'
   | 'HAUER'
+  | 'TATUQUARA'
+  | 'CAMPO_DE_SANTANA'
   | 'RESIDENTIAL_FAMILY_SOBRADOS';
 
 const LocationPage: React.FC = () => {
@@ -160,12 +162,8 @@ const LocationPage: React.FC = () => {
     const historical = ['centro', 'sao-francisco', 'reboucas', 'prado-velho', 'alto-da-gloria', 'alto-da-xv'];
     if (historical.includes(slugLower)) return 'HISTORICAL_OLD_PIPES';
 
-    // Polos Industriais de Curitiba
-    const industrialCuritiba = ['tatuquara'];
-    if (industrialCuritiba.includes(slugLower)) return 'INDUSTRIAL_LOGISTIC';
-
     // Regiões Semi-rurais / Fossa Séptica
-    const septicFossa = ['umbara', 'campo-de-santana', 'caximba', 'ganchinho', 'lamenha-pequena', 'butiatuvinha', 'riviera', 'augusta', 'sao-miguel'];
+    const septicFossa = ['umbara', 'caximba', 'ganchinho', 'lamenha-pequena', 'butiatuvinha', 'riviera', 'augusta', 'sao-miguel'];
     if (septicFossa.includes(slugLower)) return 'SUBURBAN_RURAL_FOSSA';
 
     // Bairros de maior conversão com perfil editorial próprio (leva 12)
@@ -176,6 +174,8 @@ const LocationPage: React.FC = () => {
     if (slugLower === 'capao-raso') return 'CAPAO_RASO';
     if (slugLower === 'xaxim') return 'XAXIM';
     if (slugLower === 'hauer') return 'HAUER';
+    if (slugLower === 'tatuquara') return 'TATUQUARA';
+    if (slugLower === 'campo-de-santana') return 'CAMPO_DE_SANTANA';
 
     // Bairros Residenciais de Casas e Sobrados
     return 'RESIDENTIAL_FAMILY_SOBRADOS';
@@ -556,6 +556,60 @@ const LocationPage: React.FC = () => {
             {
               q: "Rede antiga de casa no Hauer pode receber hidrojateamento?",
               a: "Depende do estado da tubulação. A equipe avalia primeiro — inclusive com vídeo inspeção quando necessário — e ajusta método e pressão ao material do cano, para desobstruir sem danificar conexões antigas."
+            }
+          ]
+        };
+
+      case 'TATUQUARA':
+        return {
+          typeLabel: "Desentupidora no Tatuquara — Conjuntos, Ceasa e Eixo da BR-116",
+          subheadline: `Desentupimento de esgoto, pia e caixa de gordura e encanador no Tatuquara, na região da Ceasa e do eixo da BR-116, com orçamento antes de começar.`,
+          editorial: `O Tatuquara, no extremo sul de Curitiba, é um dos bairros mais populosos da cidade: conjuntos habitacionais, casas e sobrados, comércio de bairro e, na mesma região, a Ceasa Curitiba e galpões e empresas de logística no eixo da BR-116, vizinho do Campo de Santana, do Caximba e do Umbará. Os chamados mais comuns são o esgoto de conjuntos e casas voltando pela caixa de inspeção, a pia travada por gordura e as caixas de gordura de mercados, restaurantes e refeitórios da região da Ceasa saturando. Em redes de conjuntos mais antigos, gordura endurecida e raízes causam entupimento recorrente. A ADP atende o Tatuquara a partir da base no CIC, com máquina rotativa, hidrojateamento e vídeo inspeção, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento em casas, conjuntos, comércios e galpões no Tatuquara, inclusive limpeza programada de caixa de gordura para empresas da região da Ceasa.`,
+          icon: <Factory className="text-adp-orange" size={32} />,
+          faqs: [
+            {
+              q: "O esgoto do meu conjunto no Tatuquara está voltando. O que pode ser?",
+              a: "Em conjuntos e casas do bairro, as causas mais comuns são gordura endurecida na rede, caixa de inspeção cheia e raízes invadindo a tubulação. A equipe desobstrui com máquina rotativa e, quando o problema volta sempre no mesmo ponto, confirma a causa com vídeo inspeção antes de indicar a solução definitiva."
+            },
+            {
+              q: "Vocês atendem empresas e galpões da região da Ceasa, no Tatuquara?",
+              a: "Sim. Atendemos mercados, restaurantes, refeitórios, galpões e empresas da região da Ceasa e do eixo da BR-116 com hidrojateamento, sucção e limpeza de caixas de gordura e redes coletivas, com ordem de serviço e nota fiscal."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Tatuquara?",
+              a: "Depende do ponto entupido, da extensão da rede e do método necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A ADP atende urgência no Tatuquara à noite e no fim de semana?",
+              a: "Emergências como retorno de esgoto e vaso transbordando são atendidas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+      case 'CAMPO_DE_SANTANA':
+        return {
+          typeLabel: "Desentupidora no Campo de Santana — Casas, Conjuntos e Bairro em Crescimento",
+          subheadline: `Desentupimento de esgoto, pia e ralo e encanador no Campo de Santana, no eixo da Rua Angelo Tozim, com orçamento antes de começar.`,
+          editorial: `O Campo de Santana, no extremo sul de Curitiba, é um bairro em crescimento, de casas, sobrados e conjuntos habitacionais, com comércio de bairro ao longo da Rua Angelo Tozim, vizinho do Tatuquara, do Umbará e do Caximba. Os chamados mais comuns são a pia de cozinha travada por gordura, o ralo de banheiro e de área de serviço com escoamento lento e o esgoto voltando pela caixa de inspeção do quintal. Em casas de conjuntos mais antigos do bairro, raízes e gordura endurecida na rede causam entupimento que volta sempre. A ADP atende o Campo de Santana a partir da base no CIC, com máquina rotativa, hidrojateamento e vídeo inspeção, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento residencial e comercial no Campo de Santana, com vídeo inspeção para diagnosticar entupimento recorrente sem quebrar piso nem quintal.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "A pia da minha casa no Campo de Santana vive entupindo de gordura. Como resolve de vez?",
+              a: "A equipe desobstrui o ramal com máquina rotativa e, se a gordura já endureceu na rede, completa com hidrojateamento, que lava a parede interna do cano. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa antes de qualquer quebra."
+            },
+            {
+              q: "Vocês atendem comércios da Rua Angelo Tozim, no Campo de Santana?",
+              a: "Sim. Atendemos lojas, lanchonetes, restaurantes e mercados do eixo da Rua Angelo Tozim e das ruas dos conjuntos, com desentupimento e limpeza de caixa de gordura, inclusive em horário combinado para não parar o expediente."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Campo de Santana?",
+              a: "Depende do ponto entupido e da causa da obstrução. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "O esgoto está voltando pela caixa do quintal no Campo de Santana. É urgência?",
+              a: "É. Evite usar pias, vasos e ralos até a equipe chegar, para não piorar o retorno. Chame no WhatsApp (41) 98517-1966: emergências são atendidas conforme a escala e a disponibilidade do dia, e a central confirma o atendimento disponível."
             }
           ]
         };

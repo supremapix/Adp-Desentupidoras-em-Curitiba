@@ -52,6 +52,8 @@
 - Desentupidora no Capão Raso (sobrados, prédios e comércio no eixo da Av. República Argentina e do Terminal do Capão Raso): https://adpservicos.app.br/local/bairro/capao-raso
 - Desentupidora no Xaxim (casas, sobrados e comércio no eixo da Rua Francisco Derosso e da Av. Brasília): https://adpservicos.app.br/local/bairro/xaxim
 - Desentupidora no Hauer (comércio, galpões e casas no eixo da Av. Marechal Floriano Peixoto, do Terminal do Hauer e da Linha Verde): https://adpservicos.app.br/local/bairro/hauer
+- Desentupidora no Tatuquara (conjuntos, casas, comércios e galpões na região da Ceasa e do eixo da BR-116): https://adpservicos.app.br/local/bairro/tatuquara
+- Desentupidora no Campo de Santana (casas, conjuntos e comércio no eixo da Rua Angelo Tozim): https://adpservicos.app.br/local/bairro/campo-de-santana
 - Mapa do site (todas as localidades atendidas): https://adpservicos.app.br/mapa-do-site
 - Sitemap completo: https://adpservicos.app.br/sitemap.xml
 
