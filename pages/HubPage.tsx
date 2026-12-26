@@ -1276,7 +1276,95 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
+
+  desentupidoraPinhais: {
+    path: '/desentupidora-em-pinhais',
+    title: 'Desentupidora em Pinhais | ADP Serviços',
+    description: 'Desentupidora em Pinhais: esgoto, ralo, pia, vaso e caixa de gordura em casas, condomínios e empresas. Atendimento a partir da base no CIC, em Curitiba. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Pinhais · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Pinhais: esgoto, gordura e ralo resolvidos com equipamento profissional',
+    intro: [
+      'Pinhais é uma das cidades mais populosas da Região Metropolitana atendidas pela ADP: bairros residenciais como Weissópolis, Maria Antonieta, Vargem Grande, Emiliano Perneta, Pineville, Atuba, Alto Tarumã e Jardim Karla, condomínios como o Alphaville Graciosa e o comércio forte da Av. Camilo di Lellis e da Av. Jacob Macanhan. Esgoto voltando, ralo lento e caixa de gordura transbordando são chamados de todos os dias na cidade — e a ADP atende Pinhais a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-pinhais-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo caixa de esgoto de rua com máquina rotativa em bairro residencial de Pinhais, com a viatura ao lado',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Pinhais. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Pinhais', paragraphs: [
+        'Nos bairros residenciais de Pinhais — Weissópolis, Maria Antonieta, Vargem Grande, Emiliano Perneta, Pineville, Atuba, Alto Tarumã, Jardim Karla, Centro, Estância Pinhais, Graciosa, Bonilauri, Cláudia, Palmital, Rural e Vila Tarumã — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Condomínios em Pinhais: rede coletiva, colunas e preventivo', paragraphs: [
+        'Nos condomínios de Pinhais, como os residenciais do Alphaville Graciosa, do Atuba e do Weissópolis, o entupimento pode ser da unidade, da coluna do prédio ou da rede coletiva — e cada caso pede uma conduta. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para o síndico.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, garagens e casas de bombas.',
+      ]},
+      { heading: 'Comércio da Av. Camilo di Lellis e da Av. Jacob Macanhan: gordura sem parar o expediente', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do eixo comercial da Av. Camilo di Lellis e da Av. Jacob Macanhan, em Pinhais, não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento.',
+        'A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado com o comerciante — inclusive manutenção programada, para a caixa nunca chegar ao ponto de transbordar.',
+      ]},
+      { heading: 'Empresas e galpões no eixo da Rodovia João Leopoldo Jacomel', paragraphs: [
+        'No eixo industrial e logístico de Pinhais, ao longo da Rodovia Dep. João Leopoldo Jacomel e das avenidas Ayrton Senna da Silva e Maringá, o entupimento costuma ser em escala maior: redes longas de esgoto, caixas de passagem, redes de águas pluviais e áreas de lavagem. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza de caixas, com ordem de serviço e nota fiscal.',
+        'Nas chácaras e casas das áreas mais afastadas do centro urbano de Pinhais, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado.',
+      ]},
+      { heading: 'Valor do desentupimento em Pinhais: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Pinhais todos os dias?', a: 'Sim. Pinhais faz parte da cobertura diária da ADP, a partir da base no CIC, em Curitiba. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês desentopem esgoto em empresas e galpões de Pinhais?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de empresas e galpões com hidrojateamento, vídeo inspeção e limpeza de caixas, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de caixa de gordura em restaurantes de Pinhais?', a: 'Fazem. Limpamos e desentupimos caixas de gordura de restaurantes, lanchonetes e mercados, com descarte adequado e opção de manutenção programada. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Pinhais?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Condomínio em Pinhais pode contratar manutenção preventiva?', a: 'Pode. A ADP monta limpeza programada de redes, caixas de gordura e caixas de passagem para condomínios, com ordem de serviço e nota fiscal. Chame no WhatsApp (41) 98517-1966.' },
+    ],
+  },
+  encanadorPinhais: {
+    path: '/encanador-em-pinhais',
+    title: 'Encanador em Pinhais | ADP Serviços',
+    description: 'Encanador em Pinhais: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios e empresas. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Pinhais · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Pinhais: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Pinhais, os chamados de encanador da ADP chegam de casas e sobrados do Weissópolis, da Maria Antonieta, da Vargem Grande e do Emiliano Perneta, de apartamentos e condomínios do Atuba e do Pineville e de empresas do eixo industrial. A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Pinhais na rota diária da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-pinhais-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento oculto com geofone na parede de uma casa em Pinhais, com a caixa de ferramentas ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Pinhais. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e apartamentos de Pinhais.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em apartamentos e condomínios do Atuba, do Pineville e do Weissópolis, o reparo em prumadas e colunas é combinado com o síndico ou zelador quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios e empresas de Pinhais.',
+        'Em imóveis mais antigos dos bairros tradicionais da cidade, a avaliação identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para empresas e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Empresas do eixo industrial, comércios do Centro e condomínios de Pinhais contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, coluna do prédio e rede de água de galpões entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: feche o registro geral, contenha a água e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Pinhais: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Pinhais. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende condomínios e empresas em Pinhais?', a: 'Atende. Condomínios e empresas contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e colunas são combinados com o síndico ou a administração.' },
+      { q: 'Quanto custa um encanador em Pinhais?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
 };
+
 
 function HubPage({ data }: { data: HubData }) {
   const url = BASE + data.path;
@@ -1501,6 +1589,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-24-horas-curitiba" className="font-bold text-red-800 underline underline-offset-2">Encanador 24 horas em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-sao-jose-dos-pinhais" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em São José dos Pinhais</Link> ·{' '}
           <Link to="/encanador-em-sao-jose-dos-pinhais" className="font-bold text-red-800 underline underline-offset-2">Encanador em São José dos Pinhais</Link> ·{' '}
+          <Link to="/desentupidora-em-pinhais" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Pinhais</Link> ·{' '}
+          <Link to="/encanador-em-pinhais" className="font-bold text-red-800 underline underline-offset-2">Encanador em Pinhais</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -1618,4 +1708,12 @@ export function DesentupidoraSjp() {
 
 export function EncanadorSjp() {
   return <HubPage data={HUBS.encanadorSjp} />;
+}
+
+export function DesentupidoraPinhais() {
+  return <HubPage data={HUBS.desentupidoraPinhais} />;
+}
+
+export function EncanadorPinhais() {
+  return <HubPage data={HUBS.encanadorPinhais} />;
 }
