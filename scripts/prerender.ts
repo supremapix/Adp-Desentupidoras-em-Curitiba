@@ -14,6 +14,7 @@ import {
 } from '../consolidations';
 import { QUALIFIED_PAGES } from '../data/metroNeighborhoods';
 import { SITE_ASSETS } from './site-assets';
+import { SITE_ASSETS_PINHAIS } from './site-assets-pinhais';
 import { getEncanadorLocations, ENCANADOR_HUB_PATH, ENCANADOR_LASTMOD } from '../lib/encanadorContent';
 import { desentRmcLocations } from '../lib/desentupidoraContent';
 
@@ -307,12 +308,12 @@ async function prerender() {
   console.log(`✓ Gerado: sitemap.xml estritamente com ${indexableCount} URLs canônicas indexáveis (Status 200)`);
 
   // Grava assets binários (OG, favicons RealFavicon, imagens dos hubs) no dist
-  for (const [rel, b64] of Object.entries(SITE_ASSETS)) {
+  for (const [rel, b64] of Object.entries({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS })) {
     const dest = path.join(DIST_DIR, rel);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     fs.writeFileSync(dest, Buffer.from(b64, 'base64'));
   }
-  console.log(`✓ Gravados ${Object.keys(SITE_ASSETS).length} assets (og-adp.jpg, favicons, imagens)`);
+  console.log(`✓ Gravados ${Object.keys({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS }).length} assets (og-adp.jpg, favicons, imagens)`);
 
   // Atualiza _redirects e vercel.json
   updateRedirectConfigFiles();
