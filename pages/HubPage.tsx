@@ -1363,8 +1363,94 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
-};
 
+  desentupidoraColombo: {
+    path: '/desentupidora-em-colombo',
+    title: 'Desentupidora em Colombo | ADP Serviços',
+    description: 'Desentupidora em Colombo: esgoto, ralo, pia, vaso, caixa de gordura e fossa em casas, condomínios, comércio e empresas. Atendimento a partir da base no CIC, em Curitiba. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Colombo · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Colombo: esgoto, gordura e ralo resolvidos com equipamento profissional',
+    intro: [
+      'Colombo é uma das maiores cidades da Região Metropolitana atendidas pela ADP: bairros populosos como Maracanã, Guaraituba, Roça Grande, Centro, Osasco, São Gabriel, Alto Maracanã, Atuba, Paloma, Rio Verde, Santa Terezinha, Monza e Jardim Curitiba, além das áreas de Colônia Faria, Canguiri, Capivari, Itajacuru, Arruda, Mauá e Vila Zumbi dos Palmares. Esgoto voltando, ralo lento, caixa de gordura transbordando e fossa cheia são chamados de todos os dias na cidade — e a ADP atende Colombo a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-colombo-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo caixa de esgoto com máquina rotativa no quintal de uma casa em Colombo, com a viatura ao fundo',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Colombo. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Colombo', paragraphs: [
+        'Nos bairros residenciais de Colombo — Maracanã, Guaraituba, Roça Grande, Centro, Osasco, São Gabriel, Alto Maracanã, Atuba, Paloma, Rio Verde, Santa Terezinha, Monza, Jardim Curitiba, Arruda, Mauá e Vila Zumbi dos Palmares — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Condomínios em Colombo: rede coletiva, colunas e preventivo', paragraphs: [
+        'Nos condomínios residenciais de Colombo, que se multiplicam no eixo do Maracanã, do Guaraituba e do Atuba, o entupimento pode ser da unidade, da coluna do prédio ou da rede coletiva — e cada caso pede uma conduta. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para o síndico.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, garagens e casas de bombas.',
+      ]},
+      { heading: 'Comércio do Maracanã e do Guaraituba: gordura sem parar o expediente', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do comércio forte do Maracanã e do Guaraituba e do eixo da Estrada da Ribeira (BR-476) não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento.',
+        'A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado com o comerciante — inclusive manutenção programada, para a caixa nunca chegar ao ponto de transbordar.',
+      ]},
+      { heading: 'Empresas, galpões e áreas rurais: da Rodovia da Uva à fossa da chácara', paragraphs: [
+        'Ao longo da Av. Marginal Direita, da Estrada da Ribeira (BR-476) e da Rodovia da Uva (PR-417), empresas e galpões de Colombo têm entupimentos em escala maior: redes longas de esgoto, caixas de passagem, redes de águas pluviais e áreas de lavagem. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza de caixas, com ordem de serviço e nota fiscal.',
+        'Nas chácaras e casas das áreas rurais e de colônia — Colônia Faria, Canguiri, Capivari e Itajacuru —, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado.',
+      ]},
+      { heading: 'Valor do desentupimento em Colombo: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Colombo todos os dias?', a: 'Sim. Colombo faz parte da cobertura diária da ADP, a partir da base no CIC, em Curitiba. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês desentopem esgoto em empresas e galpões de Colombo?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de empresas e galpões com hidrojateamento, vídeo inspeção e limpeza de caixas, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de fossa em chácaras e áreas rurais de Colombo?', a: 'Fazem. Atendemos Colônia Faria, Canguiri, Capivari, Itajacuru e demais áreas afastadas com caminhão auto-vácuo e descarte em local licenciado. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Colombo?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Condomínio em Colombo pode contratar manutenção preventiva?', a: 'Pode. A ADP monta limpeza programada de redes, caixas de gordura e caixas de passagem para condomínios, com ordem de serviço e nota fiscal. Chame no WhatsApp (41) 98517-1966.' },
+    ],
+  },
+  encanadorColombo: {
+    path: '/encanador-em-colombo',
+    title: 'Encanador em Colombo | ADP Serviços',
+    description: 'Encanador em Colombo: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios e empresas. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Colombo · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Colombo: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Colombo, os chamados de encanador da ADP chegam de casas e sobrados do Maracanã, do Guaraituba, da Roça Grande, do Osasco e do São Gabriel, de condomínios do Alto Maracanã e do Atuba e de empresas e galpões do eixo da Estrada da Ribeira. A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Colombo na rota diária da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-colombo-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento oculto com geofone na parede externa de uma casa em Colombo, com a caixa de ferramentas ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Colombo. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e apartamentos de Colombo.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em apartamentos e condomínios do Alto Maracanã, do Atuba e do Guaraituba, o reparo em prumadas e colunas é combinado com o síndico ou zelador quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios e empresas de Colombo.',
+        'Em imóveis mais antigos dos bairros tradicionais da cidade e nas casas das áreas de colônia, a avaliação identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para empresas e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Empresas e galpões do eixo da Estrada da Ribeira (BR-476) e da Rodovia da Uva (PR-417), comércios do Centro, do Maracanã e do Guaraituba e condomínios de Colombo contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, coluna do prédio e rede de água de galpões entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: feche o registro geral, contenha a água e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Colombo: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Colombo. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende condomínios e empresas em Colombo?', a: 'Atende. Condomínios e empresas contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e colunas são combinados com o síndico ou a administração.' },
+      { q: 'Quanto custa um encanador em Colombo?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
+};
 
 function HubPage({ data }: { data: HubData }) {
   const url = BASE + data.path;
@@ -1591,6 +1677,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-em-sao-jose-dos-pinhais" className="font-bold text-red-800 underline underline-offset-2">Encanador em São José dos Pinhais</Link> ·{' '}
           <Link to="/desentupidora-em-pinhais" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Pinhais</Link> ·{' '}
           <Link to="/encanador-em-pinhais" className="font-bold text-red-800 underline underline-offset-2">Encanador em Pinhais</Link> ·{' '}
+          <Link to="/desentupidora-em-colombo" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Colombo</Link> ·{' '}
+          <Link to="/encanador-em-colombo" className="font-bold text-red-800 underline underline-offset-2">Encanador em Colombo</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -1716,4 +1804,12 @@ export function DesentupidoraPinhais() {
 
 export function EncanadorPinhais() {
   return <HubPage data={HUBS.encanadorPinhais} />;
+}
+
+export function DesentupidoraColombo() {
+  return <HubPage data={HUBS.desentupidoraColombo} />;
+}
+
+export function EncanadorColombo() {
+  return <HubPage data={HUBS.encanadorColombo} />;
 }
