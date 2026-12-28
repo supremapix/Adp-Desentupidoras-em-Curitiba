@@ -1450,7 +1450,95 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
+
+  desentupidoraAraucaria: {
+    path: '/desentupidora-em-araucaria',
+    title: 'Desentupidora em Araucária | ADP Serviços',
+    description: 'Desentupidora em Araucária: esgoto, ralo, pia, vaso, caixa de gordura e fossa em casas, condomínios, comércio e indústrias do polo petroquímico. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Araucária · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Araucária: do esgoto de casa à rede industrial, com equipamento profissional',
+    intro: [
+      'Araucária é a cidade do polo petroquímico da Região Metropolitana, com a refinaria REPAR, dezenas de indústrias no eixo da BR-476 (Rodovia do Xisto) e da BR-116 e bairros populosos como Centro, Costeira, Capela Velha, Iguaçu, Porto das Laranjeiras, Tindiquera, Sabiá, Thomaz Coelho, Fazenda Velha, Campina da Barra, Cachoeira, Barigui, Rio Abaixo e Colônia Cristina. Esgoto voltando, ralo lento, caixa de gordura transbordando e fossa cheia são chamados de todos os dias na cidade — e a ADP atende Araucária a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-araucaria-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo caixa de esgoto com máquina rotativa no pátio de uma indústria em Araucária, com a refinaria ao fundo e a viatura ao lado',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Araucária. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Araucária', paragraphs: [
+        'Nos bairros residenciais de Araucária — Centro, Costeira, Capela Velha, Iguaçu, Porto das Laranjeiras, Tindiquera, Sabiá, Thomaz Coelho, Fazenda Velha, Campina da Barra, Cachoeira, Barigui e Rio Abaixo — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Indústrias e polo petroquímico: redes em escala, caixas de passagem e hidrojateamento', paragraphs: [
+        'No polo petroquímico e industrial de Araucária, no entorno da REPAR e ao longo da BR-476 (Rodovia do Xisto) e da BR-116, o entupimento costuma ser em escala maior: redes longas de esgoto, caixas de passagem, redes de águas pluviais, áreas de lavagem e refeitórios industriais. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza programada de caixas.',
+        'O atendimento a indústrias e empresas sai com ordem de serviço e nota fiscal, com horários combinados com a manutenção e a segurança do trabalho da planta, para o serviço entrar na janela que menos atrapalha a operação.',
+      ]},
+      { heading: 'Condomínios em Araucária: rede coletiva, colunas e preventivo', paragraphs: [
+        'Nos condomínios residenciais de Araucária, que crescem no Costeira, no Capela Velha e no Iguaçu, o entupimento pode ser da unidade, da coluna do prédio ou da rede coletiva — e cada caso pede uma conduta. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para o síndico.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, garagens e casas de bombas.',
+      ]},
+      { heading: 'Comércio do Centro e áreas rurais: da caixa de gordura à fossa da colônia', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do comércio do Centro de Araucária não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento. A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado — inclusive manutenção programada.',
+        'Nas chácaras, sítios e casas das áreas rurais e de colônia, como a Colônia Cristina e o Rio Abaixo, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado.',
+      ]},
+      { heading: 'Valor do desentupimento em Araucária: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas, indústrias e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Araucária todos os dias?', a: 'Sim. Araucária faz parte da cobertura da ADP na Região Metropolitana, a partir da base no CIC, em Curitiba. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês desentopem redes de indústrias e empresas em Araucária?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de indústrias e empresas do polo petroquímico e do eixo da BR-476 e da BR-116 com hidrojateamento em escala, vídeo inspeção e limpeza de caixas de passagem, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de fossa em áreas rurais e colônias de Araucária?', a: 'Fazem. Atendemos Colônia Cristina, Rio Abaixo e demais áreas afastadas com caminhão auto-vácuo e descarte em local licenciado. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Araucária?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Condomínio em Araucária pode contratar manutenção preventiva?', a: 'Pode. A ADP monta limpeza programada de redes, caixas de gordura e caixas de passagem para condomínios, com ordem de serviço e nota fiscal. Chame no WhatsApp (41) 98517-1966.' },
+    ],
+  },
+  encanadorAraucaria: {
+    path: '/encanador-em-araucaria',
+    title: 'Encanador em Araucária | ADP Serviços',
+    description: 'Encanador em Araucária: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios, comércio e indústrias. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Araucária · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Araucária: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Araucária, os chamados de encanador da ADP chegam de casas e sobrados do Centro, do Costeira, do Capela Velha, do Iguaçu e do Porto das Laranjeiras, de condomínios do Tindiquera e do Sabiá, do comércio do Centro e das indústrias do polo petroquímico, no eixo da BR-476 (Rodovia do Xisto) e da BR-116. A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Araucária na rota da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-araucaria-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento oculto com geofone e fone de ouvido na parede externa de uma casa em Araucária, com a caixa de ferramentas ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Araucária. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e apartamentos de Araucária.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em apartamentos e condomínios do Costeira, do Capela Velha e do Tindiquera, o reparo em prumadas e colunas é combinado com o síndico ou zelador quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios, comércio e empresas de Araucária.',
+        'Em imóveis mais antigos dos bairros tradicionais da cidade e nas casas das áreas de colônia, a avaliação identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para indústrias, empresas e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Indústrias e empresas do polo petroquímico e do eixo da BR-476 e da BR-116, comércios do Centro e condomínios de Araucária contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, coluna do prédio, rede de água de galpões e refeitórios industriais entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: feche o registro geral, contenha a água e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Araucária: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas, indústrias e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Araucária. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende indústrias, empresas e condomínios em Araucária?', a: 'Atende. Indústrias, empresas e condomínios contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e colunas são combinados com o síndico ou a administração.' },
+      { q: 'Quanto custa um encanador em Araucária?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
 };
+
 
 function HubPage({ data }: { data: HubData }) {
   const url = BASE + data.path;
@@ -1679,6 +1767,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-em-pinhais" className="font-bold text-red-800 underline underline-offset-2">Encanador em Pinhais</Link> ·{' '}
           <Link to="/desentupidora-em-colombo" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Colombo</Link> ·{' '}
           <Link to="/encanador-em-colombo" className="font-bold text-red-800 underline underline-offset-2">Encanador em Colombo</Link> ·{' '}
+          <Link to="/desentupidora-em-araucaria" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Araucária</Link> ·{' '}
+          <Link to="/encanador-em-araucaria" className="font-bold text-red-800 underline underline-offset-2">Encanador em Araucária</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -1812,4 +1902,12 @@ export function DesentupidoraColombo() {
 
 export function EncanadorColombo() {
   return <HubPage data={HUBS.encanadorColombo} />;
+}
+
+export function DesentupidoraAraucaria() {
+  return <HubPage data={HUBS.desentupidoraAraucaria} />;
+}
+
+export function EncanadorAraucaria() {
+  return <HubPage data={HUBS.encanadorAraucaria} />;
 }

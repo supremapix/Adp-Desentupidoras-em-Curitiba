@@ -12,7 +12,7 @@ import CoveragePage from './pages/CoveragePage';
 import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
-import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba, VideoInspecaoCuritiba, EncanadorUrgenteCuritiba, DesentupidoraHojeCuritiba, LimpezaCaixaGorduraCuritiba, VazamentoAguaCuritiba, DesentupidoraCondominioCuritiba, DesentupidoraCicCuritiba, Encanador24HorasCuritiba, DesentupidoraSjp, EncanadorSjp, DesentupidoraPinhais, EncanadorPinhais, DesentupidoraColombo, EncanadorColombo } from './pages/HubPage';
+import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba, VideoInspecaoCuritiba, EncanadorUrgenteCuritiba, DesentupidoraHojeCuritiba, LimpezaCaixaGorduraCuritiba, VazamentoAguaCuritiba, DesentupidoraCondominioCuritiba, DesentupidoraCicCuritiba, Encanador24HorasCuritiba, DesentupidoraSjp, EncanadorSjp, DesentupidoraPinhais, EncanadorPinhais, DesentupidoraColombo, EncanadorColombo, DesentupidoraAraucaria, EncanadorAraucaria } from './pages/HubPage';
 import NotFound from './pages/NotFound';
 import EncanadorPage from './pages/EncanadorPage';
 import EncanadorHubPage from './pages/EncanadorHubPage';
@@ -53,6 +53,8 @@ export const AppRoutes: React.FC = () => {
         <Route path="/encanador-em-pinhais" element={<EncanadorPinhais />} />
         <Route path="/desentupidora-em-colombo" element={<DesentupidoraColombo />} />
         <Route path="/encanador-em-colombo" element={<EncanadorColombo />} />
+        <Route path="/desentupidora-em-araucaria" element={<DesentupidoraAraucaria />} />
+        <Route path="/encanador-em-araucaria" element={<EncanadorAraucaria />} />
         <Route path="/encanador" element={<EncanadorHubPage />} />
         <Route path="/encanador/:a" element={<EncanadorPage />} />
         <Route path="/encanador/:a/:b" element={<EncanadorPage />} />
