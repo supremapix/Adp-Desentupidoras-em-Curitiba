@@ -17,6 +17,7 @@ import { SITE_ASSETS } from './site-assets';
 import { SITE_ASSETS_PINHAIS } from './site-assets-pinhais';
 import { SITE_ASSETS_COLOMBO } from './site-assets-colombo';
 import { SITE_ASSETS_ARAUCARIA } from './site-assets-araucaria';
+import { SITE_ASSETS_FAZENDA } from './site-assets-fazenda';
 import { getEncanadorLocations, ENCANADOR_HUB_PATH, ENCANADOR_LASTMOD } from '../lib/encanadorContent';
 import { desentRmcLocations } from '../lib/desentupidoraContent';
 
@@ -68,6 +69,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/encanador-em-colombo', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/desentupidora-em-araucaria', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/encanador-em-araucaria', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/desentupidora-em-fazenda-rio-grande', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/encanador-em-fazenda-rio-grande', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
@@ -314,12 +317,12 @@ async function prerender() {
   console.log(`✓ Gerado: sitemap.xml estritamente com ${indexableCount} URLs canônicas indexáveis (Status 200)`);
 
   // Grava assets binários (OG, favicons RealFavicon, imagens dos hubs) no dist
-  for (const [rel, b64] of Object.entries({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA })) {
+  for (const [rel, b64] of Object.entries({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA })) {
     const dest = path.join(DIST_DIR, rel);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     fs.writeFileSync(dest, Buffer.from(b64, 'base64'));
   }
-  console.log(`✓ Gravados ${Object.keys({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA }).length} assets (og-adp.jpg, favicons, imagens)`);
+  console.log(`✓ Gravados ${Object.keys({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA }).length} assets (og-adp.jpg, favicons, imagens)`);
 
   // Atualiza _redirects e vercel.json
   updateRedirectConfigFiles();
