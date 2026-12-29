@@ -1537,6 +1537,92 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
+  desentupidoraFazendaRioGrande: {
+    path: '/desentupidora-em-fazenda-rio-grande',
+    title: 'Desentupidora em Fazenda Rio Grande | ADP Serviços',
+    description: 'Desentupidora em Fazenda Rio Grande: esgoto, ralo, pia, vaso, caixa de gordura e fossa em casas, condomínios, comércio e empresas do eixo da BR-116. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Fazenda Rio Grande · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Fazenda Rio Grande: esgoto, gordura e fossa resolvidos com equipamento profissional',
+    intro: [
+      'Fazenda Rio Grande é uma das cidades que mais crescem na Região Metropolitana, colada em Curitiba pelo eixo da BR-116 (Contorno Leste), com bairros populosos como Centro, Iguaçu, Gralha Azul, Eucaliptos, Estados, Santa Terezinha, Jardim Veneza, Hortência, Monte Carmelo, São Sebastião, Pioneiros, Dos Estados e Nações. Esgoto voltando, ralo lento, caixa de gordura transbordando e fossa cheia são chamados de todos os dias na cidade — e a ADP atende Fazenda Rio Grande a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba, a poucos minutos pela BR-116.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-fazenda-rio-grande-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo esgoto de rua com equipamento de hidrojateamento em rua residencial de Fazenda Rio Grande, com a viatura ao fundo',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Fazenda Rio Grande. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Fazenda Rio Grande', paragraphs: [
+        'Nos bairros residenciais de Fazenda Rio Grande — Centro, Iguaçu, Gralha Azul, Eucaliptos, Estados, Santa Terezinha, Jardim Veneza, Hortência, Monte Carmelo, São Sebastião, Pioneiros, Dos Estados e Nações — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Condomínios em Fazenda Rio Grande: rede coletiva, colunas e preventivo', paragraphs: [
+        'Nos condomínios residenciais de Fazenda Rio Grande, que se multiplicam no Iguaçu, no Eucaliptos e no Gralha Azul com o crescimento da cidade, o entupimento pode ser da unidade, da coluna do prédio ou da rede coletiva — e cada caso pede uma conduta. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para o síndico.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, garagens e casas de bombas.',
+      ]},
+      { heading: 'Comércio do Centro e empresas do eixo da BR-116: caixa de gordura e redes em escala', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do comércio do Centro de Fazenda Rio Grande não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento. A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado — inclusive manutenção programada.',
+        'Nas empresas e galpões do eixo da BR-116 e do Contorno Leste, o entupimento costuma ser em escala maior: redes longas de esgoto, caixas de passagem, redes de águas pluviais, áreas de lavagem e refeitórios. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza programada de caixas, com ordem de serviço e nota fiscal.',
+      ]},
+      { heading: 'Limpeza de fossa nas áreas afastadas e rurais de Fazenda Rio Grande', paragraphs: [
+        'Nas chácaras, sítios e casas das áreas mais afastadas e rurais de Fazenda Rio Grande, onde nem sempre chega a rede pública de esgoto, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado.',
+        'Ao chamar, informe se o caminhão consegue chegar perto da fossa ou se a mangueira precisa atravessar o terreno, para a equipe já sair preparada da base.',
+      ]},
+      { heading: 'Valor do desentupimento em Fazenda Rio Grande: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Fazenda Rio Grande todos os dias?', a: 'Sim. Fazenda Rio Grande faz parte da cobertura da ADP na Região Metropolitana, a partir da base no CIC, em Curitiba, com acesso rápido pela BR-116. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês desentopem redes de empresas e galpões em Fazenda Rio Grande?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de empresas e galpões do eixo da BR-116 e do Contorno Leste com hidrojateamento em escala, vídeo inspeção e limpeza de caixas de passagem, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de fossa em áreas afastadas e rurais de Fazenda Rio Grande?', a: 'Fazem. Atendemos áreas afastadas e rurais da cidade com caminhão auto-vácuo e descarte em local licenciado. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Fazenda Rio Grande?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Condomínio em Fazenda Rio Grande pode contratar manutenção preventiva?', a: 'Pode. A ADP monta limpeza programada de redes, caixas de gordura e caixas de passagem para condomínios, com ordem de serviço e nota fiscal. Chame no WhatsApp (41) 98517-1966.' },
+    ],
+  },
+  encanadorFazendaRioGrande: {
+    path: '/encanador-em-fazenda-rio-grande',
+    title: 'Encanador em Fazenda Rio Grande | ADP Serviços',
+    description: 'Encanador em Fazenda Rio Grande: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios, comércio e empresas. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Fazenda Rio Grande · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Fazenda Rio Grande: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Fazenda Rio Grande, os chamados de encanador da ADP chegam de casas e sobrados do Centro, do Iguaçu, do Gralha Azul, do Eucaliptos e dos Estados, de condomínios do Santa Terezinha e do Jardim Veneza, do comércio do Centro e das empresas e galpões do eixo da BR-116 (Contorno Leste). A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Fazenda Rio Grande na rota da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-fazenda-rio-grande-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento oculto com geofone e fone de ouvido na parede externa de uma casa em Fazenda Rio Grande, com a caixa de ferramentas ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Fazenda Rio Grande. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e apartamentos de Fazenda Rio Grande.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em apartamentos e condomínios do Iguaçu, do Eucaliptos e do Santa Terezinha, o reparo em prumadas e colunas é combinado com o síndico ou zelador quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios, comércio e empresas de Fazenda Rio Grande.',
+        'Nos bairros mais novos da cidade, com casas recém-entregues, a avaliação confere boias, registros e flexíveis da instalação original; nos imóveis mais antigos do Centro e dos bairros tradicionais, identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para empresas, galpões e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Empresas e galpões do eixo da BR-116 e do Contorno Leste, comércios do Centro e condomínios de Fazenda Rio Grande contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, coluna do prédio, rede de água de galpões e refeitórios entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: feche o registro geral, contenha a água e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Fazenda Rio Grande: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Fazenda Rio Grande. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende empresas, galpões e condomínios em Fazenda Rio Grande?', a: 'Atende. Empresas, galpões e condomínios contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e colunas são combinados com o síndico ou a administração.' },
+      { q: 'Quanto custa um encanador em Fazenda Rio Grande?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
 };
 
 
@@ -1769,6 +1855,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-em-colombo" className="font-bold text-red-800 underline underline-offset-2">Encanador em Colombo</Link> ·{' '}
           <Link to="/desentupidora-em-araucaria" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Araucária</Link> ·{' '}
           <Link to="/encanador-em-araucaria" className="font-bold text-red-800 underline underline-offset-2">Encanador em Araucária</Link> ·{' '}
+          <Link to="/desentupidora-em-fazenda-rio-grande" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Fazenda Rio Grande</Link> ·{' '}
+          <Link to="/encanador-em-fazenda-rio-grande" className="font-bold text-red-800 underline underline-offset-2">Encanador em Fazenda Rio Grande</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -1910,4 +1998,12 @@ export function DesentupidoraAraucaria() {
 
 export function EncanadorAraucaria() {
   return <HubPage data={HUBS.encanadorAraucaria} />;
+}
+
+export function DesentupidoraFazendaRioGrande() {
+  return <HubPage data={HUBS.desentupidoraFazendaRioGrande} />;
+}
+
+export function EncanadorFazendaRioGrande() {
+  return <HubPage data={HUBS.encanadorFazendaRioGrande} />;
 }
