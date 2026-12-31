@@ -19,6 +19,7 @@ import { SITE_ASSETS_COLOMBO } from './site-assets-colombo';
 import { SITE_ASSETS_ARAUCARIA } from './site-assets-araucaria';
 import { SITE_ASSETS_FAZENDA } from './site-assets-fazenda';
 import { SITE_ASSETS_CAMPOLARGO } from './site-assets-campolargo';
+import { SITE_ASSETS_QUATROBARRAS } from './site-assets-quatrobarras';
 import { getEncanadorLocations, ENCANADOR_HUB_PATH, ENCANADOR_LASTMOD } from '../lib/encanadorContent';
 import { desentRmcLocations } from '../lib/desentupidoraContent';
 
@@ -322,12 +323,12 @@ async function prerender() {
   console.log(`✓ Gerado: sitemap.xml estritamente com ${indexableCount} URLs canônicas indexáveis (Status 200)`);
 
   // Grava assets binários (OG, favicons RealFavicon, imagens dos hubs) no dist
-  for (const [rel, b64] of Object.entries({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA, ...SITE_ASSETS_CAMPOLARGO })) {
+  for (const [rel, b64] of Object.entries({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA, ...SITE_ASSETS_CAMPOLARGO, ...SITE_ASSETS_QUATROBARRAS })) {
     const dest = path.join(DIST_DIR, rel);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     fs.writeFileSync(dest, Buffer.from(b64, 'base64'));
   }
-  console.log(`✓ Gravados ${Object.keys({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA, ...SITE_ASSETS_CAMPOLARGO }).length} assets (og-adp.jpg, favicons, imagens)`);
+  console.log(`✓ Gravados ${Object.keys({ ...SITE_ASSETS, ...SITE_ASSETS_PINHAIS, ...SITE_ASSETS_COLOMBO, ...SITE_ASSETS_ARAUCARIA, ...SITE_ASSETS_FAZENDA, ...SITE_ASSETS_CAMPOLARGO, ...SITE_ASSETS_QUATROBARRAS }).length} assets (og-adp.jpg, favicons, imagens)`);
 
   // Atualiza _redirects e vercel.json
   updateRedirectConfigFiles();
