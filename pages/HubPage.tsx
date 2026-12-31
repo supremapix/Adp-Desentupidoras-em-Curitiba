@@ -1709,6 +1709,92 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
+  desentupidoraQuatroBarras: {
+    path: '/desentupidora-em-quatro-barras',
+    title: 'Desentupidora em Quatro Barras | ADP Serviços',
+    description: 'Desentupidora em Quatro Barras: esgoto, ralo, pia, vaso, caixa de gordura e fossa em casas, condomínios de chácaras, comércio e empresas do eixo da BR-116. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Quatro Barras · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Quatro Barras: esgoto, gordura e fossa resolvidos com equipamento profissional',
+    intro: [
+      'Quatro Barras é a cidade dos condomínios de chácaras e das casas de alto padrão no eixo da Rodovia da Graciosa, entre a BR-116 e a Estrada da Graciosa, vizinha da Represa do Iraí e do Capivari, com bairros e áreas como Centro, Jardim Menino Deus, Borda do Campo, Palmitalzinho, Campininha, Ribeirão do Tigre, Monte Alegre, Santa Luzia, Jardim Patrícia e Itapira. Esgoto voltando, ralo lento, caixa de gordura transbordando e fossa cheia são chamados de todos os dias na cidade — e a ADP atende Quatro Barras a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba, com acesso rápido pela BR-116.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-quatro-barras-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo caixa de esgoto com máquina rotativa em rua residencial de condomínio de chácaras em Quatro Barras, com a viatura ao fundo',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Quatro Barras. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Quatro Barras', paragraphs: [
+        'Nos bairros residenciais de Quatro Barras — Centro, Jardim Menino Deus, Borda do Campo, Palmitalzinho, Campininha, Ribeirão do Tigre, Monte Alegre, Santa Luzia, Jardim Patrícia e Itapira — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Condomínios de chácaras e residenciais de alto padrão: rede coletiva e preventivo', paragraphs: [
+        'Nos condomínios de chácaras e residenciais de alto padrão do eixo da Rodovia da Graciosa, as redes são longas, com caixas de passagem espalhadas pelo terreno e muita raiz de árvore por perto — combinação que pede diagnóstico com vídeo inspeção antes de sair quebrando calçada e jardim. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para a administração do condomínio.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, portarias, salões de festa e casas de bombas.',
+      ]},
+      { heading: 'Comércio do Centro e empresas do eixo da BR-116: redes em escala', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do comércio do Centro de Quatro Barras não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento. A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado — inclusive manutenção programada.',
+        'As empresas e galpões do eixo da BR-116, no Contorno Leste e na Régis Bittencourt sentido São Paulo, trabalham com redes longas de esgoto, caixas de passagem, redes de águas pluviais, áreas de lavagem, refeitórios e vestiários, onde o entupimento costuma ser em escala maior. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza programada de caixas, com ordem de serviço e nota fiscal.',
+      ]},
+      { heading: 'Limpeza de fossa em chácaras, sítios e áreas rurais de Quatro Barras', paragraphs: [
+        'Nas chácaras, sítios e casas das áreas rurais e dos condomínios afastados de Quatro Barras, no entorno da Represa do Iraí e do Capivari, onde nem sempre chega a rede pública de esgoto, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado.',
+        'Ao chamar, informe se o caminhão consegue chegar perto da fossa ou se a mangueira precisa atravessar o terreno, para a equipe já sair preparada da base.',
+      ]},
+      { heading: 'Valor do desentupimento em Quatro Barras: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Quatro Barras todos os dias?', a: 'Sim. Quatro Barras faz parte da cobertura da ADP na Região Metropolitana, a partir da base no CIC, em Curitiba, com acesso rápido pela BR-116. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês atendem condomínios de chácaras em Quatro Barras?', a: 'Sim. Atendemos condomínios de chácaras e residenciais de alto padrão do eixo da Rodovia da Graciosa com desentupimento, hidrojateamento, vídeo inspeção e limpeza programada de redes e caixas, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de fossa em chácaras e sítios de Quatro Barras?', a: 'Fazem. Atendemos chácaras, sítios e áreas afastadas, inclusive no entorno da Represa do Iraí e do Capivari, com caminhão auto-vácuo e descarte em local licenciado. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Quatro Barras?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Vocês desentopem redes de empresas e galpões do eixo da BR-116?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de empresas e galpões do eixo da BR-116, no Contorno Leste e na Régis Bittencourt, com hidrojateamento em escala, vídeo inspeção e limpeza de caixas de passagem, com ordem de serviço e nota fiscal.' },
+    ],
+  },
+  encanadorQuatroBarras: {
+    path: '/encanador-em-quatro-barras',
+    title: 'Encanador em Quatro Barras | ADP Serviços',
+    description: 'Encanador em Quatro Barras: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios de chácaras, comércio e empresas. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Quatro Barras · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Quatro Barras: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Quatro Barras, os chamados de encanador da ADP chegam de casas e sobrados do Centro, do Jardim Menino Deus, da Borda do Campo e do Palmitalzinho, dos condomínios de chácaras do eixo da Rodovia da Graciosa, do comércio do Centro e das empresas e galpões do eixo da BR-116. A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Quatro Barras na rota da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-quatro-barras-adp.jpg',
+    imageAlt: 'Encanador da ADP reparando o sifão e as tubulações embaixo da pia da cozinha de uma casa em Quatro Barras, com a maleta de ferramentas aberta ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Quatro Barras. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e casas de condomínio de Quatro Barras.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em condomínios de chácaras e residenciais, o reparo em redes coletivas e casas de bombas é combinado com a administração quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios, comércio e empresas de Quatro Barras.',
+        'Nas chácaras e casas de fim de semana, que ficam dias fechadas, a avaliação confere boias, registros e flexíveis antes que um vazamento silencioso vire prejuízo; nos imóveis mais antigos do Centro e dos bairros tradicionais, identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para empresas, galpões e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Empresas e galpões do eixo da BR-116, comércios do Centro e condomínios de chácaras e residenciais de Quatro Barras contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, rede de água de galpões, refeitórios e vestiários entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: se estourou um cano, feche o registro geral para parar a água, contenha o vazamento e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Quatro Barras: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Quatro Barras. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende empresas, galpões e condomínios em Quatro Barras?', a: 'Atende. Empresas, galpões, comércios e condomínios contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e casas de bombas são combinados com a administração.' },
+      { q: 'Quanto custa um encanador em Quatro Barras?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
 };
 
 
@@ -1945,6 +2031,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-em-fazenda-rio-grande" className="font-bold text-red-800 underline underline-offset-2">Encanador em Fazenda Rio Grande</Link> ·{' '}
           <Link to="/desentupidora-em-campo-largo" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Campo Largo</Link> ·{' '}
           <Link to="/encanador-em-campo-largo" className="font-bold text-red-800 underline underline-offset-2">Encanador em Campo Largo</Link> ·{' '}
+          <Link to="/desentupidora-em-quatro-barras" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Quatro Barras</Link> ·{' '}
+          <Link to="/encanador-em-quatro-barras" className="font-bold text-red-800 underline underline-offset-2">Encanador em Quatro Barras</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -2102,4 +2190,12 @@ export function DesentupidoraCampoLargo() {
 
 export function EncanadorCampoLargo() {
   return <HubPage data={HUBS.encanadorCampoLargo} />;
+}
+
+export function DesentupidoraQuatroBarras() {
+  return <HubPage data={HUBS.desentupidoraQuatroBarras} />;
+}
+
+export function EncanadorQuatroBarras() {
+  return <HubPage data={HUBS.encanadorQuatroBarras} />;
 }

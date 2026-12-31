@@ -74,6 +74,8 @@ function getAllRoutes(): RouteInfo[] {
     { path: '/encanador-em-fazenda-rio-grande', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/desentupidora-em-campo-largo', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/encanador-em-campo-largo', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/desentupidora-em-quatro-barras', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
+    { path: '/encanador-em-quatro-barras', isIndexable: true, priority: '0.95', changefreq: 'weekly' },
     { path: '/como-funciona', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
     { path: '/cobertura', isIndexable: true, priority: '0.9', changefreq: 'weekly' },
     { path: '/duvidas', isIndexable: true, priority: '0.8', changefreq: 'monthly' },
