@@ -12,7 +12,7 @@ import CoveragePage from './pages/CoveragePage';
 import FaqPage from './pages/FaqPage';
 import SitemapPage from './pages/SitemapPage';
 import SanitationHistory, { SANITATION_PATH } from './pages/SanitationHistory';
-import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba, VideoInspecaoCuritiba, EncanadorUrgenteCuritiba, DesentupidoraHojeCuritiba, LimpezaCaixaGorduraCuritiba, VazamentoAguaCuritiba, DesentupidoraCondominioCuritiba, DesentupidoraCicCuritiba, Encanador24HorasCuritiba, DesentupidoraSjp, EncanadorSjp, DesentupidoraPinhais, EncanadorPinhais, DesentupidoraColombo, EncanadorColombo, DesentupidoraAraucaria, EncanadorAraucaria, DesentupidoraFazendaRioGrande, EncanadorFazendaRioGrande, DesentupidoraCampoLargo, EncanadorCampoLargo, DesentupidoraQuatroBarras, EncanadorQuatroBarras } from './pages/HubPage';
+import { DesentupidoraPertoDeMim, Encanador24hCuritiba, QuantoCustaDesentupidora, DesentupidoraUrgenteCuritiba, Desentupidora24HorasCuritiba, EncanadorPertoDeMimCuritiba, EncanadoresCuritiba, CacaVazamentosCuritiba, LimpezaCaixaDaguaCuritiba, MauCheiroEsgotoCuritiba, LimpezaFossaCuritiba, HidrojateamentoCuritiba, VasoEntupidoCuritiba, PiaEntupidaCuritiba, RaloEntupidoCuritiba, DesentupimentoEsgotoCuritiba, VideoInspecaoCuritiba, EncanadorUrgenteCuritiba, DesentupidoraHojeCuritiba, LimpezaCaixaGorduraCuritiba, VazamentoAguaCuritiba, DesentupidoraCondominioCuritiba, DesentupidoraCicCuritiba, Encanador24HorasCuritiba, DesentupidoraSjp, EncanadorSjp, DesentupidoraPinhais, EncanadorPinhais, DesentupidoraColombo, EncanadorColombo, DesentupidoraAraucaria, EncanadorAraucaria, DesentupidoraFazendaRioGrande, EncanadorFazendaRioGrande, DesentupidoraCampoLargo, EncanadorCampoLargo, DesentupidoraQuatroBarras, EncanadorQuatroBarras, DesentupidoraPiraquara, EncanadorPiraquara } from './pages/HubPage';
 import NotFound from './pages/NotFound';
 import EncanadorPage from './pages/EncanadorPage';
 import EncanadorHubPage from './pages/EncanadorHubPage';
@@ -59,6 +59,8 @@ export const AppRoutes: React.FC = () => {
         <Route path="/encanador-em-campo-largo" element={<EncanadorCampoLargo />} />
         <Route path="/desentupidora-em-quatro-barras" element={<DesentupidoraQuatroBarras />} />
         <Route path="/encanador-em-quatro-barras" element={<EncanadorQuatroBarras />} />
+        <Route path="/desentupidora-em-piraquara" element={<DesentupidoraPiraquara />} />
+        <Route path="/encanador-em-piraquara" element={<EncanadorPiraquara />} />
         <Route path="/desentupidora-em-fazenda-rio-grande" element={<DesentupidoraFazendaRioGrande />} />
         <Route path="/encanador-em-fazenda-rio-grande" element={<EncanadorFazendaRioGrande />} />
         <Route path="/encanador" element={<EncanadorHubPage />} />

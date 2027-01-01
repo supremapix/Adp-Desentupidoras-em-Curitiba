@@ -1795,6 +1795,92 @@ const HUBS: Record<string, HubData> = {
       { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
     ],
   },
+  desentupidoraPiraquara: {
+    path: '/desentupidora-em-piraquara',
+    title: 'Desentupidora em Piraquara | ADP Serviços',
+    description: 'Desentupidora em Piraquara: esgoto, ralo, pia, vaso, caixa de gordura e fossa em casas, condomínios, chácaras, comércio e empresas do eixo da Rodovia João Leopoldo Jacomel. WhatsApp (41) 98517-1966.',
+    kicker: 'Desentupidora em Piraquara · Região Metropolitana de Curitiba',
+    h1: 'Desentupidora em Piraquara: esgoto, gordura e fossa resolvidos com equipamento profissional',
+    intro: [
+      'Piraquara é a cidade dos mananciais da Região Metropolitana, com as Represas Piraquara I e II e os Mananciais da Serra protegendo a água que abastece Curitiba e região, bairros como Centro, Jardim Tarumã, Guarituba, Araçatuba, Jardim dos Estados, Vila Macedo, São Cristóvão, Jardim Bela Vista, Jardim Primavera, Jardim Santa Clara, Laranjeiras, Planta Deodoro, Jardim Esmeralda e Jardim Olinda, além de condomínios, chácaras e sítios nas áreas mais afastadas. Esgoto voltando, ralo lento, caixa de gordura transbordando e fossa cheia são chamados de todos os dias na cidade — e a ADP atende Piraquara a partir da base na Rua Luiz Maltaca, 36, no CIC, em Curitiba, com acesso rápido pela Rodovia João Leopoldo Jacomel, passando por Pinhais.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. A central combina o atendimento conforme a rota do dia; no local, o técnico identifica o ponto do entupimento, explica o serviço e informa o valor antes de começar — sem inventar preço nem prazo fixo de chegada.',
+    ],
+    image: 'https://adpservicos.app.br/images/desentupidora-em-piraquara-adp.jpg',
+    imageAlt: 'Técnico da ADP desentupindo caixa de esgoto com máquina rotativa em rua residencial de Piraquara, com a viatura ao fundo e a represa ao longe',
+    whatsappMessage: 'Olá! Preciso de uma desentupidora aqui em Piraquara. Podem me ajudar?',
+    sections: [
+      { heading: 'Casas e sobrados: esgoto, ralo e caixa de gordura nos bairros de Piraquara', paragraphs: [
+        'Nos bairros residenciais de Piraquara — Centro, Jardim Tarumã, Guarituba, Araçatuba, Jardim dos Estados, Vila Macedo, São Cristóvão, Jardim Bela Vista, Jardim Primavera, Jardim Santa Clara, Laranjeiras, Planta Deodoro, Jardim Esmeralda e Jardim Olinda — os entupimentos mais comuns são a caixa de gordura da cozinha saturada, o esgoto do quintal obstruído por raiz e o ralo do banheiro lento.',
+        'A ADP desentope com máquina rotativa e, quando a rede pede, hidrojateamento de alta pressão, que limpa a parede do cano em vez de só furar a obstrução. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa dentro da tubulação — raiz, quebra ou desnível — para resolver de forma definitiva.',
+      ]},
+      { heading: 'Condomínios e chácaras: rede coletiva, áreas comuns e preventivo', paragraphs: [
+        'Nos condomínios de Piraquara e nas chácaras e sítios das áreas afastadas, as redes costumam ser longas, com caixas de passagem espalhadas pelo terreno e muita raiz de árvore por perto — combinação que pede diagnóstico com vídeo inspeção antes de sair quebrando calçada e jardim. A ADP identifica o trecho afetado, desentope com o equipamento adequado e, quando o problema é recorrente, propõe o plano preventivo de limpeza programada das redes e caixas para a administração do condomínio.',
+        'O atendimento a condomínios sai com ordem de serviço e nota fiscal para a administração, e os horários são combinados para reduzir o incômodo aos moradores, inclusive em áreas comuns, portarias, salões de festa e casas de bombas.',
+      ]},
+      { heading: 'Comércio do Centro e empresas do eixo da Rodovia João Leopoldo Jacomel: redes em escala', paragraphs: [
+        'Restaurantes, lanchonetes, padarias e mercados do comércio do Centro de Piraquara não podem fechar as portas por causa de esgoto. A caixa de gordura comercial enche rápido e, quando transborda, o mau cheiro chega ao salão e a fiscalização pode autuar o estabelecimento. A ADP limpa e desentope caixas de gordura, ralos e redes de cozinhas comerciais com descarte adequado dos resíduos, em horário combinado — inclusive manutenção programada.',
+        'As empresas e galpões locais, no eixo da Rodovia João Leopoldo Jacomel, que liga Piraquara a Pinhais e Curitiba, trabalham com redes longas de esgoto, caixas de passagem, redes de águas pluviais, áreas de lavagem, refeitórios e vestiários, onde o entupimento costuma ser em escala maior. A ADP trabalha com hidrojateamento de alta pressão, vídeo inspeção para mapear a rede e limpeza programada de caixas, com ordem de serviço e nota fiscal.',
+      ]},
+      { heading: 'Limpeza de fossa em áreas afastadas, chácaras e área de mananciais de Piraquara', paragraphs: [
+        'Nas chácaras, sítios e casas das áreas afastadas de Piraquara, na área de mananciais das Represas Piraquara I e II e dos Mananciais da Serra, onde nem sempre chega a rede pública de esgoto, a limpeza de fossa com caminhão auto-vácuo mantém o sistema funcionando: aspiração completa do lodo e das crostas, com descarte em local licenciado — cuidado redobrado numa região que protege a água de toda a Região Metropolitana.',
+        'Ao chamar, informe se o caminhão consegue chegar perto da fossa ou se a mangueira precisa atravessar o terreno, para a equipe já sair preparada da base.',
+      ]},
+      { heading: 'Valor do desentupimento em Piraquara: orçamento no local, antes de começar', paragraphs: [
+        'O valor depende do ponto obstruído, da extensão da rede e do equipamento necessário — máquina rotativa, hidrojateamento ou vídeo inspeção. Por isso a ADP avalia no local e informa o orçamento antes de iniciar qualquer procedimento.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A ADP atende desentupimento em Piraquara todos os dias?', a: 'Sim. Piraquara faz parte da cobertura da ADP na Região Metropolitana, a partir da base no CIC, em Curitiba, com acesso pela Rodovia João Leopoldo Jacomel, passando por Pinhais. Chame no WhatsApp (41) 98517-1966 e a central combina o atendimento conforme a rota do dia.' },
+      { q: 'Vocês atendem condomínios e chácaras em Piraquara?', a: 'Sim. Atendemos condomínios, chácaras e sítios de Piraquara com desentupimento, hidrojateamento, vídeo inspeção e limpeza programada de redes e caixas, com ordem de serviço e nota fiscal.' },
+      { q: 'Fazem limpeza de fossa em áreas afastadas de Piraquara?', a: 'Fazem. Atendemos chácaras, sítios e áreas afastadas, inclusive na área de mananciais das Represas Piraquara I e II, com caminhão auto-vácuo e descarte em local licenciado. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Quanto custa desentupir um esgoto em Piraquara?', a: 'Depende do ponto, da extensão da rede e do equipamento necessário. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Vocês desentopem redes de empresas e galpões em Piraquara?', a: 'Sim. Atendemos redes de esgoto e águas pluviais de empresas e galpões locais e do eixo da Rodovia João Leopoldo Jacomel, com hidrojateamento em escala, vídeo inspeção e limpeza de caixas de passagem, com ordem de serviço e nota fiscal.' },
+    ],
+  },
+  encanadorPiraquara: {
+    path: '/encanador-em-piraquara',
+    title: 'Encanador em Piraquara | ADP Serviços',
+    description: 'Encanador em Piraquara: vazamento, registro, torneira, chuveiro, caixa d\u2019água e reparos hidráulicos em casas, condomínios, chácaras, comércio e empresas. WhatsApp (41) 98517-1966.',
+    kicker: 'Encanador em Piraquara · Região Metropolitana de Curitiba',
+    h1: 'Encanador em Piraquara: vazamento e reparo hidráulico sem quebra-quebra desnecessário',
+    intro: [
+      'Conta de água que disparou, parede úmida, registro que não fecha, torneira pingando a noite inteira e chuveiro vazando: em Piraquara, os chamados de encanador da ADP chegam de casas e sobrados do Centro, do Jardim Tarumã, do Guarituba, do Araçatuba e da Vila Macedo, dos condomínios e chácaras da cidade, do comércio do Centro e das empresas e galpões locais do eixo da Rodovia João Leopoldo Jacomel. A base fica na Rua Luiz Maltaca, 36, no CIC, em Curitiba, e as equipes atendem Piraquara na rota da Região Metropolitana.',
+      'Chame no WhatsApp (41) 98517-1966 ou ligue para (41) 3345-1194 e conte o que está acontecendo. No local, o encanador localiza o problema — com caça-vazamentos por geofone quando o vazamento é oculto — explica o reparo e informa o valor antes de começar.',
+    ],
+    image: 'https://adpservicos.app.br/images/encanador-em-piraquara-adp.jpg',
+    imageAlt: 'Encanador da ADP localizando vazamento oculto com geofone e fone de ouvido na parede externa de uma casa em Piraquara, com a caixa de ferramentas ao lado',
+    whatsappMessage: 'Olá! Preciso de um encanador aqui em Piraquara. Podem me ajudar?',
+    sections: [
+      { heading: 'Vazamento oculto: caça-vazamentos com geofone, sem quebrar a casa inteira', paragraphs: [
+        'Quando a conta de água sobe sem explicação ou aparece umidade na parede e no piso, o vazamento costuma estar dentro da parede ou sob o contrapiso. O caça-vazamentos da ADP localiza o ponto com geofone e testes por trechos, para abrir só onde está o problema — em casas, sobrados e casas de condomínio de Piraquara.',
+        'Localizado o ponto, o encanador faz o reparo no trecho afetado e testa a rede ao final. O laudo do serviço ajuda também em pedidos de revisão de conta junto à concessionária, quando o vazamento era oculto.',
+      ]},
+      { heading: 'Registro, torneira, chuveiro e flexível: os reparos do dia a dia', paragraphs: [
+        'Registro geral que não veda, torneira que não fecha, chuveiro pingando, flexível estourado e sifão vazando estão entre os reparos mais pedidos na cidade. A viatura leva registros, flexíveis, sifões, torneiras e vedações usuais, para resolver a maioria dos casos no mesmo atendimento.',
+        'Em condomínios e chácaras, o reparo em redes coletivas e casas de bombas é combinado com a administração quando envolve área comum, com registro em ordem de serviço para o condomínio.',
+      ]},
+      { heading: 'Caixa d\u2019água, boia e rede de água fria e quente', paragraphs: [
+        'Boia que não fecha e caixa d\u2019água transbordando, falta de pressão em um ponto da casa e rede antiga com vazamentos repetidos pedem revisão completa da instalação. A ADP troca boias e registros, repara trechos da rede e limpa e desinfeta caixas d\u2019água de casas, condomínios, comércio e empresas de Piraquara.',
+        'Nas chácaras e casas de fim de semana, que ficam dias fechadas, a avaliação confere boias, registros e flexíveis antes que um vazamento silencioso vire prejuízo; nos imóveis mais antigos do Centro e dos bairros tradicionais, identifica os trechos comprometidos para o morador decidir entre o reparo pontual e a troca programada da tubulação — sempre com o valor informado antes de começar.',
+      ]},
+      { heading: 'Encanador para empresas, galpões e condomínios: ordem de serviço e nota fiscal', paragraphs: [
+        'Empresas e galpões locais e do eixo da Rodovia João Leopoldo Jacomel, comércios do Centro e condomínios de Piraquara contam com atendimento programado e emergencial de encanador, com ordem de serviço e nota fiscal. Vazamento em área comum, rede de água de galpões, refeitórios e vestiários entram na mesma rota das equipes.',
+        'A emergência hidráulica é atendida conforme a escala e a disponibilidade do dia, sem promessa de prazo fixo de chegada: se estourou um cano, feche o registro geral para parar a água, contenha o vazamento e chame no WhatsApp (41) 98517-1966, que a central confirma a disponibilidade e combina o atendimento.',
+      ]},
+      { heading: 'Valor do encanador em Piraquara: informado antes de começar', paragraphs: [
+        'O valor depende do reparo necessário, das peças e do ponto do vazamento. A ADP avalia, explica o que será feito e informa o valor antes de iniciar — o cliente aprova sabendo o que vai pagar.',
+        'A ADP está na Rua Luiz Maltaca, 36, no CIC, Curitiba–PR, com telefone (41) 3345-1194, WhatsApp (41) 98517-1966 e e-mail contato@adpservicos.app.br. Pagamento em PIX, cartão de crédito ou débito e dinheiro; empresas e condomínios podem solicitar nota fiscal e ordem de serviço.',
+      ]},
+    ],
+    faqs: [
+      { q: 'A conta de água disparou em Piraquara. Pode ser vazamento oculto?', a: 'Pode. Hidrômetro girando com tudo fechado e umidade nova na parede ou no piso são sinais clássicos. O caça-vazamentos com geofone localiza o ponto sem quebrar a casa inteira. Chame no WhatsApp (41) 98517-1966.' },
+      { q: 'Vocês trocam registro, boia de caixa d\u2019água e flexível?', a: 'Sim. Registro, boia, flexível, sifão, torneira e chuveiro estão entre os reparos mais comuns, e a viatura leva as peças usuais para resolver no mesmo atendimento.' },
+      { q: 'Encanador atende empresas, galpões e condomínios em Piraquara?', a: 'Atende. Empresas, galpões, comércios e condomínios contam com ordem de serviço e nota fiscal, e reparos em áreas comuns e casas de bombas são combinados com a administração.' },
+      { q: 'Quanto custa um encanador em Piraquara?', a: 'Depende do reparo, das peças e do ponto do vazamento. O técnico avalia no local e informa o valor antes de começar.' },
+      { q: 'Estourou um cano em casa. O que eu faço até o encanador chegar?', a: 'Feche o registro geral para parar a água, contenha o vazamento com baldes e panos e chame no WhatsApp (41) 98517-1966. A central confirma a disponibilidade e combina o atendimento conforme a escala do dia.' },
+    ],
+  },
 };
 
 
@@ -2033,6 +2119,8 @@ function HubPage({ data }: { data: HubData }) {
           <Link to="/encanador-em-campo-largo" className="font-bold text-red-800 underline underline-offset-2">Encanador em Campo Largo</Link> ·{' '}
           <Link to="/desentupidora-em-quatro-barras" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Quatro Barras</Link> ·{' '}
           <Link to="/encanador-em-quatro-barras" className="font-bold text-red-800 underline underline-offset-2">Encanador em Quatro Barras</Link> ·{' '}
+          <Link to="/desentupidora-em-piraquara" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em Piraquara</Link> ·{' '}
+          <Link to="/encanador-em-piraquara" className="font-bold text-red-800 underline underline-offset-2">Encanador em Piraquara</Link> ·{' '}
           <Link to="/vazamento-de-agua-em-curitiba" className="font-bold text-red-800 underline underline-offset-2">Vazamento de água em Curitiba</Link> ·{' '}
           <Link to="/desentupidora-em-condominio-curitiba" className="font-bold text-red-800 underline underline-offset-2">Desentupidora em condomínio em Curitiba</Link> ·{' '}
           <Link to="/limpeza-de-caixa-de-gordura-curitiba" className="font-bold text-red-800 underline underline-offset-2">Limpeza de caixa de gordura em Curitiba</Link> ·{' '}
@@ -2198,4 +2286,12 @@ export function DesentupidoraQuatroBarras() {
 
 export function EncanadorQuatroBarras() {
   return <HubPage data={HUBS.encanadorQuatroBarras} />;
+}
+
+export function DesentupidoraPiraquara() {
+  return <HubPage data={HUBS.desentupidoraPiraquara} />;
+}
+
+export function EncanadorPiraquara() {
+  return <HubPage data={HUBS.encanadorPiraquara} />;
 }
