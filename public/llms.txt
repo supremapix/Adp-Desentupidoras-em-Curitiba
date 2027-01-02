@@ -70,6 +70,9 @@
 - Desentupidora no Hauer (comércio, galpões e casas no eixo da Av. Marechal Floriano Peixoto, do Terminal do Hauer e da Linha Verde): https://adpservicos.app.br/local/bairro/hauer
 - Desentupidora no Tatuquara (conjuntos, casas, comércios e galpões na região da Ceasa e do eixo da BR-116): https://adpservicos.app.br/local/bairro/tatuquara
 - Desentupidora no Campo de Santana (casas, conjuntos e comércio no eixo da Rua Angelo Tozim): https://adpservicos.app.br/local/bairro/campo-de-santana
+- Desentupidora no Umbará (casas, chácaras e fossa séptica no extremo sul): https://adpservicos.app.br/local/bairro/umbara
+- Desentupidora no Caximba (casas, Vila Caximba, fossa e eixo da BR-116): https://adpservicos.app.br/local/bairro/caximba
+- Desentupidora no Ganchinho (casas, conjuntos, chácaras e fossa, vizinho do Sítio Cercado): https://adpservicos.app.br/local/bairro/ganchinho
 - Mapa do site (todas as localidades atendidas): https://adpservicos.app.br/mapa-do-site
 - Sitemap completo: https://adpservicos.app.br/sitemap.xml
 

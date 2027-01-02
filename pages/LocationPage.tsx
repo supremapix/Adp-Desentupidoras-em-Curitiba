@@ -67,6 +67,9 @@ type LocalProfile =
   | 'HAUER'
   | 'TATUQUARA'
   | 'CAMPO_DE_SANTANA'
+  | 'UMBARA'
+  | 'CAXIMBA'
+  | 'GANCHINHO'
   | 'RESIDENTIAL_FAMILY_SOBRADOS';
 
 const LocationPage: React.FC = () => {
@@ -163,7 +166,7 @@ const LocationPage: React.FC = () => {
     if (historical.includes(slugLower)) return 'HISTORICAL_OLD_PIPES';
 
     // Regiões Semi-rurais / Fossa Séptica
-    const septicFossa = ['umbara', 'caximba', 'ganchinho', 'lamenha-pequena', 'butiatuvinha', 'riviera', 'augusta', 'sao-miguel'];
+    const septicFossa = ['lamenha-pequena', 'butiatuvinha', 'riviera', 'augusta', 'sao-miguel'];
     if (septicFossa.includes(slugLower)) return 'SUBURBAN_RURAL_FOSSA';
 
     // Bairros de maior conversão com perfil editorial próprio (leva 12)
@@ -176,6 +179,9 @@ const LocationPage: React.FC = () => {
     if (slugLower === 'hauer') return 'HAUER';
     if (slugLower === 'tatuquara') return 'TATUQUARA';
     if (slugLower === 'campo-de-santana') return 'CAMPO_DE_SANTANA';
+    if (slugLower === 'umbara') return 'UMBARA';
+    if (slugLower === 'caximba') return 'CAXIMBA';
+    if (slugLower === 'ganchinho') return 'GANCHINHO';
 
     // Bairros Residenciais de Casas e Sobrados
     return 'RESIDENTIAL_FAMILY_SOBRADOS';
@@ -610,6 +616,88 @@ const LocationPage: React.FC = () => {
             {
               q: "O esgoto está voltando pela caixa do quintal no Campo de Santana. É urgência?",
               a: "É. Evite usar pias, vasos e ralos até a equipe chegar, para não piorar o retorno. Chame no WhatsApp (41) 98517-1966: emergências são atendidas conforme a escala e a disponibilidade do dia, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+
+      case 'UMBARA':
+        return {
+          typeLabel: "Desentupidora no Umbará — Casas, Chácaras e Fossa Séptica",
+          subheadline: `Desentupimento de esgoto, limpeza de fossa e encanador no Umbará, bairro de casas e chácaras no extremo sul de Curitiba, com orçamento antes de começar.`,
+          editorial: `O Umbará, no extremo sul de Curitiba, vizinho do Tatuquara, do Campo de Santana e do Ganchinho, mistura casas, chácaras e sítios com trechos ainda rurais. Muitas propriedades usam fossa séptica e sumidouro, e os chamados mais comuns são a fossa cheia voltando pelo ralo, o esgoto lento em redes longas de quintal e a caixa de inspeção obstruída por raízes e gordura. Por ser um bairro extenso e afastado, o atendimento precisa ir com o equipamento certo já na primeira visita. A ADP atende o Umbará a partir da base no CIC, com caminhão de sucção auto-vácuo para fossa, máquina rotativa, hidrojateamento e vídeo inspeção, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento em casas, chácaras e sítios no Umbará, inclusive limpeza de fossa séptica com caminhão auto-vácuo e destinação correta dos resíduos.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "A fossa da minha chácara no Umbará está cheia. Vocês fazem a limpeza?",
+              a: "Sim. A limpeza é feita com caminhão de sucção auto-vácuo, com esgotamento da fossa e destinação correta dos resíduos. Se o problema voltar rápido, a equipe verifica se há obstrução na tubulação de entrada ou no sumidouro."
+            },
+            {
+              q: "O esgoto da minha casa no Umbará está lento e voltando pelo ralo. O que pode ser?",
+              a: "Em casas e chácaras do bairro, as causas mais comuns são fossa ou caixa de inspeção cheia, raízes invadindo a tubulação e gordura endurecida em redes longas de quintal. A equipe desobstrui com máquina rotativa e, quando o entupimento volta sempre no mesmo ponto, confirma a causa com vídeo inspeção."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Umbará?",
+              a: "Depende do ponto entupido, da extensão da rede e do método necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A ADP atende urgência no Umbará à noite e no fim de semana?",
+              a: "Emergências como retorno de esgoto e fossa transbordando são atendidas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
+            }
+          ]
+        };
+
+      case 'CAXIMBA':
+        return {
+          typeLabel: "Desentupidora no Caximba — Casas, Vila Caximba e Eixo da BR-116",
+          subheadline: `Desentupimento de esgoto, pia e ralo e encanador no Caximba, na região da Vila Caximba e do eixo da BR-116, com orçamento antes de começar.`,
+          editorial: `O Caximba, no extremo sul de Curitiba, vizinho do Tatuquara, do Campo de Santana e do Umbará, reúne casas, conjuntos e a região da Vila Caximba, no eixo da BR-116 e nas margens do Rio Barigui. Os chamados mais comuns são o esgoto voltando pela caixa de inspeção em casas de conjunto, a pia travada por gordura e, em trechos sem rede coletora completa, a fossa séptica cheia. Em redes mais antigas do bairro, raízes e gordura endurecida causam entupimento que volta sempre no mesmo ponto. A ADP atende o Caximba a partir da base no CIC, com máquina rotativa, hidrojateamento, vídeo inspeção e caminhão auto-vácuo para fossa, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento residencial no Caximba, com vídeo inspeção para diagnosticar entupimento recorrente sem quebrar piso nem quintal.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "O esgoto da minha casa no Caximba está voltando pela caixa do quintal. É urgência?",
+              a: "É. Evite usar pias, vasos e ralos até a equipe chegar, para não piorar o retorno. Chame no WhatsApp (41) 98517-1966: emergências são atendidas conforme a escala e a disponibilidade do dia, e a central confirma o atendimento disponível."
+            },
+            {
+              q: "Vocês fazem limpeza de fossa no Caximba?",
+              a: "Sim. Em trechos do bairro sem rede coletora completa, a limpeza da fossa séptica é feita com caminhão de sucção auto-vácuo e destinação correta dos resíduos, com verificação da tubulação de entrada e do sumidouro."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Caximba?",
+              a: "Depende do ponto entupido, da extensão da rede e do método necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A pia da minha casa no Caximba vive entupindo de gordura. Como resolve de vez?",
+              a: "A equipe desobstrui o ramal com máquina rotativa e, se a gordura já endureceu na rede, completa com hidrojateamento, que lava a parede interna do cano. Se o entupimento volta sempre no mesmo ponto, a vídeo inspeção mostra a causa antes de qualquer quebra."
+            }
+          ]
+        };
+
+      case 'GANCHINHO':
+        return {
+          typeLabel: "Desentupidora no Ganchinho — Casas, Conjuntos e Chácaras",
+          subheadline: `Desentupimento de esgoto, pia, caixa de gordura e fossa e encanador no Ganchinho, vizinho do Sítio Cercado e do Umbará, com orçamento antes de começar.`,
+          editorial: `O Ganchinho, na zona sul de Curitiba, vizinho do Sítio Cercado, do Umbará e do Hauer, mistura conjuntos habitacionais e casas com chácaras e trechos mais afastados. Os chamados mais comuns são o esgoto de casas e conjuntos voltando pela caixa de inspeção, a pia e a caixa de gordura travadas por gordura no comércio de bairro e, nas chácaras e casas afastadas, a fossa séptica cheia. Em redes de conjuntos mais antigos, raízes e gordura endurecida causam entupimento recorrente. A ADP atende o Ganchinho a partir da base no CIC, com máquina rotativa, hidrojateamento, vídeo inspeção e caminhão auto-vácuo para fossa, sempre com avaliação no local e valor informado antes de começar.`,
+          highlight: `Atendimento em casas, conjuntos, comércios e chácaras no Ganchinho, inclusive limpeza de fossa e de caixa de gordura programada.`,
+          icon: <HomeIcon className="text-adp-blue" size={32} />,
+          faqs: [
+            {
+              q: "O esgoto do meu conjunto no Ganchinho está voltando. O que pode ser?",
+              a: "Em conjuntos e casas do bairro, as causas mais comuns são gordura endurecida na rede, caixa de inspeção cheia e raízes invadindo a tubulação. A equipe desobstrui com máquina rotativa e, quando o problema volta sempre no mesmo ponto, confirma a causa com vídeo inspeção antes de indicar a solução definitiva."
+            },
+            {
+              q: "Vocês fazem limpeza de fossa em chácaras no Ganchinho?",
+              a: "Sim. A limpeza da fossa séptica é feita com caminhão de sucção auto-vácuo e destinação correta dos resíduos. Também atendemos caixas de gordura e redes de esgoto de casas, conjuntos e comércios do bairro, com ordem de serviço e nota fiscal quando necessário."
+            },
+            {
+              q: "Quanto custa uma desentupidora no Ganchinho?",
+              a: "Depende do ponto entupido, da extensão da rede e do método necessário. O técnico avalia no local e informa o valor antes de começar qualquer procedimento — o serviço só inicia com a sua aprovação, sem preço inventado por telefone."
+            },
+            {
+              q: "A ADP atende urgência no Ganchinho à noite e no fim de semana?",
+              a: "Emergências como retorno de esgoto, vaso transbordando e fossa cheia são atendidas conforme a escala e a disponibilidade do dia. Chame no WhatsApp (41) 98517-1966, informe a rua e o que está acontecendo, e a central confirma o atendimento disponível."
             }
           ]
         };
